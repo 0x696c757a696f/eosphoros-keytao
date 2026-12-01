@@ -8,7 +8,7 @@
 # Curated local vocabulary takes precedence; colliding rows are omitted.
 # Accepted codes are protected while the lower-priority Rime-Ice fallback is rebuilt.
 # Source rows in category: 89420
-# Generated rows in category: 5905
+# Generated rows in category: 5900
 ---
 name: eosphoros.wanxiang.diming
 version: "2026-10-12"
@@ -147,7 +147,6 @@ sort: original
 白鹭村	blcuov
 白龙村	blcuv
 不老村	blcvuv
-巴厘岛	bldavu
 波兰市	bleaoo
 北里社区	bleqi
 北岭社区	bleqii
@@ -167,7 +166,6 @@ sort: original
 白琳镇	blquvi
 白丽新村	blxcu
 白廊乡	blxuoa
-板利乡	blxvua
 白马村	bmcu
 白庙村	bmcuo
 白米社区	bmequo
@@ -939,7 +937,7 @@ sort: original
 双灵寺	elsaav
 舍利寺	elsiu
 胜龙寺	elsuv
-石林寺	elsv
+石林寺	elsvv
 双流县	elxaai
 沙龙乡	elxava
 舒兰县	elxioi
@@ -1046,8 +1044,7 @@ sort: original
 实相寺	exsovv
 寿安寺	exsvo
 石硖尾站	exwqv
-山形县	exxi
-省辖县	exxivi
+山形县	exxivi
 邵阳北站	eybqa
 上营村	eyciiv
 上元村	eycivv
@@ -1642,7 +1639,7 @@ sort: original
 黄杜村	hdcvv
 黄墩村	hdcvvv
 海甸岛	hddauu
-鹤岛市	hdeou
+鹤岛市	hdeouo
 洪都社区	hdeqau
 红豆社区	hdeqav
 怀德社区	hdeqou
@@ -2029,7 +2026,6 @@ sort: original
 红星乡	hxxaoa
 回湘乡	hxxiaa
 回新乡	hxxioa
-花香乡	hxxiua
 黄溪乡	hxxva
 霍恩县	hxxvii
 黄坳乡	hxxvva
@@ -3210,7 +3206,6 @@ sort: original
 临川县	lwxiui
 罗圩乡	lwxiva
 雷池乡	lwxvaa
-来我县	lwxvu
 莱西北站	lxbqiv
 罗溪村	lxcia
 鲁新村	lxcuo
@@ -3414,7 +3409,7 @@ sort: original
 马街镇	mjqaui
 木津站	mjqvao
 梅城镇	mjqvvi
-梅津寺	mjsva
+梅津寺	mjsvav
 马集乡	mjxaia
 马家乡	mjxaoa
 马家巷	mjxaov
@@ -5482,7 +5477,7 @@ sort: original
 下辖镇	xxqvvi
 小西湾村	xxwc
 湘乡县	xxxaa
-线西乡	xxxav
+线西乡	xxxava
 新溪乡	xxxoaa
 安喜县	xxxovi
 徐岙乡	xxxuua
@@ -5532,7 +5527,7 @@ sort: original
 宜宾站	ybqooo
 漾濞县	ybxaai
 宜宾县	ybxooi
-岳壁乡	ybxua
+岳壁乡	ybxuaa
 园博园站	ybyqi
 羽村市	yceav
 员村站	ycqovo

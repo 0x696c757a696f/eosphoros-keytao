@@ -10,25 +10,25 @@
 # Slim fallback profile: never directly filter 2-3 character words.
 # Unaligned, unencodable, rejected, and low-value entries are skipped.
 # Source rows: 882937
-# Generated rows: 355353
-# Rows before collision pruning: 483324
-# Deduplicated against local dictionaries: 282343
+# Generated rows: 355034
+# Rows before collision pruning: 483013
+# Deduplicated against local dictionaries: 282365
 # Deduplicated inside upstream: 2608
 # Skipped unaligned: 693
 # Skipped unencodable: 678
 # Skipped rejected: 346
 # Recognized medicine names kept: 1627
-# Generated medicine names: 1056
+# Generated medicine names: 1054
 # Skipped low-value numeric templates: 18153
-# Skipped low-weight base entries: 76334
+# Skipped low-weight base entries: 76337
 # Skipped long ext entries: 5810
 # Skipped overlong entries: 2143
-# Full-code collisions before pruning: 136407
-# Skipped by collision-rate budget: 127968
+# Full-code collisions before pruning: 136380
+# Skipped by collision-rate budget: 127976
 # Skipped by per-code candidate cap: 3
 # Collision target: no higher than the existing local dictionaries.
-# Local collision rows: 33650 / 777693
-# Combined collision rows: 49025 / 1133046
+# Local collision rows: 33650 / 780148
+# Combined collision rows: 48963 / 1135182
 ---
 name: eosphoros.ice
 version: "2026-10-12"
@@ -377,7 +377,7 @@ sort: original
 爸爸还是妈妈	bbhmu
 蚌埠火车站	bbhqi
 被保护人	bbhr
-别不好意思	bbhso
+别不好意思	bbhsov
 并不互通	bbhto
 版本回退	bbhtu
 不饱和烃	bbhtvu
@@ -539,7 +539,7 @@ sort: original
 爸爸来了	bblluu
 奔波劳碌	bbllva
 比不了啦	bbllvv
-报备了吗	bblmi
+报备了吗	bblmiu
 坂本龙马	bblmv
 表白了吗	bblmvu
 帮不了什么忙	bblmvv
@@ -3057,7 +3057,7 @@ sort: original
 不是地球人	bedrvo
 八十多岁	beds
 表示的意思	bedsv
-波士顿交响乐团	bedta
+波士顿交响乐团	bedtav
 悲伤的一天	bedti
 别说得太难听	bedto
 八十多天	bedtu
@@ -3384,7 +3384,7 @@ sort: original
 八水合物	behwu
 不适合我	behwv
 不是很稳	behwvo
-巴士海峡	behxa
+巴士海峡	behxav
 宝石海星	behxo
 部省合建高校	behxoi
 别说还挺像	behxoo
@@ -3863,7 +3863,7 @@ sort: original
 豹式坦克	betk
 笔试题库	betku
 饱受涂炭之苦	betkuu
-遍识天下英雄路	betlo
+遍识天下英雄路	betloo
 不说她了	betlv
 不生他的气了	betlvu
 不上台面	betm
@@ -6115,8 +6115,7 @@ sort: original
 比干挖心	bgwxvv
 报国务院	bgwyi
 报告王爷	bgwyiu
-不敢妄言	bgwyv
-不给我呀	bgwyva
+不敢妄言	bgwyva
 并购重组	bgwzoa
 别怪我多嘴	bgwzoo
 不给我面子	bgwzv
@@ -6358,7 +6357,6 @@ sort: original
 半含不吐	bhbto
 必和必拓	bhbtou
 不会被	bhbvio
-不会不	bhbviv
 不还本	bhbvvv
 边喝边吃	bhbwao
 不黑不吹	bhbwv
@@ -6508,7 +6506,7 @@ sort: original
 百升	bhervu
 驳回上诉	bhesa
 驳回申诉	bhesai
-保护生态	bheti
+保护生态	bhetii
 把话说在前头	bhetio
 白幻视	bheuao
 白海狮	bheuau
@@ -6832,7 +6830,7 @@ sort: original
 白煤	bhmwuo
 濒湖脉学	bhmxa
 变换模型	bhmxo
-败坏名誉	bhmy
+败坏名誉	bhmya
 保护贸易	bhmyi
 不好吗这样	bhmyv
 白茅	bhmzui
@@ -7374,7 +7372,6 @@ sort: original
 补间动画	bjdhoo
 不逮	bjdhva
 不殆	bjdhvv
-悲剧的	bjdiau
 拔尖的	bjdiiu
 北京的	bjdiou
 背景的	bjdiou
@@ -7746,7 +7743,6 @@ sort: original
 布吉海关	bjhgvv
 北京和上海	bjhhio
 比较后悔	bjhhvv
-报警后	bjhiiu
 背饥荒	bjhiu
 编程环境	bjhja
 北京华侨城	bjhji
@@ -7955,7 +7951,7 @@ sort: original
 北京烤鸭	bjkyio
 滨江路	bjlaao
 绷紧了	bjlaia
-编辑了	bjlav
+编辑了	bjlava
 绑进来	bjlavv
 绑架了吧	bjlba
 补偿礼包	bjlboi
@@ -8076,7 +8072,7 @@ sort: original
 边界模糊	bjmha
 背景模糊	bjmhi
 比较模糊	bjmhvv
-拔鸡毛	bjmia
+拔鸡毛	bjmiau
 北京麻将	bjmji
 悲剧蔓延的悲剧	bjmjia
 变成没变成	bjmjov
@@ -8741,7 +8737,6 @@ sort: original
 背靠大树	bkdei
 包括地址	bkdfui
 博客地址	bkdfuo
-不看对方	bkdfvi
 布喀达坂峰	bkdfvo
 不可倒放	bkdfvv
 博客导航	bkdhuo
@@ -8771,7 +8766,7 @@ sort: original
 百科事典	bkedvu
 不可食的	bkedvv
 不愧是雨神	bkeevo
-半颗山楂	bkefo
+半颗山楂	bkefoi
 不可使知之	bkefvv
 比看书好	bkeh
 包括商业银行	bkehu
@@ -8953,7 +8948,7 @@ sort: original
 报考类别	bklbi
 鼻鳞	bklbuu
 把颗粒度	bkldi
-不快乐的	bkldv
+不快乐的	bkldvo
 柏克里克千佛洞	bkldvu
 报考老师	bklei
 不快乐的事	bklevo
@@ -9196,7 +9191,7 @@ sort: original
 比耶	bkyevv
 包括英国	bkygui
 包括银行	bkyhu
-北科院	bkyiu
+北科院	bkyiua
 便可有	bkyivv
 便可有一线生机	bkyji
 半框眼镜	bkyjo
@@ -9268,7 +9263,7 @@ sort: original
 贝洛伯格	blbgaa
 巴里巴盖	blbgai
 白鹭宾馆	blbguo
-布隆伯格	blbgv
+布隆伯格	blbgva
 病理变化	blbho
 比例变换	blbhv
 报了班	blbiav
@@ -9310,7 +9305,7 @@ sort: original
 秘鲁斑	blbuuv
 不了吧	blbvao
 布拉伯	blbvii
-拔来报往	blbwi
+拔来报往	blbwiv
 跋来报往	blbwo
 哔哩哔哩弹幕网	blbwoo
 办理保险	blbxav
@@ -9463,12 +9458,12 @@ sort: original
 卑劣手段	bledu
 布洛沙德	bledva
 不老实的	bledvu
-波兰首都华沙	bleea
+波兰首都华沙	bleeao
 便利设施	bleei
 被老师没收	bleeo
 柏林山水	bleev
 巴黎时装周	blefau
-堡垒上方	blefi
+堡垒上方	blefia
 暴露身份	blefov
 比例税制	blefv
 比利时法	blefvu
@@ -9702,7 +9697,7 @@ sort: original
 北锣鼓巷	blgxii
 并列关系	blgxo
 柏林工业大学	blgxvv
-编了个理由	blgya
+编了个理由	blgyaa
 变了个样	blgyo
 变了个模样	blgyoa
 玻璃工艺	blgyvv
@@ -9918,8 +9913,8 @@ sort: original
 巴里坤县	blkxa
 办理开户手续	blkxav
 布莱克摩尔	blkxvi
-巴里坤草原	blkya
 巴洛克音乐	blkyaa
+巴里坤草原	blkyai
 巴林路	bllavo
 巴厘联	bllavv
 拜了两拜	bllbia
@@ -10056,7 +10051,7 @@ sort: original
 八六拍	blpuo
 八老婆	blpuu
 帮老婆	blpvua
-报了平安	blpx
+报了平安	blpxi
 别乱跑啊	blpxo
 贝里奇	blqaiv
 别来沾边	blqbo
@@ -10455,7 +10450,6 @@ sort: original
 本来也没什么	blymv
 憋了一年	blyn
 宝邻苑	blyoi
-暴露于	blyovv
 菠萝圆片	blypii
 北潞园小区	blyq
 办了一张	blyqa
@@ -11181,7 +11175,6 @@ sort: original
 不能比较	bnbjva
 伴娘伴郎	bnbli
 别闹别扭了	bnblo
-不能不理	bnblva
 不牛逼吗	bnbmvu
 拜年拜年	bnbniu
 半男半女	bnbno
@@ -11235,7 +11228,6 @@ sort: original
 伯纳黛特	bndti
 拜你的码头	bndtii
 暴怒带土	bndto
-不能动弹	bndtva
 百年多病独登台	bndtvu
 八年多	bnduuu
 白弄蝶	bnduv
@@ -11404,7 +11396,7 @@ sort: original
 不能乱说	bnleva
 百年历史	bnlevu
 不能理会	bnlhva
-报哪里	bnlio
+报哪里	bnlioi
 不能了解	bnljva
 百年历程	bnljvu
 不能立刻	bnlkva
@@ -11589,7 +11581,6 @@ sort: original
 伴你一生	bnyei
 不能抑制	bnyfv
 不能医治	bnyfva
-不能越轨	bnygva
 不能一蹴而就	bnyj
 巴尼亚卢卡	bnyka
 本于	bnylvv
@@ -11975,10 +11966,9 @@ sort: original
 不恰当地	bqddvo
 不长痘痘	bqddvu
 不正当手段	bqddvv
-不巧的是	bqde
 八岐大蛇	bqdeu
 标准答案是	bqdevo
-不确定知识	bqdevv
+不巧的是	bqdevv
 巴掌大的地方	bqdfa
 病情得到了控制	bqdfo
 秉烛当风	bqdfu
@@ -13717,8 +13707,8 @@ sort: original
 白天补觉	btbju
 不同波长	btbjv
 边听边看	btbka
-摆脱不了	btbl
-边听边聊	btbla
+边听边聊	btblao
+摆脱不了	btbli
 半天不来	btblo
 半吐半露	btbloo
 本土病例	btblv
@@ -13796,7 +13786,7 @@ sort: original
 北庭大都护府	btdfio
 不停地转	btdfv
 不同地方	btdfvi
-表态多调门高	btdg
+表态多调门高	btdgv
 别太多话	btdh
 崩塌等地质灾害	btdhi
 不停地喊	btdhv
@@ -13848,7 +13838,7 @@ sort: original
 不停地写	btdxvi
 不太对劲儿	btdxvv
 别太得意	btdyo
-白兔捣药	btdyu
+白兔捣药	btdyuu
 白天到黑夜	btdyuv
 不同地域	btdyv
 不停地抱怨	btdyvi
@@ -13856,7 +13846,7 @@ sort: original
 煲汤的妻子	btdzi
 不停地走	btdzv
 不停地做	btdzvi
-摆摊设点	bted
+摆摊设点	btedi
 不同深度	btedv
 不同属性的	btedvi
 不偷税漏税	bteev
@@ -13887,7 +13877,7 @@ sort: original
 不同时期	bteqvi
 不太生气	bteqvv
 补贴收入	bter
-被体深邃	btes
+被体深邃	bteso
 白头绳	bteuoa
 白头霜	bteuov
 不偷税	bteviu
@@ -13931,14 +13921,13 @@ sort: original
 不退反进	btfjv
 不庭之臣	btfjvo
 不太费劲	btfjvv
-不同种类	btfl
 把他放了	btfli
 把她放了	btflia
 把头发扎起来	btflio
 别偷着乐	btflo
 别提这个了	btfloi
-本体重量	btflv
-不同分辨率	btflvi
+不同种类	btflv
+本体重量	btflvi
 不同方面	btfmv
 摆脱烦恼	btfni
 不太智能	btfnv
@@ -13987,10 +13976,10 @@ sort: original
 把他给	btgiia
 不太干净	btgjv
 本体感觉	btgjvi
-不太给力	btgl
 摆脱孤立	btgli
 别太过分了	btglo
-不同功率	btglv
+不太给力	btglv
+不同功率	btglvi
 不太高明	btgm
 补贴规模	btgmo
 不太感冒	btgmv
@@ -14037,8 +14026,7 @@ sort: original
 把他害惨了	bthli
 把她害惨了	bthlia
 不太好用了	bthlvv
-不太好弄	bthnv
-不太好呢	bthnvv
+不太好弄	bthnvv
 被弹劾	bthoao
 半天会	bthovi
 不太好拍	bthp
@@ -14179,7 +14167,7 @@ sort: original
 拜托了老师	btlei
 不太老实	btlev
 波特兰开拓者	btlfau
-不太浪费	btlfv
+不太浪费	btlfvv
 不太乐观	btlg
 白糖伦教糕	btlgu
 不太露骨	btlgv
@@ -14220,9 +14208,9 @@ sort: original
 摆脱令人	btlr
 巴托鲁斯	btlsa
 不同流俗	btlsvi
-不太笼统	btlt
 摆脱了传统	btlti
 冰糖莲子汤	btlto
+不太笼统	btltv
 包头路	btluoo
 不同类	btlvio
 不疼了	btlvoa
@@ -14258,14 +14246,13 @@ sort: original
 半透明效果	btmgo
 笔秃墨干	btmgu
 不太敏感	btmgv
-不太美好	btmh
 波托马克河	btmha
-不透明水彩画	btmhv
+不太美好	btmhv
+不透明水彩画	btmhvu
 拔腿毛	btmiuu
 白天没时间	btmju
 不太漫长	btmjv
-把他灭了	btmli
-把他们灭了	btmlii
+把他灭了	btmlii
 别他妈逗了	btmlo
 别他妈说了	btmloi
 别特么说了	btmlou
@@ -14305,10 +14292,10 @@ sort: original
 不太难过	btngv
 不听你怎么讲	btnjv
 不太难看	btnk
-不同年龄	btnl
 拜托你了	btnli
 包头南路	btnlu
-不太努力	btnlv
+不同年龄	btnlv
+不太努力	btnlvv
 北讨南征	btnqi
 不太年轻	btnqv
 八天呢	btnuvo
@@ -14333,12 +14320,12 @@ sort: original
 奔腾澎湃	btppv
 北太平桥	btpq
 北太平庄社区	btpqi
-不太普通	btpt
+不太普通	btptv
 不调皮	btpvo
 北太平桥西	btpxi
 奔腾咆哮	btpxv
 不同派系	btpxvi
-北太平洋	btpy
+北太平洋	btpyi
 别贪便宜	btpyo
 不太便宜	btpyv
 不贪便宜	btpyvi
@@ -14445,7 +14432,7 @@ sort: original
 不太贪心	bttx
 巴头探脑儿	bttxa
 不同体系	bttxv
-扁桃体炎	bttyo
+扁桃体炎	bttyov
 不太讨厌	bttyv
 波提文	btwai
 不贪为宝	btwb
@@ -14476,7 +14463,7 @@ sort: original
 别太抽象	btwxo
 保泰持盈	btwyi
 巴特瓦族	btwz
-巴特尔比	btxba
+巴特尔比	btxbau
 半涂而罢	btxbo
 补贴额度	btxdo
 变态小马哒哒哒	btxdov
@@ -14505,7 +14492,7 @@ sort: original
 补贴下降	btxjoa
 不太安静	btxjv
 不太先进	btxjvv
-不太辛苦	btxk
+不太辛苦	btxkv
 把天儿聊死了	btxli
 变态心理	btxlo
 被偷袭了	btxloi
@@ -15582,7 +15569,7 @@ sort: original
 避而不战	bxbqa
 保安班长	bxbqi
 陛下本人	bxbr
-波尔布特	bxbta
+波尔布特	bxbtau
 悲喜并不互通	bxbti
 白咲碧	bxbuov
 不挨边	bxbvi
@@ -15720,7 +15707,6 @@ sort: original
 彼岸岛	bxduiu
 白皙的	bxduvu
 不小的	bxdviu
-不安定	bxdvoo
 不懈的	bxdvou
 不安的	bxdvou
 不显得	bxdvou
@@ -15772,10 +15758,10 @@ sort: original
 不碍事的	bxedv
 百戏盛典	bxedva
 布尔什维克党	bxedvu
-变性手术	bxee
 贝尔实验室	bxeea
 步行上山	bxeei
 便携式多参数	bxeeii
+变性手术	bxeeo
 比心手势	bxeev
 不谙世事	bxeevo
 不幸逝世	bxeevv
@@ -15835,10 +15821,8 @@ sort: original
 冰吸生椰拿铁	bxeto
 白线疝	bxeua
 白晓生	bxeuou
-白先生	bxeuuu
 鲍喜顺	bxeuvu
 玻纤纱	bxevaa
-不按时	bxevio
 百晓生	bxevou
 不想刷	bxevva
 不幸身亡	bxew
@@ -16095,7 +16079,7 @@ sort: original
 别饿坏了	bxhlo
 不想喝了	bxhlv
 不想还了	bxhlvv
-巴西花梨木	bxhma
+巴西花梨木	bxhmav
 不喜欢什么	bxhmvv
 不稀罕你	bxhnv
 不许胡闹	bxhnvo
@@ -16298,7 +16282,7 @@ sort: original
 白𩽾𩾌	bxkuuu
 八二开	bxkuv
 不想开学	bxkx
-滨溪路	bxlaa
+滨溪路	bxlaao
 巴尔郎	bxlauo
 巴西联邦	bxlb
 保险类别	bxlbi
@@ -16330,7 +16314,7 @@ sort: original
 必须立刻	bxlk
 别想离开	bxlko
 表现拉胯	bxlkv
-被安利了	bxllo
+被安利了	bxlloo
 不限流量	bxllv
 玻尔理论	bxllvu
 不想聊了	bxllvv
@@ -16355,8 +16339,7 @@ sort: original
 悲喜两重天	bxlti
 被吓了一跳	bxlto
 博鳌论坛	bxltu
-本想来带他	bxltv
-本想来带她	bxltvv
+本想来带他	bxltvv
 白学了	bxluoa
 狴犴令	bxluui
 白熬了	bxluva
@@ -16367,9 +16350,9 @@ sort: original
 不想理我	bxlw
 本小利微	bxlwv
 本想来带我	bxlwvv
-北欧两项	bxlxi
 便携旅行	bxlxii
 步行路线	bxlxiu
+北欧两项	bxlxiv
 必须履行	bxlxo
 不想联系	bxlxv
 不信拉倒啊	bxlxvi
@@ -16420,7 +16403,7 @@ sort: original
 北欧女神	bxnei
 不信你试试	bxnev
 本性难改	bxngv
-北小年	bxnii
+北小年	bxniiu
 贝尔纳代斯基	bxnja
 变性凝胶	bxnjo
 不信你就	bxnjv
@@ -16447,8 +16430,8 @@ sort: original
 不消片刻	bxpkv
 不按牌理	bxpl
 别瞎喷	bxpoi
-保险凭证	bxpq
-报销凭证	bxpqi
+保险凭证	bxpqi
+报销凭证	bxpqii
 币安平台	bxptu
 不削皮	bxpvia
 别想骗我	bxpw
@@ -16676,8 +16659,7 @@ sort: original
 不写文字	bxwzvo
 剥削性	bxxaio
 败兴而	bxxaov
-巴西乡	bxxav
-边雄乡	bxxava
+巴西乡	bxxava
 饱学秀才	bxxc
 保险额度	bxxdi
 报销额度	bxxdii
@@ -16765,7 +16747,6 @@ sort: original
 便下襄阳向洛阳	bxxyi
 百姓安居乐业	bxxyva
 办奥运	bxyau
-辟邪玉	bxyav
 表现一般	bxybv
 不信也罢	bxybvi
 不限于此	bxyc
@@ -16809,9 +16790,8 @@ sort: original
 白雪阳春	bxyjuv
 碧霞元君	bxyjvv
 步行游览	bxyliu
-暴雪娱乐	bxylo
 被吸引了	bxyloo
-别熬夜了	bxylov
+暴雪娱乐	bxylov
 百信云龙	bxylvi
 表现优良	bxylvv
 陛下亦宜自谋	bxyma
@@ -17057,7 +17037,6 @@ sort: original
 保养得很好	bydhio
 表扬大会	bydhv
 不宜帝豪	bydhvo
-保佑的	bydiiu
 必要的证据	bydjo
 半妖的夜叉姬	bydjoa
 别样的风景	bydjov
@@ -17177,7 +17156,6 @@ sort: original
 不予受理	byelva
 毕业生就业率	byelvi
 本意是为了	byelvo
-不要什么	byem
 抱愚守迷	byemii
 八月十日	byemu
 八月十八日	byemuu
@@ -17185,7 +17163,7 @@ sort: original
 毕业生规模	byemvi
 本意是什么	byemvo
 不用上班吗	byemvu
-不要说什么	byemvv
+不要什么	byemvv
 白衣少女	byenuo
 半以上	byeoai
 被冤杀	byeoou
@@ -17277,8 +17255,7 @@ sort: original
 不要反抗	byfk
 不要封控	byfkv
 编译指令	byfla
-把衣服脱了	byfli
-把衣服脱下来	byflio
+把衣服脱了	byflio
 被依法行政拘留	byflo
 兵以诈立	byflu
 备一份礼	byfluv
@@ -17290,7 +17267,6 @@ sort: original
 布衣之怒	byfn
 补一份	byfovi
 被严重	byfovu
-被一种	byfovu
 毕业分配	byfpv
 不演反派	byfpva
 巴渝风情	byfqa
@@ -17626,11 +17602,10 @@ sort: original
 不要考验	bykyvv
 滨阳里	bylaai
 巴约龙	bylaav
-不用了吧	bylb
 巴耶利巴	bylba
-不越雷池半步	bylbv
+不用了吧	bylbv
 毕业了吧	bylbvi
-不越雷池一步	bylbvv
+不越雷池半步	bylbvv
 不要乱猜	bylcv
 不要脸的	byld
 必要劳动	byldo
@@ -18521,8 +18496,7 @@ sort: original
 八字还没有一撇	bzhpuo
 不做核酸	bzhsv
 败子回头	bzhta
-不再回头	bzhtv
-不在乎他	bzhtvv
+不再回头	bzhtvv
 本泽虎	bzhvai
 不咋会	bzhvo
 不咋好	bzhvoa
@@ -25444,9 +25418,8 @@ sort: original
 都不是好人	dberuv
 第八十三	dbesu
 第八十四	dbesuu
-第八十条	dbet
-第八十二条	dbetu
-第八十一条	dbetuu
+第八十条	dbetu
+第八十二条	dbetuu
 都不是问题	dbetuv
 地表水体	dbetv
 多波束	dbeuav
@@ -33383,8 +33356,7 @@ sort: original
 大肠包小肠	djbjvu
 搭建博客	djbki
 冻成冰块	djbkov
-掂斤簸两	djbli
-掂斤播两	djbliu
+掂斤簸两	djbliu
 低成本高效率	djbliv
 等级不够了	djblua
 殚精毕力	djblvo
@@ -34344,8 +34316,7 @@ sort: original
 低醇啤酒	djpjiv
 单集片长	djpjoi
 单程票价	djpjou
-当场排卵	djpli
-电机频率	djpliv
+当场排卵	djpliv
 定计铺谋	djpmoo
 地产泡沫	djpmv
 大脚婆娘	djpnv
@@ -36186,7 +36157,6 @@ sort: original
 得了奖	dljuao
 多了解	dljuau
 都灵城	dljuav
-第六集	dljuoi
 得利捷	dljuu
 的脸颊	dljuuv
 丹棱街	dljuvu
@@ -37036,8 +37006,8 @@ sort: original
 到了炎热的夏天	dlytv
 多了一	dlyuav
 多利羊	dlyuuo
-德露苑	dlyuv
 的来源	dlyuva
+德露苑	dlyuvi
 东罗园	dlyvii
 东留营	dlyvui
 大理院	dlyvva
@@ -37367,7 +37337,6 @@ sort: original
 戴面罩	dmfuvi
 东马庄	dmfvao
 大麻烦	dmfvoo
-豆焖饭	dmfvou
 大名府	dmfvuo
 电码防伪	dmfwiv
 盗墓之王	dmfwoi
@@ -37580,7 +37549,6 @@ sort: original
 都没留	dmluau
 都迷路	dmluoo
 多猛烈	dmluuv
-大马路	dmlvao
 大目连	dmlviv
 大名路	dmlvuo
 到面率	dmlvvo
@@ -37722,7 +37690,7 @@ sort: original
 玳瑁色的	dmsd
 达姆斯高	dmsg
 蒂蒙斯	dmsiiv
-倒霉死	dmsiv
+倒霉死	dmsivv
 当冒死以谏	dmsjii
 达曼斯基	dmsjv
 倒霉死嘞	dmsliv
@@ -43440,7 +43408,6 @@ sort: original
 都兴奋	dxfuov
 大辛庄	dxfvoo
 达尔肤	dxfvuu
-大雪至	dxfvvv
 短信服务	dxfw
 对象服务	dxfwa
 电信服务	dxfwi
@@ -45373,7 +45340,6 @@ sort: original
 第一卷	dyjuvo
 第一讲	dyjuvo
 第一场	dyjuvv
-第一辑	dyjuvv
 大源街	dyjvau
 大圆肌	dyjviu
 杜寅杰	dyjvov
@@ -46514,7 +46480,6 @@ sort: original
 动作规则	dzgzvi
 洞子货	dzhaa
 邓子恢	dzhaao
-都在候补	dzhbuv
 多栽花少栽刺	dzhc
 电子汇兑	dzhdia
 递增函数	dzheov
@@ -47878,7 +47843,6 @@ sort: original
 申办奥运会	ebxhi
 是被陷害	ebxhoo
 山巴乡	ebxiaa
-使绊儿	ebxiau
 使不安	ebxivo
 搠笔巡街	ebxjiu
 市不二价	ebxjov
@@ -48467,7 +48431,6 @@ sort: original
 湿地保护条例	edblav
 山地部落	edbliv
 水电部门	edbmai
-山东拜年	edbniv
 啥都不怕	edbpou
 十大帮派	edbpu
 湿地保护区	edbqav
@@ -48561,7 +48524,6 @@ sort: original
 湿度低	eddaoi
 圣诞岛	eddaou
 收得到	eddauv
-收到的	eddavu
 收达到	eddavv
 说得对吧	eddbou
 十大地标	eddbu
@@ -48820,7 +48782,6 @@ sort: original
 实地指导	edfdov
 十大重点	edfdu
 十大专项行动	edfduv
-史蒂夫纳什	edfeii
 实弹发射	edfeoa
 闪电反射	edfeoi
 首度发声	edfeoo
@@ -49946,7 +49907,6 @@ sort: original
 市第二人民医院	edxyou
 睡到现在	edxz
 深度协作	edxza
-神的儿子	edxzo
 圣诞叶	edyaoo
 深调研	edyaov
 圣地亚	edyavv
@@ -50417,7 +50377,6 @@ sort: original
 时疏时密	eeemo
 神是什么	eeemoo
 事实是什么	eeemv
-上市商品	eeepio
 时尚饰品	eeepoi
 实时视频	eeepoo
 手势识别器	eeeqii
@@ -51662,7 +51621,6 @@ sort: original
 十分地符合	efdhu
 十分地厉害	efdhuu
 示范得好	efdhv
-少发点	efdiai
 手中的	efdiiu
 舒福德	efdiou
 上周的	efdiuu
@@ -52149,7 +52107,7 @@ sort: original
 十分尖锐	efjruu
 书中角色	efjsai
 身份角色	efjsu
-树之祭祀	efjsv
+树之祭祀	efjsvo
 陕飞集团	efjt
 水质监测系统	efjta
 树脂浇筑体	efjtv
@@ -52659,7 +52617,6 @@ sort: original
 十分喜欢	efxhuu
 省防汛	efxiaa
 手中线	efxiia
-上执行	efxiiu
 尚志县	efxivi
 省专项	efxivv
 收发信机	efxjaa
@@ -53831,7 +53788,6 @@ sort: original
 社会参与	ehcyo
 社会存在	ehcz
 属虎的	ehdaiu
-收货地	ehdaiv
 属猴的	ehdauu
 深厚的	ehdav
 水火刀兵	ehdba
@@ -54954,7 +54910,7 @@ sort: original
 生化需氧量	ehxlu
 生活系列	ehxlua
 生化系列	ehxlui
-上和下睦	ehxm
+上和下睦	ehxmi
 世行项目	ehxmv
 水户香奈	ehxnao
 时候下	ehxoiv
@@ -56129,8 +56085,8 @@ sort: original
 时机还不成熟	ejheov
 生产函数	ejheuo
 生成函数	ejheuv
-手机话费	ejhfi
 什锦烩饭	ejhfii
+手机话费	ejhfiv
 数据恢复	ejhfo
 数据划分	ejhfoi
 事件回调机制	ejhfv
@@ -56546,7 +56502,6 @@ sort: original
 世纪联华	ejlhva
 使出了	ejliaa
 使劲拉	ejliai
-使出来	ejliav
 尚俭路	ejliio
 伸长量	ejliuo
 手机里	ejlivi
@@ -56932,7 +56887,6 @@ sort: original
 升降旗时间	ejqjua
 生产期间	ejqjuo
 束住	ejqjvi
-枢机主教	ejqjvv
 舒气	ejqkiu
 束起	ejqkvv
 输棋	ejqkvv
@@ -57297,7 +57251,7 @@ sort: original
 石经幢	ejwvai
 输出物	ejwvau
 盛家湾	ejwvo
-石匠锤	ejwvv
+石匠锤	ejwvvi
 伸出窗外	ejwwia
 手机旺旺	ejwwiv
 市场传闻	ejwwov
@@ -57389,8 +57343,7 @@ sort: original
 手就行	ejxiou
 上军校	ejxiov
 山脚儿	ejxiuu
-水晶虾饺	ejxja
-水晶蟹粉卷	ejxjao
+水晶虾饺	ejxjao
 省级先进	ejxjia
 手机系统升级	ejxjiv
 数据下降	ejxjoi
@@ -58333,7 +58286,7 @@ sort: original
 受了不少	elbeu
 实力不够	elbgo
 述廉报告	elbgv
-神乐坂惠	elbho
+神乐坂惠	elbhou
 生理变化	elbhu
 生了宝宝后	elbhua
 山陵崩	elbiai
@@ -58362,7 +58315,6 @@ sort: original
 数量标准	elbqo
 沙隆巴斯	elbsaa
 少林八宝酥	elbsi
-说了不算	elbsoa
 首轮比赛	elbsov
 输了比赛	elbsv
 省略不提	elbt
@@ -58534,7 +58486,6 @@ sort: original
 失落的龙约	eldyui
 上拉电阻	eldzi
 赎了身	eleaau
-刷脸书	eleaua
 上了十天班	elebi
 说睡	elebo
 生了什么病	elebu
@@ -58776,8 +58727,7 @@ sort: original
 施乐公司	elgso
 神罗公司	elgsoi
 湿了个透	elgtaa
-摔了个跟头	elgti
-摔了跟头	elgtia
+摔了个跟头	elgtia
 设了个套	elgto
 梳了个油头	elgtva
 升了官	elguao
@@ -58819,9 +58769,9 @@ sort: original
 矢量函数	elheuo
 顺利会师	elheuu
 蜃楼海市	elhev
-十里红妆	elhf
 少了很多麻烦	elhfi
 神裂火织	elhfo
+十里红妆	elhfu
 水利行业强监管	elhga
 实力还不够	elhgoa
 树立行业标杆	elhgv
@@ -58878,7 +58828,6 @@ sort: original
 蛇绿混杂	elhzia
 数落孩子	elhzo
 生了孩子	elhzu
-恕老臣	eljauv
 双林街	eljavu
 水陆俱备	eljba
 上了九天班	eljbia
@@ -59084,7 +59033,6 @@ sort: original
 神离貌合	elmhoo
 睡了么	elmiau
 睡莲目	elmiii
-省略吗	elmiio
 双梁门式起重机	elmja
 史莱姆与地下城	elmjii
 视力明显下降	elmjoa
@@ -59100,15 +59048,15 @@ sort: original
 纱丽迷情	elmqa
 史莱姆枪	elmqi
 手里没钱	elmqii
-申论模拟题	elmti
+申论模拟题	elmtio
 试了没问题	elmto
 生了没	elmuaa
 射里面	elmuiv
 输了吗	elmva
 爽了没	elmvaa
-矢量模型	elmx
 水力模型	elmxa
-黍离麦秀	elmxu
+矢量模型	elmxu
+黍离麦秀	elmxuo
 失了面子	elmzu
 失路迷踪	elmzuo
 说来牛逼	elnbo
@@ -59266,7 +59214,7 @@ sort: original
 闪亮三姊妹	elsmo
 生来死去	elsq
 少林寺传奇	elsqi
-世联赛	elsvv
+世联赛	elsvvo
 双溜索乡	elsxa
 深蓝色系	elsxai
 少林寺武校	elsxi
@@ -59367,7 +59315,6 @@ sort: original
 湿了鞋	elxaav
 水岭乡	elxaia
 双路乡	elxaoa
-沙梨乡	elxaua
 双联系	elxavu
 史料选编	elxbi
 神劳形瘁	elxcoi
@@ -59428,7 +59375,7 @@ sort: original
 税率型	elxuov
 甩两下	elxuvv
 杉岭乡	elxvia
-石梨乡	elxvu
+石梨乡	elxvua
 刷量行为	elxwao
 上了新闻	elxwi
 十里香茶	elxwui
@@ -59644,11 +59591,11 @@ sort: original
 士马饱腾	embtv
 盛美半导体	embtvo
 什么不能吃	embwi
-生命保险	embx
 什么把戏	embxi
 什么保险	embxiu
 数码宝贝儿	embxo
-生命不息	embxu
+生命保险	embxu
+生命不息	embxui
 疏密不一	embya
 水木本源	embyav
 什么保养	embyi
@@ -59856,7 +59803,7 @@ sort: original
 什么时刻	emekiu
 时慢时快	emeko
 石门水库	emekvo
-书面审理	emela
+书面审理	emelav
 什么事了	emeli
 什么时候来	emeliu
 水磨石地面	ememao
@@ -59875,8 +59822,7 @@ sort: original
 水磨石地坪	emepao
 什么视频	emepi
 什么水平	emepiu
-什么是爱情	emeqi
-什么时候回去	emeqiu
+什么是爱情	emeqiu
 失没失去	emequ
 什么是人	emeri
 什么是好人	emeriu
@@ -60133,7 +60079,7 @@ sort: original
 什么坏心思	emhsiu
 时日曷丧	emhso
 神秘海域四	emhsou
-书面合同	emhta
+书面合同	emhtav
 什么话题	emhti
 柿面糊塌	emhtv
 什么好吃	emhwi
@@ -60284,7 +60230,7 @@ sort: original
 数码荔枝	emlfo
 奢靡浪费	emlfv
 莎弥拉	emlia
-睡眠力	emlii
+睡眠力	emliia
 什么蓝	emliui
 什么来	emliuv
 什么垃圾	emlji
@@ -60310,10 +60256,9 @@ sort: original
 生日蜡烛	emlqu
 水墨兰亭	emlta
 水木兰亭	emltav
-什么来头	emlti
-什么轮胎	emltiu
+什么来头	emltiu
 甩卖啦	emluuo
-寿民路	emlva
+寿民路	emlvao
 盛明兰	emlvoo
 什么礼物	emlwi
 神秘礼物	emlwo
@@ -60321,8 +60266,7 @@ sort: original
 什么理想	emlxiu
 神秘旅行	emlxo
 生命伦理学	emlxu
-什么理由	emlyi
-什么领域	emlyiu
+什么理由	emlyiu
 说明理由	emlyo
 数码录音	emlyov
 什么乱七八糟	emlz
@@ -60669,8 +60613,8 @@ sort: original
 生命安全	emxqu
 睡眠耳塞	emxsi
 涉密信息系统	emxtao
-什么心态	emxti
 睡眠系统	emxtii
+什么心态	emxtiu
 市面萧条	emxtov
 生命系统	emxtu
 输煤系统	emxtvo
@@ -60779,7 +60723,7 @@ sort: original
 受命于天	emytu
 舜日尧天	emytuo
 枢密院	emyvoa
-树木园	emyvv
+树木园	emyvvi
 什么疑问	emywi
 什么愿望	emywiu
 生日愿望	emywu
@@ -63129,7 +63073,7 @@ sort: original
 傻站在	eqziov
 失去踪迹	eqzju
 生长最快	eqzku
-傻站在那里	eqzl
+傻站在那里	eqzli
 傻站在那	eqzn
 兽穷则啮	eqzno
 是住在	eqzoiv
@@ -64037,8 +63981,8 @@ sort: original
 神通不敌业力	etblo
 石头部落	etblv
 升堂拜母	etbm
-史坦布莱纳	etbn
-史坦布瑞纳	etbni
+史坦布莱纳	etbni
+史坦布瑞纳	etbniv
 试题标准	etbq
 上调标准	etbqi
 受托保管人	etbr
@@ -65360,11 +65304,11 @@ sort: original
 收为己用的意思	ewjsao
 双重角色	ewjsau
 生物竞赛	ewjsuu
-首创集团	ewjt
 涉外经济合同	ewjta
 上传截图	ewjti
 省委讲师团	ewjtiu
-室温超导体	ewjto
+首创集团	ewjto
+室温超导体	ewjtoa
 事务处理系统	ewjtv
 双重加持	ewjwa
 省委常委	ewjwi
@@ -66422,8 +66366,7 @@ sort: original
 陕西分行	exfhav
 睡醒之后	exfhi
 手续费返还	exfhia
-数学符号	exfho
-施洗者约翰	exfhoa
+数学符号	exfhoo
 省消防	exfiaa
 上新庄	exfioo
 使旋转	exfiov
@@ -66829,10 +66772,10 @@ sort: original
 实现了机械化	exlho
 实现了智能化	exlhov
 稍显落后	exlhu
-上下楼	exli
 上学了	exlioa
 尚爱路	exliuo
 山西路	exlivo
+上下楼	exlivv
 书香蓝郡	exljau
 上行列车	exlji
 省下来的时间	exljiv
@@ -67979,7 +67922,6 @@ sort: original
 爽言爽语	eyeyvo
 晒衣绳子	eyez
 圣妖传	eyfaai
-水运费	eyfava
 水域中	eyfavi
 疏于防备	eyfba
 使用方便	eyfbi
@@ -69358,7 +69300,7 @@ sort: original
 实在不行的话	ezbhov
 舍卒保车	ezbjio
 数字变焦	ezbjoo
-少比	ezbki
+少比	ezbkiv
 数组遍历	ezblo
 数字版权管理	ezbloo
 实在不行了	ezblov
@@ -78164,7 +78106,6 @@ sort: original
 中国作家协会	fgzhi
 中国藏歌会	fgzhii
 摘果子	fgziia
-非工作	fgzivi
 法国作家	fgzja
 飞觥走斝	fgzjau
 中国最具	fgzji
@@ -80539,7 +80480,6 @@ sort: original
 风景路	fjluoo
 周几了	fjluua
 周嘉洛	fjluva
-知春路	fjluvo
 丰产路	fjlvoo
 志成路	fjlvvo
 至今流传	fjlwvi
@@ -83346,9 +83286,9 @@ sort: original
 飞龙探云手	flteav
 中旅体育旅行社	flteio
 重力脱水	flteu
-法律体制	fltf
-治疗脱发	fltfa
+法律体制	fltfa
 浮力调整装置	fltfaa
+治疗脱发	fltfao
 治理体制	fltfav
 分量太重	fltfu
 直流调速装置	fltfua
@@ -88062,7 +88002,7 @@ sort: original
 这他妈也行	ftmx
 这他妈的也行	ftmxo
 富田美忧	ftmy
-烦天恼地	ftnd
+烦天恼地	ftndo
 飞天女警	ftnja
 直筒牛仔裤	ftnku
 反弹能力	ftnl
@@ -96287,7 +96227,6 @@ sort: original
 搞定了没有	gdlyi
 狗丢了呀	gdlyuu
 股东利益	gdlyuv
-更多来源	gdlyvu
 感动了无数网友	gdlyvv
 国盾量子	gdlziu
 关到笼子	gdlzo
@@ -97027,7 +96966,6 @@ sort: original
 供水保证率	geblia
 关税壁垒	geblo
 割舍不了	gebloi
-工伤保险费率	geblvi
 故上兵伐谋	gebmui
 工商部门	gebmv
 个十百千	gebqi
@@ -97164,7 +97102,6 @@ sort: original
 宫水神社	geeeoa
 各社	geeeuo
 刚说什么来着	geefio
-格式设置	geefvv
 工伤事故	geeg
 公伤事故	geegu
 改善生活	geeha
@@ -97198,14 +97135,13 @@ sort: original
 高山社区	geeqoi
 各省市自治区	geequi
 各生	geeruu
-过失杀人	geerv
+过失杀人	geervu
 蛊身圣童	geeti
 关税上调	geeto
 关上水龙头	geetoi
 更省时	geevio
 更省事	geeviv
 岗哨守卫	geewio
-共生生物	geewvu
 挂失手续	geexiu
 干啥啥不行	geexvo
 过双十一	geey
@@ -97494,8 +97430,8 @@ sort: original
 广顺路	gelouo
 怪石岭	gelovi
 怪事连篇	gelpo
-股市论谈	geltu
 告上了法庭	geltui
+股市论谈	geltuo
 告上了	geluia
 谷山路	geluio
 过时了	gelvoa
@@ -100504,7 +100440,7 @@ sort: original
 规划落地	ghldvv
 光辉历史	ghlei
 盖勒	ghleov
-根号六十	ghlev
+根号六十	ghlevo
 共和历史	ghlevu
 规划落实	ghlevv
 勾画了一幅	ghlfu
@@ -100706,7 +100642,7 @@ sort: original
 公会系统	ghxtu
 规划系统	ghxtv
 更换系统	ghxtvi
-逛会儿	ghxui
+逛会儿	ghxuiu
 干海乡	ghxvaa
 桂花巷	ghxviv
 干哈啊	ghxvoo
@@ -101216,7 +101152,7 @@ sort: original
 关键事	gjeoiv
 郭家厍	gjeoov
 高教授	gjeoui
-高金食品	gjepo
+高金食品	gjepoi
 工程食品	gjepv
 国际时政	gjeqia
 刚介守正	gjeqii
@@ -102268,7 +102204,7 @@ sort: original
 高加索地区	gjsqo
 高加索人	gjsr
 干姬松茸	gjsrv
-高级搜索	gjsso
+高级搜索	gjssoa
 公交三公司	gjssuo
 古剑三	gjsui
 古剑四	gjsuii
@@ -103377,7 +103313,7 @@ sort: original
 干练的	gldvau
 过冷度	gldvoo
 格兰德	gldvou
-过老的	gldvu
+过老的	gldvuu
 管理队伍	gldwu
 过了端午	gldwva
 功率单位	gldwvo
@@ -103826,8 +103762,7 @@ sort: original
 盖丽丽	gllovv
 过辣	gllsvo
 管理论坛	glltu
-过了两天	glltv
-过了两三天	glltva
+过了两天	glltva
 古浪路	gllua
 古林里	glluvi
 过滤率	gllvao
@@ -104041,7 +103976,7 @@ sort: original
 公了私了	glslu
 过了三年	glsnva
 光禄寺卿	glsqi
-格罗斯让	glsrv
+格罗斯让	glsrvi
 过了三十岁	glssva
 桂林酸笋	glssvv
 隔离三天	glsta
@@ -105077,7 +105012,7 @@ sort: original
 跟你抱歉	gnbqo
 功能不全	gnbqv
 概念不清	gnbqvi
-过年补贴	gnbt
+过年补贴	gnbtv
 更牛逼	gnbvu
 工农兵学	gnbx
 给你报销	gnbxa
@@ -106376,7 +106311,6 @@ sort: original
 郭正亮	gqlovo
 古曲路	gqlui
 古长老	gqluu
-刮起了	gqluva
 公正路	gqluvo
 箍起来	gqluvv
 更强了	gqlva
@@ -107424,7 +107358,7 @@ sort: original
 公私两利	gsllu
 公司理念	gslnu
 公司联系人	gslr
-钢丝螺套	gslt
+钢丝螺套	gslti
 更骚了	gslva
 甘肃路	gslvao
 攻速流	gslvva
@@ -108181,7 +108115,7 @@ sort: original
 古田希	gtxui
 公塘乡	gtxuva
 甘田乡	gtxvia
-龚廷贤	gtxvu
+龚廷贤	gtxvui
 甘塘乡	gtxvva
 给他希望	gtxwai
 个体行为	gtxwi
@@ -109097,7 +109031,6 @@ sort: original
 公安部网	gxbwu
 高校办学	gxbxo
 关系不和谐	gxbxou
-肝细胞癌	gxbxua
 共享办奥	gxbxv
 孤星伴月	gxbya
 光而不耀	gxbyiv
@@ -109839,7 +109772,7 @@ sort: original
 高性能文件系统	gxnt
 耿潇男	gxnvai
 感谢你	gxnvoi
-搞笑诺贝尔	gxnx
+搞笑诺贝尔	gxnxi
 隔靴挠痒	gxnya
 关系破冰	gxpbo
 高校排行榜	gxpbov
@@ -111041,7 +110974,6 @@ sort: original
 故意气你	gyqnuo
 高院长	gyqoau
 高友振	gyqovi
-高要求	gyqovv
 惯于欺骗	gyqpov
 国有企业经营权	gyqqiv
 高压气枪	gyqqo
@@ -112156,7 +112088,7 @@ sort: original
 号被盗了	hbdloo
 喝不动了	hbdlov
 辉点	hbdmii
-还不到两年	hbdn
+还不到两年	hbdnv
 吼爆弹	hbdooa
 号被盗	hbdooo
 喝白的	hbdou
@@ -113526,7 +113458,7 @@ sort: original
 好大的雪	hddxav
 换点东西	hddxi
 获得第二	hddxiu
-喝的东西	hddxo
+喝的东西	hddxou
 很懂得感恩	hddxuo
 横笛短箫	hddxv
 好大的雨	hddya
@@ -113591,7 +113523,6 @@ sort: original
 还动什么	hdemvv
 红豆双皮奶	hdena
 喝得少	hdeoui
-喝的是	hdeouo
 花多少钱	hdeqiu
 互动社区	hdeqvv
 红顶商人	hdera
@@ -114134,7 +114065,7 @@ sort: original
 回得来吗	hdlmi
 获得了什么	hdlmiu
 会带来什么	hdlmiv
-喝多了吗	hdlmo
+喝多了吗	hdlmou
 横刀立马	hdlmva
 好点了呢	hdln
 好点了内	hdlna
@@ -114678,7 +114609,7 @@ sort: original
 获得用户	hdyhiu
 邯郸银行	hdyhvo
 何导演	hdyia
-何德云	hdyiu
+何德云	hdyiuv
 回到院	hdyiva
 华东野战军	hdyj
 获得一等奖	hdyji
@@ -114867,7 +114798,7 @@ sort: original
 红烧鲍鱼	hebya
 海参鲍鱼	hebyaa
 荒时暴月	hebyio
-恒盛泵业	hebyo
+恒盛泵业	hebyov
 横尸遍野	hebyv
 黄山白岳	hebyvi
 还是不要	hebyvo
@@ -114927,7 +114858,6 @@ sort: original
 华盛顿联队	heddiv
 火山地震带	heddoi
 好说歹说	hedeao
-浑身都是	hedeau
 华盛顿市	hedeiv
 号是多少	hedeoo
 猴神大叔	hedeuo
@@ -115495,7 +115425,6 @@ sort: original
 回收利用	helyia
 华山龙湖苑	helyii
 火烧连营	helyoo
-亥豕鲁鱼	helyov
 胡说乱语	helyuo
 黄山旅游	helyvi
 还是老样	helyvo
@@ -115518,7 +115447,7 @@ sort: original
 好什么好	hemha
 喝什么茶好	hemho
 还是没货	hemhvo
-虎鲨目	hemia
+虎鲨目	hemiai
 海上日出	hemja
 浑身没劲	hemjau
 喝什么酒	hemjo
@@ -115530,7 +115459,7 @@ sort: original
 黑市买卖	hemmio
 还是没怎么	hemmvo
 还是没能	hemnv
-喝水吗	hemoa
+喝水吗	hemoao
 喊什么	hemoiu
 火山鸣泉	hemq
 浑身没力气	hemqa
@@ -115844,7 +115773,6 @@ sort: original
 鸿盛新城	hexjav
 回首向来萧瑟处	hexjio
 盒儿	hexjiu
-护士小姐	hexjiv
 何夕	hexkiu
 海上巡逻	hexla
 婚纱系列	hexlaa
@@ -117665,7 +117593,6 @@ sort: original
 怀斯	hgskov
 核苷酸序列	hgslvi
 会告诉你	hgsniu
-豪格松	hgsov
 黄骨髓	hgsvii
 护国寺小吃	hgswi
 韩国三星	hgsx
@@ -117913,7 +117840,6 @@ sort: original
 好好保重身体	hhbta
 很好吧	hhbuao
 黄海波	hhbvaa
-还好吧	hhbvao
 还花呗	hhbvio
 好好把握	hhbwaa
 火红不倒翁	hhbwoa
@@ -118996,7 +118922,7 @@ sort: original
 回家的路	hjdli
 花家地北里	hjdlio
 候机大楼	hjdliv
-呼叫大佬	hjdlo
+呼叫大佬	hjdloo
 很长的路	hjdluu
 环城东路	hjdlv
 还记得啦	hjdlvo
@@ -119042,9 +118968,9 @@ sort: original
 狐厂大拷问	hjdwu
 还记得我	hjdwvo
 环境调查	hjdwvv
-合成代谢	hjdx
 海军大校	hjdxa
-合家大小	hjdxi
+合成代谢	hjdxi
+合家大小	hjdxio
 很简单啊	hjdxu
 很讲道理啊	hjdxuo
 环境毒理学	hjdxv
@@ -119932,7 +119858,6 @@ sort: original
 回城香	hjxivu
 汉长安城	hjxjau
 华景新城	hjxjio
-后进先出	hjxjuv
 环境系统工程	hjxjvv
 合家安康	hjxkio
 阖家幸福安康	hjxkoo
@@ -120793,10 +120718,10 @@ sort: original
 欢乐生肖	hlexau
 慌了神儿	hlexo
 后来上了大学	hlexu
-合理使用	hley
 红了双眼	hleya
 欢乐盛宴	hleyau
-花莲师范学院	hleyi
+合理使用	hleyi
+花莲师范学院	hleyii
 恒立实业	hleyo
 喝凉水都塞牙	hleyoo
 河流桌	hlfaai
@@ -121255,7 +121180,6 @@ sort: original
 葫芦里卖什么药	hllyii
 合理利用	hllyiv
 哗啦啦的声音	hllyoo
-哈利路亚	hllyou
 喝了拉肚子	hllzoa
 忽略了孩子	hllzu
 红浪漫	hlmaaa
@@ -121787,7 +121711,7 @@ sort: original
 缓慢的速度	hmdda
 荒漠地带	hmddi
 黑名单制度	hmddiu
-祸莫大于轻敌	hmddo
+祸莫大于轻敌	hmddoi
 昏迷倒地	hmddu
 还没打到	hmddva
 画面对比度	hmddvv
@@ -121832,7 +121756,7 @@ sort: original
 害民蠹政	hmdqoa
 皇马队长	hmdqu
 毁灭地球	hmdquv
-海马地毯	hmdt
+海马地毯	hmdta
 韩蒙德	hmduiu
 毁灭盾	hmduvu
 还没对	hmdvaa
@@ -121840,8 +121764,8 @@ sort: original
 红日当午	hmdwao
 还没的吃	hmdwv
 还没等我	hmdwva
-缓慢地前行	hmdx
-骇目动心	hmdxa
+缓慢地前行	hmdxa
+骇目动心	hmdxai
 合目的性	hmdxi
 豪民大姓	hmdxo
 还没到啊	hmdxv
@@ -121984,7 +121908,7 @@ sort: original
 黑玫瑰咖啡	hmgfi
 豪门贵宅	hmgfo
 后面跟着	hmgfu
-黑命贵不贵	hmgg
+黑命贵不贵	hmggi
 虎门港管委会	hmghi
 还没更新好	hmghv
 蛤蟆广	hmgiio
@@ -122080,13 +122004,11 @@ sort: original
 红毛城	hmjauv
 豪门俱乐部	hmjbo
 槐茂酱菜	hmjcv
-黄杰	hmjd
 花木街道	hmjdi
 黑脉蛱蝶	hmjdiu
 花木基地	hmjdiv
-哈米吉多顿	hmjdo
-还没彻底	hmjdv
-还没出道	hmjdva
+黄杰	hmjdv
+还没彻底	hmjdva
 画面纯净度	hmjdvv
 红日初升	hmjea
 豪门巨室	hmjeoo
@@ -122306,9 +122228,8 @@ sort: original
 互蒙其利	hmql
 海绵切割系列	hmqla
 互谋其利	hmqlv
-还没去拿	hmqn
-还没起床呢	hmqnv
-还没起来呢	hmqnva
+还没去拿	hmqnv
+还没起床呢	hmqnva
 互免签证	hmqq
 航母战斗群	hmqqu
 还没确诊	hmqqv
@@ -122366,7 +122287,7 @@ sort: original
 或明天	hmtvov
 还没踢完	hmtw
 还没填完	hmtwv
-缓慢通行	hmtxa
+缓慢通行	hmtxao
 很没体验啊	hmtxu
 虎门条约	hmtyi
 含米特语	hmtyio
@@ -122660,7 +122581,7 @@ sort: original
 虎年大吉大利	hndli
 黄泥掉进裤裆里	hndlv
 黄泥掉在裤裆里	hndlva
-喊你弟	hndoi
+喊你弟	hndoio
 喊你爹	hndoiu
 海南地区	hndqa
 河南地区	hndqau
@@ -122972,12 +122893,11 @@ sort: original
 虎年摸虎头	hnmt
 很纳闷	hnmua
 还能买	hnmvaa
-怀念母校	hnmxo
+怀念母校	hnmxoi
 和你没关系	hnmxu
 河南牧业	hnmya
 回奶奶家	hnnji
 很难那么	hnnmu
-喊你娘	hnnoia
 很拗	hnnqu
 胡闹闹	hnnuo
 湖南农业大学	hnnxa
@@ -123107,7 +123027,7 @@ sort: original
 很闲	hnxmuo
 还能行吗	hnxmv
 还能行么	hnxmva
-亨尼西	hnxoa
+亨尼西	hnxoav
 户内箱	hnxoiu
 河南西平	hnxp
 海南行政区	hnxqa
@@ -124666,11 +124586,11 @@ sort: original
 好速度	hsdavo
 红色电波	hsdba
 红色地标	hsdbau
-灰色地带	hsdd
 红色的土地	hsdda
 黑色大地	hsddi
 黑色地带	hsddiu
-划算得多	hsddv
+灰色地带	hsddv
+划算得多	hsddvu
 红色的书	hsdea
 魂锁典狱长锤石	hsdevi
 黑色的长发	hsdfi
@@ -124741,7 +124661,7 @@ sort: original
 横三竖四	hsesv
 红色石头	hset
 黑色石头	hseti
-核酸筛查	hsew
+核酸筛查	hsewv
 活色生香	hsexa
 海宿山行	hsexao
 回宿舍休息	hsexi
@@ -124899,7 +124819,7 @@ sort: original
 核酸了吗	hslmv
 核酸了没	hslmvv
 害死了	hslova
-虎死留皮	hslpi
+虎死留皮	hslpiv
 黑色链条	hslt
 航四路	hsluio
 核司令	hslva
@@ -124921,9 +124841,9 @@ sort: original
 还算满意	hsmyv
 红色娘子军	hsnj
 黑色牛仔裤	hsnki
-好色男女	hsnn
+好色男女	hsnna
 黑色牛仔外套	hsnt
-哈桑纳尔	hsnx
+哈桑纳尔	hsnxo
 核酸排队	hspd
 花色品种	hspf
 花薮坪	hspii
@@ -124968,7 +124888,7 @@ sort: original
 活死人黎明	hsrma
 齁死人	hsru
 黄思瑞	hsrvi
-活死人之夜	hsry
+活死人之夜	hsrya
 黑色素细胞	hssbi
 黑色色调	hssd
 红色塑料袋	hssda
@@ -124978,7 +124898,7 @@ sort: original
 蛤丝	hsski
 黑色素瘤	hssli
 还搜索了	hsslv
-哈撒	hssso
+哈撒	hsssoi
 黄色素	hssvuv
 烩三丝鱼翅	hssw
 黑色丝袜	hsswi
@@ -125029,8 +124949,8 @@ sort: original
 黄色小说	hsxev
 黑色西装	hsxfi
 黑色校规	hsxgi
-黄色笑话	hsxh
 黑色系期货	hsxhi
+黄色笑话	hsxhv
 黑色心	hsxiuo
 贺岁喜剧	hsxja
 活塞行程	hsxjao
@@ -125182,7 +125102,7 @@ sort: original
 很谈得来	htdluo
 黄天当立	htdlv
 黄土地貌	htdmvv
-喊堂的	htdoi
+喊堂的	htdoiu
 褐头鸫	htdoo
 话题度	htdooo
 河套地区	htdqa
@@ -126429,7 +126349,7 @@ sort: original
 恒温调奶器	hwtqo
 海屋添筹	hwtwaa
 红外天文卫星	hwtxa
-户外拓展培训	hwtxo
+户外拓展培训	hwtxou
 红外探测仪	hwtya
 海外投资	hwtza
 缓冲池	hwwao
@@ -126826,7 +126746,6 @@ sort: original
 核心的	hxdvou
 核心地	hxdvov
 互相点	hxdvvi
-还下得	hxdvvu
 化学电池	hxdwio
 后续调查	hxdwua
 核心地位	hxdwvo
@@ -127146,7 +127065,6 @@ sort: original
 好像还行	hxhxai
 好饿好饿	hxhxau
 哄小孩儿	hxhxoi
-咴儿咴儿	hxhxou
 坏小孩儿	hxhxvi
 好像还有	hxhyai
 化纤行业	hxhyia
@@ -127296,7 +127214,7 @@ sort: original
 海信空调	hxktai
 还嫌快	hxkva
 黄𩽾𩾌	hxkvuu
-还想看	hxkvv
+还想看	hxkvvi
 好想快点做完	hxkwa
 花狭口蛙	hxkwi
 好像可以	hxkya
@@ -127343,8 +127261,8 @@ sort: original
 好些了吗	hxlma
 好些了嘛	hxlmai
 哈西辣妈	hxlmo
-核心理念	hxln
-互相理解太难	hxlnv
+核心理念	hxlnv
+互相理解太难	hxlnvv
 鹤仙流	hxloi
 害羞了	hxlooa
 宏学路	hxlooo
@@ -127448,7 +127366,7 @@ sort: original
 黄曦宁	hxnvoo
 好想你啊	hxnxa
 好像你啊	hxnxai
-火星逆行	hxnxo
+火星逆行	hxnxoo
 凰香奈芽	hxnyu
 互相陪伴	hxpbv
 滑行跑道	hxpda
@@ -127561,7 +127479,7 @@ sort: original
 幻想三国志系列	hxslav
 黑暗森林	hxsli
 黑暗森林理论	hxslio
-呼吸速率	hxslo
+呼吸速率	hxsloo
 横向扫描	hxsmv
 红虾酥心糖	hxsta
 哈尔斯塔	hxsto
@@ -128381,7 +128299,6 @@ sort: original
 行业分化	hyfhui
 后牙反𬌗	hyfhuv
 还原符号	hyfhv
-回忆着	hyfioo
 换一副	hyfivv
 河鱼腹疾	hyfjau
 好雨知时节	hyfjav
@@ -129215,7 +129132,6 @@ sort: original
 花有缺	hyqivu
 合一起	hyqivv
 红药气雾剂	hyqjai
-红衣主教	hyqjao
 化油器厂	hyqjia
 合营企业章程	hyqjii
 会议期间	hyqjio
@@ -130190,7 +130106,6 @@ sort: original
 还做了些	hzlxvi
 活钻鲤鱼	hzlya
 合作领域	hzlyi
-喝醉了没有	hzlyov
 红嘴鹲	hzmaoi
 孩子没人带	hzmdaa
 淮左名都	hzmdav
@@ -130213,7 +130128,7 @@ sort: original
 鹤子梅妻	hzmq
 孩子们成长	hzmqa
 孩子们的成长	hzmqaa
-合作媒体	hzmt
+合作媒体	hzmti
 貉子毛	hzmua
 后宰门	hzmuo
 耗子毛	hzmva
@@ -130427,8 +130342,8 @@ sort: original
 合作作品	hzzpi
 孩子在成长	hzzq
 汉字字体	hzzta
-悔罪自新	hzzx
 孩子在学校	hzzxa
+悔罪自新	hzzxo
 还在嘴硬	hzzyvv
 好糟	hzzzao
 津巴布韦币	jbbbaa
@@ -130574,7 +130489,7 @@ sort: original
 出版单位	jbdwau
 加班到这么晚	jbdwav
 初步调查	jbdwo
-及本单位	jbdwu
+及本单位	jbdwuv
 成本调查	jbdwvv
 劲爆的消息	jbdxa
 见不得人的东西	jbdxi
@@ -131095,8 +131010,8 @@ sort: original
 唱白脸	jblouu
 金贝乐宠物营养片	jblpia
 九百六十七	jblquv
-成败论人	jblr
 见不了人	jblri
+成败论人	jblrv
 九百六十四	jblsuv
 进不了季后赛	jblsvv
 出不了头	jblta
@@ -131515,7 +131430,6 @@ sort: original
 长柏乡	jbxuva
 几百箱	jbxuvu
 夹壁乡	jbxvaa
-进步巷	jbxviv
 春饼啊	jbxvuo
 基本险	jbxvva
 劲爆新闻	jbxwao
@@ -133484,7 +133398,7 @@ sort: original
 超低利率	jdllvi
 巨大力量	jdllvv
 记得牢吗	jdlmo
-成都绿帽	jdlmv
+成都绿帽	jdlmvu
 坚定理想信念	jdlni
 坚定了信念	jdlnio
 见到了你	jdlniv
@@ -133512,7 +133426,7 @@ sort: original
 尖担两头脱	jdltii
 尝到了甜头	jdltiv
 家电论坛	jdltoi
-成都联通	jdltv
+成都联通	jdltvu
 极大连通子图	jdltvv
 几点来	jdlui
 长多了	jdluua
@@ -134347,7 +134261,6 @@ sort: original
 系带系统	jdxtuv
 机电系统	jdxtvi
 检定系统	jdxtvo
-戒毒系统	jdxtvv
 九渡乡	jdxuaa
 脚垫儿	jdxuiu
 季度线	jdxuoa
@@ -137541,7 +137454,6 @@ sort: original
 基辅迪纳摩	jfdmvv
 酒桌的你	jfdna
 诚挚的	jfdoiu
-就值得	jfdoiu
 记着点	jfdooi
 寄放到	jfdoov
 记重点	jfdoui
@@ -142890,7 +142802,6 @@ sort: original
 长假后	jjhuiu
 几几乎	jjhuuu
 长春好	jjhuva
-超级好	jjhvaa
 进几环	jjhvuv
 姐姐喊我	jjhwaa
 居家好物	jjhwao
@@ -144606,7 +144517,7 @@ sort: original
 驾考宝典	jkbda
 绝口不道	jkbdao
 畅快表达	jkbdio
-进口报关单	jkbdv
+进口报关单	jkbdvo
 艰苦跋涉	jkbe
 加快步伐	jkbfao
 健康保险管理办法	jkbfi
@@ -145003,7 +144914,6 @@ sort: original
 健康乐观	jklgio
 杰克罗素㹴	jklgvu
 健康路	jklioo
-进口料件	jkljvo
 祭礼	jklkuo
 笄礼	jklkuo
 季历	jklkuv
@@ -145229,7 +145139,6 @@ sort: original
 借壳重组	jkwziv
 鸡块侠	jkxavi
 结块儿	jkxavu
-鸡块儿	jkxavu
 陈可雄	jkxavv
 出口信贷	jkxdao
 羁绁	jkxdia
@@ -145422,7 +145331,6 @@ sort: original
 处理不了	jlbluv
 成了败了	jlblva
 吉兰巴雷	jlblvo
-车辆保值率	jlblvv
 尽量避免	jlbmao
 加勒比国家联盟	jlbmav
 抄录编目	jlbmia
@@ -145516,7 +145424,6 @@ sort: original
 纪录的	jldaau
 降亮度	jldaoo
 建立的	jldaou
-迦勒底	jldavo
 剧烈的	jldavu
 出来的	jldavu
 潮流地标	jldbaa
@@ -146052,7 +145959,7 @@ sort: original
 家里还有人	jlhro
 解铃还是系铃人	jlhru
 车辆和行人	jlhrvv
-除了红色	jlhs
+除了红色	jlhsa
 灸疗会所	jlhsu
 承揽合同	jlhta
 监理合同	jlhtiv
@@ -146843,7 +146750,6 @@ sort: original
 基里安墨菲	jlxfvi
 巨暗	jlxfvo
 楚留香新传	jlxfvu
-吉林消防	jlxfvv
 奖励效果	jlxgov
 除了喜欢	jlxhaa
 交流协会	jlxhoa
@@ -146866,7 +146772,7 @@ sort: original
 聚硫橡胶	jlxjv
 车辆行驶轨迹	jlxjvv
 记录下这一刻	jlxkoa
-沉沦下僚	jlxla
+沉沦下僚	jlxlaa
 抄录下来	jlxlia
 敬老爱老	jlxliu
 记录下来	jlxloa
@@ -147040,8 +146946,6 @@ sort: original
 长陵园	jlyuai
 教令院	jlyuia
 贾立怡	jlyvoo
-极乐园	jlyvui
-堺利彦	jlyvuo
 出了意外	jlywa
 除了以上几位	jlywaa
 盛了一碗	jlywva
@@ -147696,7 +147600,7 @@ sort: original
 假日旅游	jmlyio
 寂寞离亭掩	jmlyo
 积日累月	jmlyu
-成名立业	jmlyv
+成名立业	jmlyvu
 陈咪咪	jmmaoo
 界面模板	jmmbiv
 精美模板	jmmboo
@@ -148730,7 +148634,7 @@ sort: original
 出纳系统	jnxtaa
 今年夏天	jnxti
 储能系统	jnxtia
-超能系	jnxva
+超能系	jnxvau
 趁你虚	jnxvii
 杵坭乡	jnxvv
 陈勋	jnxw
@@ -148870,7 +148774,7 @@ sort: original
 简朴的生活	jpdhuv
 金牌蛋	jpdiua
 俭朴的	jpdivu
-江畔都会上城	jpdja
+江畔都会上城	jpdjai
 精辟的见解	jpdjoa
 精品度假	jpdjoo
 吉普大切诺基	jpdjv
@@ -152623,7 +152527,6 @@ sort: original
 寄宿考研	jskyo
 江苏路	jslaio
 加赛了	jslao
-经三路	jslavo
 加斯利	jslavu
 就算了吧	jslbou
 初三六班	jslbov
@@ -152651,7 +152554,6 @@ sort: original
 就算了吗	jslmo
 解散了吗	jslmuv
 就死了	jslova
-结驷连骑	jslqaa
 极速浏览器	jslqv
 春色撩人	jslrv
 加啦	jslsao
@@ -152660,13 +152562,11 @@ sort: original
 馋死啦	jsluvo
 教三楼	jsluvv
 吉塞勒	jslvov
-超速了	jslvva
 成碎粒	jslvvo
 九艘轮船	jslwu
 焦思劳心	jslxii
 角色类型	jslxu
 橙色菱形	jslxvu
-超速离心	jslxvv
 激素类药	jslyav
 惊悚乐园	jslyoo
 积岁累月	jslyu
@@ -152810,7 +152710,6 @@ sort: original
 祭祀土地	jstduo
 角色特点	jstduu
 角色提升	jsteu
-激素替代疗法	jstfav
 金色头发	jstfiu
 橙色套装	jstfv
 激素调节	jstjav
@@ -153723,7 +153622,7 @@ sort: original
 交通旅社	jtleo
 家庭老师	jtleoo
 犍陀罗艺术	jtleu
-吉田里深	jtlev
+吉田里深	jtlevi
 兼祧两房	jtlfo
 长途旅行中	jtlfu
 家庭旅馆	jtlgoo
@@ -153746,7 +153645,7 @@ sort: original
 交通流量	jtlloa
 家庭伦理	jtlloo
 春天来了	jtllv
-出头露面	jtlma
+出头露面	jtlmao
 长天老日	jtlmu
 春天来了吗	jtlmv
 将台路	jtloao
@@ -154104,12 +154003,11 @@ sort: original
 集体协商	jtxei
 交通心肾	jtxeoa
 长途行驶	jtxeu
-家庭幸福	jtxf
 出台新法	jtxfa
 集体安全体制	jtxfi
-家庭消费	jtxfo
+家庭幸福	jtxfo
 交通安全法	jtxfoa
-家庭消费者	jtxfoo
+家庭消费	jtxfoo
 举天下之众	jtxfov
 桀贪骜诈	jtxfu
 街头旋风	jtxfuo
@@ -155810,7 +155708,6 @@ sort: original
 接线端子	jxdzi
 机械电子	jxdzv
 继续闪	jxeaao
-江先生	jxeauu
 降而生	jxeavu
 江西省委宣传部	jxebav
 畅销书排行榜	jxebii
@@ -156096,8 +155993,6 @@ sort: original
 句型分析	jxfxuv
 车削中心	jxfxvi
 机械之心	jxfxvv
-除夕之夜	jxfyau
-江西纸业	jxfyav
 见习法医	jxfyia
 技校专业	jxfyiv
 进行翻译	jxfyvu
@@ -156603,7 +156498,7 @@ sort: original
 朝西开	jxkuvv
 杰西卡	jxkvvi
 机械昆虫	jxkwv
-绩效考核体系	jxkxa
+绩效考核体系	jxkxao
 除夕快乐鸭	jxkya
 降薪了	jxlaia
 陈锡亮	jxlaio
@@ -156719,7 +156614,7 @@ sort: original
 出现了问题	jxltav
 锦绣兰庭	jxlti
 锦巷兰台	jxltiv
-极小连通子图	jxltv
+极小连通子图	jxltvi
 长安路	jxluoo
 积雪了	jxluva
 长项链	jxluvi
@@ -156933,7 +156828,6 @@ sort: original
 巨型帕卢斯蚯蚓	jxpyvv
 继续长	jxqaau
 陈小群	jxqaia
-酒仙桥	jxqaiv
 陈兴强	jxqaoa
 出行前	jxqauo
 陈校长	jxqavu
@@ -158067,7 +157961,6 @@ sort: original
 教育是什么	jyemuo
 九月十八日	jyemuu
 将以上	jyeoai
-就越是	jyeovo
 家有事	jyeovv
 纯银饰品	jyepa
 积压商品	jyepu
@@ -159861,7 +159754,7 @@ sort: original
 君子不立于	jzbya
 称赞不已	jzbyu
 酒糟鼻子	jzbzao
-承泽村	jzcaa
+承泽村	jzcaav
 降噪措施	jzcea
 君子藏器于身	jzceaa
 就在此时	jzceo
@@ -161487,15 +161380,13 @@ sort: original
 开得慢了	kdmlv
 口袋没钱	kdmq
 卡德摩斯	kdmsiu
-㧟点米汤	kdmt
-肯定没问题	kdmti
-肯定没有问题	kdmtio
+㧟点米汤	kdmti
+肯定没问题	kdmtio
 开弹幕	kdmva
 壳斗目	kdmvo
 开得慢	kdmvu
-看到没啊	kdmxi
 肯定没戏	kdmxio
-看到没有啊	kdmxiv
+看到没啊	kdmxiv
 看到没有	kdmyi
 肯定没用	kdmyio
 酷到没朋友	kdmyv
@@ -161891,7 +161782,7 @@ sort: original
 旷世之战	kefqov
 考试之前	kefqu
 客风	kefrou
-跨省直接结算	kefso
+跨省直接结算	kefsoi
 快手放映厅	keftoi
 考神附体	keftu
 开始沸腾	keftva
@@ -165081,7 +164972,6 @@ sort: original
 快乐的童年	kldnou
 克罗地亚库纳	kldnu
 快拉倒	kldoii
-快拉到	kldoiv
 快乐度	kldouo
 快乐的	kldouu
 跨零点	kldovi
@@ -165310,7 +165200,7 @@ sort: original
 哭了好久	klhjoa
 喀喇汗王朝	klhjoo
 快乐和智慧的桨	klhjou
-看了还想看	klhk
+看了还想看	klhki
 快乐和健康	klhko
 快乐和痛苦	klhkou
 开两会了	klhl
@@ -165515,7 +165405,7 @@ sort: original
 客流密度	klmdo
 克里木半岛	klmdu
 克里米亚半岛	klmdui
-克隆模式	klme
+克隆模式	klmeua
 克里莫夫	klmfui
 克里米亚共和国	klmgui
 快乐美好	klmho
@@ -165661,7 +165551,7 @@ sort: original
 苦楝素	klsivv
 快乐赛车	klsjo
 克雷斯吉	klsjuv
-克里斯洛克	klsku
+克里斯洛克	klskui
 克莱斯勒	klsl
 颗粒饲料	klsli
 快累死了	klslo
@@ -165672,8 +165562,8 @@ sort: original
 克莉丝汀娜	klsnu
 开了三年	klsnv
 快冷死	klsoov
-克里斯普	klsp
 快乐三张牌	klspo
+克里斯普	klspu
 卡洛斯地区	klsqi
 克赖斯特彻奇	klsqu
 克里斯滕森	klssu
@@ -167294,7 +167184,6 @@ sort: original
 卡斯鲁厄	kslxi
 库斯拉甫乡	kslxo
 快速联系	kslxov
-凯撒肋雅	kslyii
 快速模式	ksmeo
 科斯莫古	ksmgu
 凯撒密码	ksmmi
@@ -167727,7 +167616,6 @@ sort: original
 卡特琳娜	ktlni
 快吐了	ktlooa
 空调里	ktlooi
-空调冷	ktlooo
 卡秃噜皮	ktlpi
 看透了一切	ktlqi
 空调冷气	ktlqo
@@ -169944,7 +169832,6 @@ sort: original
 六百多分	lbdfov
 腊八豆腐	lbdfuu
 两百多分	lbdfvv
-里比多	lbdivu
 老爸当家	lbdjuu
 两边对称	lbdjva
 来宾登记	lbdjvo
@@ -170016,7 +169903,6 @@ sort: original
 列表说明	lbemvv
 鳞身	lbenu
 刘北山	lbeoii
-刘博士	lbeouv
 拉不上去	lbeqi
 老蚌生珠	lbequ
 老蚌生明珠	lbequi
@@ -170605,7 +170491,7 @@ sort: original
 录播系统	lbxtai
 拉波尔特	lbxtia
 拉比奥特	lbxtiv
-猎豹形态	lbxtu
+猎豹形态	lbxtuu
 乱步轩	lbxuiv
 老白杏	lbxuuv
 老本儿	lbxuvu
@@ -172559,8 +172445,8 @@ sort: original
 刘书声	leeoa
 懒省事	leeoiv
 六神射	leeoou
-廪膳生	leeou
 旅顺市	leeouo
+廪膳生	leeouu
 刘硕士	leeovv
 梁山水泊	leepa
 乐视视频	leepuo
@@ -172665,7 +172551,7 @@ sort: original
 历史状态	left
 疗伤止痛	lefto
 脸上发烫	leftu
-李绍飞	lefva
+李绍飞	lefvaa
 龙山庄	lefvio
 李诗沣	lefvoa
 来设置	lefvoi
@@ -173208,7 +173094,6 @@ sort: original
 利市三倍	lesbu
 拉伸速度	lesd
 临时宿舍	lesei
-孪生素数	leseo
 陵水酸粉	lesfa
 落实司法责任制	lesfi
 六十四分	lesfo
@@ -173369,9 +173254,8 @@ sort: original
 历史性地	lexdvi
 落实巡视	lexei
 落实安全措施	lexeio
-立身行事	lexeo
 礼师蟋蟀	lexeoi
-六十耳顺	lexeou
+立身行事	lexeou
 乐山峨眉山	lexeui
 零售新模式	lexev
 流水线控制	lexfaa
@@ -173398,7 +173282,6 @@ sort: original
 立身行己	lexjou
 临时许可	lexki
 乐嘻	lexkuo
-乐兮	lexkuu
 历史性的一刻	lexkvi
 流水线处理	lexlaa
 澜石二路	lexlav
@@ -174826,7 +174709,7 @@ sort: original
 来个奶妈	lgnmv
 来给你们	lgnmva
 两个女模	lgnmvi
-刘广宁	lgnoo
+刘广宁	lgnooo
 凉瓜牛肉	lgnro
 两个女人	lgnrv
 两个男人	lgnrvi
@@ -175157,7 +175040,7 @@ sort: original
 落红不是无情物	lhbwia
 联合办学	lhbxv
 联合报系	lhbxvi
-零和博弈	lhbyv
+零和博弈	lhbyvu
 怜花宝藏	lhbzo
 梁寒操	lhcaoi
 联合参谋部	lhcbv
@@ -175472,7 +175355,7 @@ sort: original
 利好行业	lhhyu
 了红尘	lhjaai
 梁皇忏	lhjau
-梁慧嘉	lhjav
+梁慧嘉	lhjavv
 灵魂羁绊	lhjba
 流汗浃背	lhjbaa
 铝合金板	lhjbii
@@ -176612,7 +176495,6 @@ sort: original
 李建华	ljhvai
 林建宏	ljhvao
 李俊濠	ljhvia
-李金华	ljhvii
 李俊慧	ljhviv
 李家华	ljhvoi
 李长河	ljhvua
@@ -177062,7 +176944,7 @@ sort: original
 刘机长	ljqovu
 卢求	ljqqi
 逻辑驱动器	ljqqiv
-廉洁勤政	ljqqo
+廉洁勤政	ljqqoa
 连假症候群	ljqqvi
 恋奸情热	ljqro
 垃圾猪肉	ljqrv
@@ -177802,7 +177684,7 @@ sort: original
 丽梅	lkmwvv
 乱扣帽子	lkmzui
 离开你以后	lknho
-离那	lknso
+离那	lknsoa
 丽娜	lknsva
 李凯年	lknvi
 勒卡内	lknvii
@@ -179368,9 +179250,8 @@ sort: original
 联盟理事长单位	lmlwvo
 浪漫旅行	lmlxa
 流没流泪啊	lmlxaa
-拉没拉屎啊	lmlxia
-冷面冷心	lmlxo
 离没离开啊	lmlxoa
+冷面冷心	lmlxov
 黎曼流形	lmlxu
 联没联系	lmlxva
 流没流泪呀	lmlya
@@ -179399,9 +179280,9 @@ sort: original
 林木木	lmmvvv
 浪漫满屋	lmmwa
 敛袂	lmmwio
-路漫漫兮	lmmx
 铃木美咲	lmmxi
-路漫漫其修远兮	lmmxo
+路漫漫兮	lmmxo
+路漫漫其修远兮	lmmxoa
 联民苗族瑶族乡	lmmxv
 里面没有	lmmy
 绿帽奴	lmnai
@@ -179474,7 +179355,7 @@ sort: original
 浪漫情缘	lmqya
 联盟阵营	lmqyvo
 黎明前奏	lmqzuo
-罗曼人生	lmrei
+罗曼人生	lmreio
 流氓软件	lmrjao
 落日熔金	lmrjio
 辣么热	lmrou
@@ -179522,10 +179403,9 @@ sort: original
 两面听	lmtvvo
 勒梅特	lmtvvu
 蓝猫淘气三千问	lmtwi
-立马投降	lmtx
 绿码通行	lmtxa
-亮码通行	lmtxo
-路面通行	lmtxov
+立马投降	lmtxo
+亮码通行	lmtxov
 联盟体系	lmtxv
 流媒体协议	lmtyaa
 罗马条约	lmtyi
@@ -180017,8 +179897,8 @@ sort: original
 卢浦大桥	lpdq
 老婆大人	lpdrua
 连皮带肉	lpdrv
-连跑带跳	lpdt
-来跑地图	lpdtv
+连跑带跳	lpdtv
+来跑地图	lpdtvo
 楼盘地图	lpdtvu
 老婆的	lpdua
 理赔调查	lpdwv
@@ -181289,8 +181169,7 @@ sort: original
 厉俗敦风	lsdfvi
 类似的事故	lsdgo
 蓝色地中海	lsdhiu
-类似的话	lsdho
-类似的计划	lsdhoi
+类似的话	lsdhoi
 蓝色的	lsdiuu
 绿色地产	lsdja
 类似的案件	lsdjo
@@ -181376,8 +181255,7 @@ sort: original
 露宿风餐	lsfc
 绿色发展模式	lsfea
 联锁装置	lsffv
-类似之处	lsfjo
-类似房地产	lsfjoi
+类似之处	lsfjoi
 雷萨重机	lsfjv
 罗萨扎西德勒	lsflii
 蓝色粉末	lsfmiu
@@ -182121,7 +181999,7 @@ sort: original
 立体媒体	ltmt
 裸体模特	ltmto
 乐天玛特	ltmtu
-老他妈	ltmui
+老他妈	ltmuia
 良田美池	ltmwoi
 立体模型	ltmxo
 蓝田日暖玉生烟	ltmy
@@ -183201,7 +183079,7 @@ sort: original
 零下十度	lxedvv
 流行时尚	lxeeau
 旅行摄影师	lxeeo
-留学生宿舍	lxeeu
+留学生宿舍	lxeeuo
 理学硕士	lxeevo
 流行时装	lxefau
 落霞山庄	lxefiv
@@ -184105,7 +183983,6 @@ sort: original
 两岸三地	lxsdv
 两岸四地	lxsdvi
 零下三度	lxsdvv
-利息所得税	lxseuu
 离线算法	lxsfoa
 篮下三秒钟	lxsfu
 狼行三国	lxsgu
@@ -184165,7 +184042,6 @@ sort: original
 吕小天	lxtoiv
 立案庭	lxtooo
 冷系统	lxtoua
-刘献廷	lxtouu
 拉小提琴	lxtq
 流行特征	lxtqa
 立案庭庭长	lxtqo
@@ -184385,7 +184261,7 @@ sort: original
 领先优势	lxyei
 恋爱运势	lxyeou
 类型约束	lxyeov
-留下遗书	lxyeu
+留下遗书	lxyeuv
 连续映射	lxyeva
 联系医生	lxyevu
 理想与现实	lxyevv
@@ -186550,8 +186426,7 @@ sort: original
 日本行	mbhov
 面包户	mbhvuo
 模板化	mbhvvi
-日本海峡	mbhxo
-日本海啸	mbhxov
+日本海峡	mbhxov
 民爆行业	mbhya
 目标行业	mbhyi
 面板行业	mbhyv
@@ -187035,9 +186910,9 @@ sort: original
 买八赠三	mbzs
 买八赠四	mbzsa
 买八赠五	mbzwa
-目标在线	mbzx
 买八赠二	mbzxa
 没病走两步儿	mbzxao
+目标在线	mbzxi
 日本自由行	mbzxo
 麻布仔大冒险	mbzxov
 模板在线	mbzxv
@@ -187920,7 +187795,7 @@ sort: original
 美得让人窒息	mdrxo
 美得让人惊艳	mdryo
 美得让人心醉	mdrz
-迈达斯之手	mdse
+迈达斯之手	mdsev
 莫队算法	mdsf
 没打算给	mdsga
 牡丹虽好	mdsh
@@ -187957,7 +187832,7 @@ sort: original
 免得它	mdtuuo
 埋点土	mdtvi
 麦丢替	mdtvu
-梦到他	mdtvv
+梦到他	mdtvvi
 矛盾通往	mdtw
 谋定天下	mdtx
 骂得痛快啊	mdtxo
@@ -187971,9 +187846,9 @@ sort: original
 目瞪痴呆	mdwdi
 麻豆文旦	mdwdo
 密度无限大	mdwdoo
-毛滴虫属	mdwe
 蒙德往事	mdwei
-每到晚上	mdweu
+毛滴虫属	mdweu
+每到晚上	mdweuv
 面带微笑地说	mdwev
 莫待无花空折枝	mdwfi
 懵懂无知	mdwfo
@@ -188098,7 +187973,6 @@ sort: original
 每到一地	mdydu
 免得夜长梦多	mdyduu
 猛地一抖	mdyduv
-没带钥匙	mdyeav
 蒙多医生	mdyei
 曼地亚红豆杉	mdyeov
 猛地一甩	mdyeu
@@ -188119,8 +187993,8 @@ sort: original
 猛地一颤	mdyju
 猛地一扯	mdyjuv
 猛地一看	mdyku
-骂得有理	mdylo
 日锻月炼	mdyloi
+骂得有理	mdylou
 猛地一拉	mdylu
 每当夜幕降临	mdylui
 猛地一愣	mdyluv
@@ -188200,7 +188074,7 @@ sort: original
 没生病	mebauo
 没事别	mebavo
 马士兵	mebavu
-模式标本	mebb
+模式标本	mebbv
 魔术般的	mebdo
 美食遍地	mebdoi
 魔术般地	mebdov
@@ -188728,13 +188602,12 @@ sort: original
 泌水乐饥	meljaa
 莫失良机	melji
 扪参历井	meljia
-美沙拉秦缓释颗粒剂	meljo
+美沙拉秦缓释颗粒剂	meljoa
 迷失了自己	meljou
 名声狼藉	melju
 迈上了新台阶	meljv
 美术联考	melk
 日式料理	mell
-明水路	meloao
 密室里	melooi
 没啥了不起	melqa
 骂上了热搜	mels
@@ -188749,9 +188622,7 @@ sort: original
 美食旅行	melxo
 麻省理工大学	melxoi
 迷失了方向	melxou
-蒙上了阴影	melyi
-蒙上了一层阴影	melyii
-靡室劳矣	melyoo
+蒙上了阴影	melyii
 马什么	memaiu
 马神庙	memaoo
 没生命	memau
@@ -188798,10 +188669,9 @@ sort: original
 没什么不满	memma
 没什么没什么	memmai
 每时每日	memmu
-忙什么呢	memn
 没什么能	memna
 没什么烦恼	memnai
-忙什么那	memno
+忙什么呢	memnoi
 面试模拟	memnv
 卖什么产品	memp
 买什么股票	mempa
@@ -189256,9 +189126,9 @@ sort: original
 买十赠四	mezsau
 名声在外	mezw
 买十赠五	mezwa
-没事做啊	mezx
-买十赠二	mezxa
+没事做啊	mezxa
 没上自习	mezxai
+买十赠二	mezxau
 买十赠一	mezya
 美食总动员	mezyo
 麻省总医院	mezyoi
@@ -190402,8 +190272,7 @@ sort: original
 美国调查	mgdwo
 没个底儿	mgdxa
 没公德心	mgdxau
-美国大学	mgdxo
-美国大选	mgdxoi
+美国大学	mgdxoi
 没个屌用	mgdya
 美国电影	mgdyoi
 明冬	mgdyou
@@ -190769,8 +190638,8 @@ sort: original
 目光瞢然	mgmrii
 美国美人	mgmroi
 马工枚速	mgmsa
-美国媒体	mgmt
-美国模特	mgmto
+美国媒体	mgmto
+美国模特	mgmtoi
 毛茛目	mgmuii
 玫瑰米凉虾	mgmx
 没干嘛啊	mgmxa
@@ -190779,8 +190648,8 @@ sort: original
 马格南	mgnav
 马格娜	mgnava
 没过年	mgnavu
-美国南部	mgnb
-美国能源部	mgnbo
+美国南部	mgnbo
+美国能源部	mgnboi
 马格南子弹	mgnda
 没跟你说	mgnea
 没给你钥匙	mgneaa
@@ -190807,7 +190676,7 @@ sort: original
 玛格尼亚	mgnyv
 梦歌奈亚	mgnyvv
 美国牛仔	mgnz
-日光曝晒	mgpe
+日光曝晒	mgpeo
 鸣牌	mgphou
 芒果派	mgpii
 目光平静	mgpji
@@ -191515,7 +191384,7 @@ sort: original
 没回你	mhnai
 漫漶难辨	mhnba
 日韩女歌手	mhneo
-民和年丰	mhnfa
+民和年丰	mhnfau
 梦幻女孩	mhnhv
 谋害你	mhnooi
 没好哪去	mhnqaa
@@ -191550,7 +191419,6 @@ sort: original
 明火区	mhqoov
 明婚正配	mhqpo
 明婚正娶	mhqqo
-灭火器乐团	mhqtvo
 梅花针	mhqvii
 梅惠渠	mhqvva
 渺乎其微	mhqwau
@@ -191706,7 +191574,7 @@ sort: original
 满汉一家	mhyja
 迷惑药剂	mhyjo
 缅怀英烈	mhylao
-米哈游网络	mhylo
+米哈游网络	mhyloo
 麻哈鱼	mhyoou
 迷昏药	mhyoui
 迷魂淫魄	mhypo
@@ -191727,7 +191595,7 @@ sort: original
 眉花眼笑	mhyxai
 缅怀英雄	mhyxao
 幕后英雄	mhyxi
-迷花眼笑	mhyxo
+迷花眼笑	mhyxoi
 民航医院	mhyya
 日韩音乐	mhyyo
 美好寓意	mhyyoa
@@ -191960,8 +191828,8 @@ sort: original
 每件事物	mjewu
 没减少啊	mjexa
 日常生活型	mjexo
-日常使用	mjey
 没减少呀	mjeya
+日常使用	mjeyo
 麻家什字	mjezo
 梦见狮子	mjezvi
 没出发	mjfaaa
@@ -192853,8 +192721,7 @@ sort: original
 民康胡同	mkhtao
 蜜獾	mkhto
 门框胡同	mkhtov
-模块化平台	mkhtv
-模块化系统	mkhtvv
+模块化平台	mkhtvv
 日科化学	mkhxou
 模块化教学	mkhxv
 模块化数据中心	mkhxvv
@@ -192968,7 +192835,7 @@ sort: original
 没可能的了	mknla
 模块内容	mknrv
 米克诺斯	mknsou
-没可能呀	mknya
+没可能呀	mknyav
 没开票	mkpa
 满口喷粪	mkpfa
 模块配置	mkpfv
@@ -193068,11 +192935,11 @@ sort: original
 马莱部队	mlbda
 妈了逼的	mlbdaa
 马龙白兰度	mlbdav
-名列榜首	mlbe
 买了不少	mlbea
 马勒别墅	mlbeav
 莫罗贝省	mlbei
 慢了不少	mlbeo
+名列榜首	mlbeu
 买了杯咖啡	mlbfa
 魔力冰淇淋咖啡	mlbfoa
 梦里不知	mlbfvi
@@ -193084,7 +192951,7 @@ sort: original
 马栏北街	mlbja
 摸不	mlbjiv
 糜烂不堪	mlbkoo
-梦里不知身是客	mlbkv
+梦里不知身是客	mlbkvi
 木兰不用尚书郎	mlblv
 秣厉兵马	mlbmu
 美灵宝	mlboao
@@ -193137,7 +193004,6 @@ sort: original
 民力凋敝	mldba
 膜联蛋白	mldbu
 莫兰迪色调	mlddio
-日落大道	mlddoi
 迷离颠倒	mlddoo
 美丽的国度	mlddov
 买了多少	mldea
@@ -193620,7 +193486,7 @@ sort: original
 猫里猫气	mlmqui
 米兰名宿	mlmsoo
 曼联名宿	mlmsov
-麻辣麻辣烫	mlmt
+麻辣麻辣烫	mlmto
 魅力喵	mlmuao
 鳗鲡目	mlmuui
 迈了迈	mlmva
@@ -193962,8 +193828,8 @@ sort: original
 迷恋意大利	mlyloo
 抹了一抹	mlym
 梅里亚姆	mlymv
-马里亚纳	mlyn
-马里亚诺	mlyna
+马里亚纳	mlyna
+马里亚诺	mlynai
 忙了一年	mlyno
 迷离样	mlyoov
 咩利羊	mlyouo
@@ -194336,7 +194202,7 @@ sort: original
 盲目跟风	mmgfo
 满目干戈	mmgga
 莫日格勒河	mmghi
-蘑蘑菇	mmgii
+蘑蘑菇	mmgiii
 妈妈感觉	mmgja
 明日广场	mmgjo
 密码管理工具	mmgjov
@@ -194345,7 +194211,7 @@ sort: original
 摸摸规律	mmgli
 密码管理	mmglo
 明日给你	mmgno
-门没关	mmgoa
+门没关	mmgoao
 买卖股票	mmgpa
 买卖公平	mmgpau
 密码过期	mmgqov
@@ -196911,7 +196777,6 @@ sort: original
 毛司里砖儿	mslxu
 民俗旅游	mslyai
 弥赛丽亚	mslyao
-忙死了呀	mslyo
 没锁门	msmaio
 枚速马工	msmgv
 莫三妹	msmiva
@@ -196933,8 +196798,8 @@ sort: original
 漫撕男女	msnn
 明岁年头	msnt
 没撕破脸	msplai
-民宿平台	mspt
-麻粟坡县	mspx
+民宿平台	mspta
+麻粟坡县	mspxo
 民宿区	msqao
 民宿群	msqaoa
 民宿主	msqaoo
@@ -197077,7 +196942,7 @@ sort: original
 模特班	mtbvu
 模特步	mtbvui
 码头泊位	mtbw
-没他不行	mtbx
+没他不行	mtbxa
 明天不上学	mtbxo
 漫天遍野	mtby
 漫天蔽野	mtbya
@@ -197164,7 +197029,7 @@ sort: original
 模特大赛	mtds
 马桶堵塞	mtdsa
 每天都做核酸	mtdsu
-没太大问题	mtdt
+没太大问题	mtdta
 每天的	mtduvu
 卖土地	mtduvv
 迈特戴	mtdvuu
@@ -197480,7 +197345,7 @@ sort: original
 命途坎坷	mtkki
 明天开始上课	mtkko
 每天快乐	mtklu
-日䴘科	mtkou
+日䴘科	mtkouu
 明天开启	mtkqo
 每天看	mtkuvi
 木通科	mtkva
@@ -197498,9 +197363,7 @@ sort: original
 明天来上班	mtlbov
 迈腾旅行版	mtlbv
 每天两次	mtlcu
-密特罗德	mtldo
-米特拉斯王都	mtldou
-梅特勒托利多	mtldv
+梅特勒托利多	mtldvu
 曼陀罗花	mtlh
 蒙特利尔银行	mtlhi
 茅台路	mtliao
@@ -197577,7 +197440,7 @@ sort: original
 蒙塔尼斯	mtns
 每台年	mtnua
 没头脑和不高兴	mtnx
-美体内衣	mtny
+美体内衣	mtnyo
 模特女友	mtnyv
 马头铺	mtpa
 没偷拍	mtpai
@@ -198100,7 +197963,7 @@ sort: original
 没为难	mwnaoa
 没吹牛	mwnaou
 梅凝	mwngv
-冒充你	mwni
+冒充你	mwnio
 卖茶女骗局	mwnju
 没穿内裤	mwnkao
 美味牛肉	mwnroo
@@ -198380,7 +198243,6 @@ sort: original
 盲侠大律师	mxdeo
 猫先动的手	mxdeu
 名校大学生	mxdeuv
-面向对象技术	mxdevu
 马耳东风	mxdfa
 没想到你这	mxdfav
 日系短发	mxdfo
@@ -198440,7 +198302,7 @@ sort: original
 没想到呀	mxdya
 没想到会这样	mxdyav
 门儿都没有	mxdyou
-面向对象语言	mxdyv
+面向对象语言	mxdyvu
 面向对象原则	mxdz
 没消失	mxeaa
 母线室	mxeaao
@@ -198720,9 +198582,9 @@ sort: original
 模型基础	mxjjvv
 抹香鲸科	mxjk
 暮霭沉沉楚天阔	mxjki
-明暗处理	mxjl
 没写出来	mxjla
 描写出来	mxjli
+明暗处理	mxjlo
 梅西降临	mxjlv
 模型建立	mxjlvv
 马戏节目	mxjm
@@ -198752,14 +198614,14 @@ sort: original
 明显降温	mxjwo
 美系车型	mxjxo
 日系车型	mxjxou
-梦醒长安	mxjxv
+梦醒长安	mxjxvv
 满二进一	mxjya
 马偕纪念医院	mxjyai
 冒险家的乐园	mxjyi
 日系简约	mxjyou
-名校教育	mxjyu
-梦想家园	mxjyv
+名校教育	mxjyuv
 面向机器语言	mxjyvu
+梦想家园	mxjyvv
 没按剧本走	mxjz
 马尔康	mxka
 没细看	mxkaa
@@ -198808,7 +198670,6 @@ sort: original
 米二老师	mxleo
 名校老师	mxleu
 抹胸礼服	mxlfi
-摩西律法	mxlfov
 麦西来甫	mxlfv
 铭心镂骨	mxlgi
 埋下了祸根	mxlgv
@@ -199489,7 +199350,7 @@ sort: original
 没用的东西	mydxau
 没有大碍	mydxav
 蔓延到脚下	mydxi
-明验大效	mydxo
+明验大效	mydxoa
 贸易大学	mydxu
 免疫毒性	mydxuo
 每一段关系	mydxuv
@@ -200045,7 +199906,6 @@ sort: original
 美育课堂	mykto
 免疫抗体	myktu
 免佣卡	mykui
-每一颗	mykuvi
 没有空位	mykw
 没有看完	mykwa
 没眼看啊	mykx
@@ -200630,7 +200490,7 @@ sort: original
 日益下降	myxjo
 免疫吸附剂	myxju
 免疫下降	myxjuo
-没有许可	myxk
+没有许可	myxka
 没有先例	myxla
 没有效率	myxlav
 蔓延下来	myxli
@@ -201570,7 +201430,6 @@ sort: original
 拿不出钱	nbjqi
 内部寄存器	nbjqio
 南北朝时期	nbjqu
-尼布甲尼撒	nbjsa
 南玻集团	nbjtu
 内部检查	nbjw
 你别叫我	nbjwi
@@ -201644,7 +201503,7 @@ sort: original
 拿波里獒犬	nblqia
 那不勒斯人	nblr
 纳布卢斯	nblsa
-你不理他	nblt
+你不理他	nblti
 南滨路	nbluao
 南北路	nbluio
 脑补了	nbluoa
@@ -202268,11 +202127,10 @@ sort: original
 你倒不担心	ndbxii
 年度表现	ndbxu
 弄得不错啊	ndbxv
-你的背影	ndby
-那倒不用	ndbya
-那倒不至于	ndbyai
+那倒不用	ndbyai
 难度不一	ndbyao
-你的表演	ndbyi
+你的背影	ndbyi
+你的表演	ndbyiu
 脑蛋白水解物口服液	ndbyu
 脑蛋白水解物注射液	ndbyua
 聂豹	ndbzv
@@ -204163,7 +204021,7 @@ sort: original
 逆飞的流星	nfdxoa
 哪吒的形象	nfdxoo
 南方的雪	nfdxu
-女招待员	nfdya
+女招待员	nfdyai
 浓妆淡抹总相宜	nfdyao
 浓重的阴影	nfdyau
 你值得拥有	nfdyii
@@ -204974,7 +204832,7 @@ sort: original
 拟公开发行	ngkx
 泥岗路	nglai
 那个了	nglaia
-你过来看看吧	nglb
+你过来看看吧	nglbi
 能够了解到	nglda
 你个老不死的	ngldi
 哪个老师	ngleoi
@@ -205240,7 +205098,7 @@ sort: original
 你还别说	nhbei
 那还不够	nhbgav
 你还不够	nhbgiv
-那还不好	nhbha
+那还不好	nhbhav
 你会不会	nhbhi
 你还不会	nhbhiv
 你何必	nhbiio
@@ -205631,7 +205489,7 @@ sort: original
 那画面太美	nhmma
 你好忙吗	nhmmi
 你还没来吗	nhmmiv
-你好美女	nhmni
+你好美女	nhmnia
 你还没睡呢	nhmniv
 弄好没	nhmv
 你还骂我	nhmwi
@@ -206399,7 +206257,6 @@ sort: original
 那就明天	njmt
 那就没问题	njmta
 那就没有	njmyao
-能加你	njnaai
 能讲能读	njnd
 蹑脚蹑手	njne
 捏诀念咒	njnfi
@@ -206714,7 +206571,7 @@ sort: original
 你可不是	nkbeiv
 泥湴	nkbfaa
 内科病房	nkbfiu
-那可不好	nkbha
+那可不好	nkbhav
 你可别说话	nkbhiv
 你看不见	nkbjii
 你可别说了	nkbliv
@@ -207033,7 +206890,7 @@ sort: original
 你来不及	nlbjiv
 哪里不对劲	nlbjo
 能量不灭定律	nlblao
-你来不来	nlbli
+你来不来	nlbliv
 能量不灭	nlbmao
 努力奔跑	nlbpa
 纽伦堡审判	nlbpai
@@ -207111,7 +206968,7 @@ sort: original
 牛李党争	nldqu
 年龄的增长	nldqui
 努力的人	nldraa
-拿了第三	nldsi
+拿了第三	nldsia
 年老大	nlduuv
 弄来的	nldvv
 能量代谢	nldxa
@@ -207242,7 +207099,7 @@ sort: original
 牛郎会织女	nlhnuo
 宁立恒	nlhoo
 内陆湖泊	nlhp
-能量耗散	nlhs
+能量耗散	nlhsa
 能量回收系统	nlht
 尼罗河上的惨案	nlhxa
 你厉害啊	nlhxi
@@ -207476,7 +207333,6 @@ sort: original
 努力行动	nlxdaa
 牛流行热病毒	nlxdu
 女留学生	nlxeau
-诺厄	nlxeo
 年龄限制	nlxfu
 闹了笑话	nlxhoa
 你旅行	nlxio
@@ -207497,7 +207353,7 @@ sort: original
 能量需求	nlxqao
 牛录额真	nlxqu
 那轮系列赛	nlxsav
-挪下	nlxsi
+挪下	nlxsiv
 能量系统	nlxt
 努力协调	nlxta
 捏脸系统	nlxti
@@ -208859,7 +208715,7 @@ sort: original
 男频网文	npwwi
 南派传销	npwx
 你骗我啊	npwxi
-娘炮啊	npxao
+娘炮啊	npxaoo
 内皮细胞	npxbi
 内埔乡	npxiv
 诺普恩	npxoo
@@ -209203,7 +209059,7 @@ sort: original
 女长须嫁	nqxjau
 南站西路	nqxlu
 南桥芯片	nqxp
-囊箧萧然	nqxr
+囊箧萧然	nqxrv
 暖气系统	nqxto
 南齐乡	nqxuoa
 南箐乡	nqxuu
@@ -209566,7 +209422,6 @@ sort: original
 年岁久远	nsjyu
 南三角座	nsjzu
 那科	nskeau
-难死了	nslava
 你馊了	nsliu
 捻死了	nsliv
 你死了	nsliva
@@ -209916,7 +209771,6 @@ sort: original
 你提醒我	ntxwi
 怒涛汹涌	ntxyaa
 难逃厄运	ntxyau
-女推友	ntyaiv
 你提一个	ntyg
 男推友	ntyiiv
 你讨厌	ntyio
@@ -210452,9 +210306,9 @@ sort: original
 哪些东西	nxdxoi
 哪儿都行	nxdxou
 耐洗涤性	nxdxv
-女修道院	nxdy
-难熬的夜	nxdya
+女修道院	nxdya
 那些都不重要	nxdyai
+难熬的夜	nxdyav
 你想得美呀	nxdyi
 你想的那样	nxdyiv
 逆行的背影	nxdyo
@@ -210708,7 +210562,6 @@ sort: original
 男按摩师	nxmei
 念阿弥陀佛	nxmfi
 牛小蘑菇	nxmgu
-拿俄米	nxmiio
 你信么	nxmiiu
 拿性命	nxmioi
 你行吗	nxmiuo
@@ -211796,7 +211649,6 @@ sort: original
 你要我怎样	nywyiv
 农用物资	nywzou
 纳雍乡	nyxaoa
-那一下	nyxavv
 南苑新村	nyxcu
 那一小段	nyxdav
 农业信贷	nyxdoi
@@ -213032,8 +212884,8 @@ sort: original
 配得好	pdhvu
 飘得很	pdhvuu
 排队候位	pdhw
-破胆寒心	pdhx
 拍得很好啊	pdhxi
+破胆寒心	pdhxv
 拍得很好呀	pdhy
 浦东街	pdjavu
 排队长度	pdjdi
@@ -213079,7 +212931,6 @@ sort: original
 飘得厉害	pdlhv
 排掉了	pdliia
 盼到了	pdliva
-排毒量	pdlivo
 判定逻辑	pdljo
 判断力下降	pdljoo
 派对浪客诸葛孔明	pdlma
@@ -213293,8 +213144,8 @@ sort: original
 派生的	pedau
 屁事多	pedav
 铺设地板	pedb
-拍摄地点	pedd
-抛尸地点	peddi
+拍摄地点	peddi
+抛尸地点	peddia
 拍摄的地点	peddii
 炮射导弹	peddo
 平时低调	peddv
@@ -213374,7 +213225,7 @@ sort: original
 朴实憨厚	pehh
 怕是会让	pehr
 喷射混凝土	peht
-拍摄花絮	pehx
+拍摄花絮	pehxi
 颇受欢迎	pehy
 皮市街	pejaou
 泼水成冰	pejb
@@ -215940,10 +215791,9 @@ sort: original
 普拉提斯	pltso
 碰了头	pltva
 频率特性	pltx
-瞥了他一眼	plty
 帕累托最优	pltyi
-瞥了她一眼	pltyo
-瞥了它一眼	pltyoa
+瞥了他一眼	pltyo
+瞥了她一眼	pltyoa
 普勒托利亚	pltyov
 帕累托法则	pltzi
 泡了茶	plwaai
@@ -217092,8 +216942,7 @@ sort: original
 破酥包子	psbzv
 朴素低调	psddv
 啪的	psdeou
-蓬松的长发	psdfi
-蓬松的头发	psdfiv
+蓬松的长发	psdfiv
 朴素大方	psdfv
 配送地址	psdfvo
 朴素的情感	psdgv
@@ -217101,7 +216950,7 @@ sort: original
 拼速度	psdivo
 趴地	psdkov
 朴素的道理	psdlv
-菩萨低眉	psdmi
+菩萨低眉	psdmii
 朴素的美	psdmv
 朴素的	psdvvu
 朴素的愿望	psdwv
@@ -217548,7 +217397,7 @@ sort: original
 普通学生	ptxe
 蒲台乡	ptxiaa
 菩提心	ptxiio
-捧塔乡	ptxiv
+捧塔乡	ptxiva
 普通刑事案件	ptxjo
 破土而出	ptxjv
 配套系列	ptxlv
@@ -217571,8 +217420,8 @@ sort: original
 配套先行	ptxxv
 破涕而笑	ptxxva
 配套学校	ptxxvv
-磐田喜悦	ptxy
 莆田系医院	ptxyi
+磐田喜悦	ptxyu
 破题儿第一遭	ptxz
 蓬头跣足	ptxzi
 披头跣足	ptxzio
@@ -221446,8 +221295,7 @@ sort: original
 七道泉子	qdqzv
 张敦仁	qdrao
 强度弱	qdraoa
-张德荣	qdrau
-骑的人	qdraui
+张德荣	qdraui
 清点人数	qdre
 长得如何	qdrhu
 取得如此成绩	qdrjvu
@@ -224995,8 +224843,7 @@ sort: original
 七只小羊	qfxyvo
 趋肤效应	qfxyvu
 强制性规则	qfxza
-清芷园	qfyai
-群芳园	qfyaii
+清芷园	qfyaii
 张照洋	qfyao
 张府园	qfyaoi
 张兆艺	qfyaui
@@ -227887,7 +227734,6 @@ sort: original
 拳击联合会	qjlho
 真金烈火	qjlhu
 虬江路	qjliao
-铸就了	qjlioa
 住几楼	qjliuv
 全椒路	qjlivo
 汽车零件	qjlja
@@ -246206,7 +246052,7 @@ sort: original
 送达方式	sdfeo
 送达执行通知书	sdfeov
 私定终身	sdfeuo
-三大范式	sdfev
+三大范式	sdfevv
 色调风格	sdfg
 速度放缓	sdfh
 苏打锋	sdfiii
@@ -249165,7 +249011,7 @@ sort: original
 撕扯着	sjfiio
 苏家庄	sjfioo
 四街坊	sjfiuv
-所及之处	sjfju
+所及之处	sjfjuu
 三家分晋	sjfjv
 三角方程	sjfjvu
 酸碱指示剂	sjfjvv
@@ -249588,7 +249434,6 @@ sort: original
 搜就行	sjxiou
 四进二	sjxivv
 四级耳机	sjxjia
-伺机而出	sjxjiv
 素习	sjxkva
 素喜	sjxkvv
 素昔	sjxkvv
@@ -249626,8 +249471,8 @@ sort: original
 三家银行	sjyhvo
 苏家园	sjyio
 四精英	sjyioi
-苏静怡	sjyiv
 苏城苑	sjyivi
+苏静怡	sjyivo
 司机一杯酒	sjyja
 萨迦耶见	sjyjia
 色觉异常	sjyju
@@ -249932,7 +249777,7 @@ sort: original
 思路的	sldiou
 撕裂的	sldivu
 三菱电机	sldjvi
-三菱得利卡	sldkv
+三菱得利卡	sldkvi
 塑料大棚	sldpo
 三类地区	sldqvo
 森林地区	sldqvv
@@ -250147,9 +249992,9 @@ sort: original
 孙路路	sllaoo
 司理理	sllavv
 死了两次	sllcv
-森林绿的	slldv
 酸溜溜的	slldva
 散落了一地	slldvi
+森林绿的	slldvv
 嗍了	slleo
 塞拉利昂共和国	sllgo
 撕烂了	sllio
@@ -250313,7 +250158,7 @@ sort: original
 三里屯路	sltlv
 斯莱特林	sltlvi
 四郎探母	sltmi
-桑乐太阳能	sltn
+桑乐太阳能	sltna
 塑料托盘	sltpo
 缩量调整	sltqa
 三里亭小区	sltqv
@@ -250363,7 +250208,7 @@ sort: original
 扫雷行动	slxdiv
 酸辣藕丁	slxdvo
 溯流而上	slxea
-速率限制	slxfv
+速率限制	slxfvo
 苏联笑话	slxhiv
 思灵乡	slxia
 苏洛乡	slxiaa
@@ -250450,7 +250295,7 @@ sort: original
 思虑再三	slzsi
 三雷子	slzvva
 饲料作物	slzwu
-撒拉族自治县	slzxi
+撒拉族自治县	slzxii
 苏联最高苏维埃	slzxiv
 瑟拉赞恩	slzxv
 宋理宗赵昀	slzyov
@@ -250721,11 +250566,10 @@ sort: original
 思茅县	smxiii
 苏美尔	smxiou
 扫码儿	smxivu
-撒母耳记	smxj
 驷马安车	smxja
 驷马轩车	smxjaa
 司命星君	smxjai
-四目相接	smxji
+四目相接	smxjii
 素描喜剧	smxjv
 赛马系列	smxlo
 扫描二维码	smxm
@@ -250765,9 +250609,8 @@ sort: original
 司马懿老婆	smypa
 扫描样品	smypi
 萨摩耶犬	smyq
-三目运算	smys
-三日饮不散	smysv
-斯密约瑟	smysvo
+三目运算	smysv
+三日饮不散	smysvo
 松鸣岩	smyvoi
 三日月之舞	smyw
 萨木于孜乡	smyx
@@ -251592,7 +251435,7 @@ sort: original
 三死八伤	ssbe
 四死八伤	ssbei
 三四百个	ssbg
-虽死不悔	ssbh
+虽死不悔	ssbho
 搜索半径	ssbjiu
 三三不尽	ssbjvv
 洒笔	ssbka
@@ -251695,7 +251538,7 @@ sort: original
 搜索规则	ssgzi
 搜索活动	sshd
 三司会审	sshev
-死锁恢复	sshf
+死锁恢复	sshfv
 死死活活	sshh
 搜索好久	sshj
 四岁孩童	sshti
@@ -251730,7 +251573,7 @@ sort: original
 穗岁康	sskui
 萨斯喀彻温	sskw
 骚死了	ssla
-搜索雷达	ssld
+搜索雷达	ssldi
 四死两伤	sslei
 四死六伤	ssleiv
 诉讼律师	ssleo
@@ -251738,7 +251581,7 @@ sort: original
 三死六伤	sslevv
 诉讼离婚	sslho
 锁死了	ssliva
-搜索路径	sslji
+搜索路径	ssljiu
 散散落落	ssllvv
 三丝冷面	sslm
 三丝凉面	sslmv
@@ -251765,8 +251608,8 @@ sort: original
 宋嫂面	ssmo
 撒吗	ssmsio
 三丝眉毛酥	ssmsv
-孙三娘	ssnav
-死死捏着	ssnf
+孙三娘	ssnava
+死死捏着	ssnfv
 岁岁年年柿柿红	ssnh
 三丝牛肉卷	ssnjv
 岁岁年年	ssnn
@@ -251822,8 +251665,8 @@ sort: original
 司岁台	sstai
 色素脱失	ssteu
 三色同顺	sstev
-搜索条件	sstj
-搜索推荐	sstji
+搜索条件	sstji
+搜索推荐	sstjiu
 诉讼调解	sstjo
 三色同刻	sstkv
 诉讼条例	sstlo
@@ -252706,10 +252549,10 @@ sort: original
 死无罪证	swzqv
 孙贼	swzwa
 四川在线	swzx
-死刑不引渡	sxbd
 思而不学则殆	sxbdi
 丧心病狂地	sxbdu
 色相饱和度	sxbduv
+死刑不引渡	sxbdv
 思想保守	sxbei
 思想不重视	sxbeiv
 思想包袱	sxbfi
@@ -252998,7 +252841,6 @@ sort: original
 色系列	sxluuv
 三新路	sxlvoo
 三秀路	sxlvuo
-三系列	sxlvuv
 三宣六慰	sxlwvo
 赛尔龙乡	sxlxo
 私下联系	sxlxu
@@ -253018,7 +252860,7 @@ sort: original
 色系漫画	sxmhu
 苏小妹	sxmii
 撕下面具	sxmj
-森系美女	sxmn
+森系美女	sxmnv
 苏俄牧羊犬	sxmqi
 萨尔马特	sxmtiu
 算香吗	sxmuuo
@@ -254537,8 +254379,8 @@ sort: original
 特别流行	tblxuo
 脱不了干系	tblxuv
 土不啦唧啊	tblxv
-同步录音	tblyi
-徒步旅游	tblyu
+同步录音	tblyii
+徒步旅游	tblyui
 泰版流星花园	tblyv
 填饱了肚子	tblzv
 她爸妈	tbma
@@ -254787,7 +254629,7 @@ sort: original
 贪杯惜醉人	tbxri
 同步系统	tbxti
 同步协调	tbxtii
-填报系统	tbxtv
+填报系统	tbxtvi
 徒步行	tbxuiu
 特补乡	tbxuoa
 妥坝乡	tbxuva
@@ -259236,7 +259078,7 @@ sort: original
 天还没亮	thmlvv
 太湖明珠	thmqv
 太行明珠	thmqvu
-太合麦田	thmt
+太合麦田	thmtv
 土河马	thmvaa
 头昏目眩	thmx
 替换明细	thmxv
@@ -259361,7 +259203,7 @@ sort: original
 桃花甜筒	thttv
 太会挑	thtvii
 太会跳	thtvio
-太糊涂	thtvo
+太糊涂	thtvoa
 桃花潭水深千尺	thtwv
 同行同业	thtyi
 太好玩了吧	thwb
@@ -260984,7 +260826,7 @@ sort: original
 调车作业	tjzyov
 退款吧	tkbavo
 太恐怖了吧	tkbbv
-坦克部队	tkbd
+坦克部队	tkbdv
 他可不是	tkbei
 坦克博物馆	tkbgv
 挺恐怖	tkbivo
@@ -261220,7 +261062,7 @@ sort: original
 太空旅行	tklxv
 太快了点儿	tklxvo
 太狂了吧啊	tklxvu
-偷看了一眼	tklyi
+偷看了一眼	tklyii
 拓宽了视野	tklyio
 调控目标	tkmb
 太空漫步	tkmbv
@@ -261367,7 +261209,7 @@ sort: original
 头可晕	tkyovo
 太看运气	tkyq
 太考验人	tkyr
-条款一	tkyu
+条款一	tkyuv
 太考验	tkyvu
 太可疑	tkyvvu
 拓宽业务	tkywio
@@ -261458,7 +261300,6 @@ sort: original
 土流大河	tldhva
 天雷地火	tldhvv
 挺溜的	tldiau
-挺累的	tldiiu
 探路蛋	tldioa
 他来定	tldivo
 贪婪的	tldivu
@@ -261651,7 +261492,7 @@ sort: original
 铁路规章	tlgqio
 讨了个没趣	tlgqo
 吐了个烟圈	tlgqoa
-铁路工人	tlgri
+铁路工人	tlgrio
 铁路公司	tlgs
 提了个问题	tlgtia
 剃了个光头	tlgto
@@ -261688,9 +261529,8 @@ sort: original
 铁刘海	tlhio
 田立禾	tlhiou
 投醪河	tlhiva
-铁路货车	tlhji
 偷梁换柱之计	tlhjia
-同牢合卺	tlhjio
+铁路货车	tlhjio
 谈了很久	tlhjoa
 拖了很久了	tlhli
 太落后了	tlhlv
@@ -262854,8 +262694,7 @@ sort: original
 探囊手	tneivi
 体内射精	tnej
 童年神剧	tnejo
-太难受了	tnel
-太那啥啦	tnelva
+太难受了	tnelva
 图你什么	tnem
 童年时期	tneqo
 太那啥	tnevao
@@ -263012,7 +262851,7 @@ sort: original
 田纳西河	tnxh
 坛女儿红	tnxhv
 体能下降	tnxj
-体能训练	tnxl
+体能训练	tnxli
 田纳西威廉斯	tnxs
 塔泥乡	tnxva
 突尼西亚	tnxy
@@ -263407,8 +263246,8 @@ sort: original
 图片优化	tpyhiu
 太平洋经济合作理事会	tpyhv
 太平洋盆地经济理事会	tpyhvv
-铁炮玉	tpyio
 铁炮鱼	tpyiou
+铁炮玉	tpyiov
 图片圆角	tpyj
 唐毅	tpykoo
 太平洋卡	tpykv
@@ -264951,7 +264790,6 @@ sort: original
 唐赛儿	tsxo
 同色系搭配	tsxp
 同色系的搭配	tsxpi
-推三挨四	tsxsiv
 推送系统	tsxtio
 调速系统	tsxto
 特色系统	tsxtu
@@ -265334,7 +265172,7 @@ sort: original
 他退了	ttliaa
 他偷了	ttliia
 偷偷乐	ttliiu
-同泰路	ttliv
+同泰路	ttlivo
 滔滔两岸潮	ttlj
 通通连起来	ttlla
 偷偷落泪	ttlli
@@ -266568,10 +266406,9 @@ sort: original
 体系支撑	txfjiu
 谈笑之间	txfjo
 通行状况	txfk
-图像质量	txfl
 台儿庄路	txfla
-图像分类	txfli
-图像分辨率	txflii
+图像质量	txfli
+图像分类	txflii
 同向发力	txfliu
 图形分类	txfliv
 剃须啫喱	txflou
@@ -266712,11 +266549,11 @@ sort: original
 推销活动	txhdii
 同学获得	txhdio
 天蝎蝴蝶	txhdv
-图像函数	txhe
-提醒喝水	txhei
+图像函数	txhei
 图像互换格式	txheii
 偷心画师	txheio
 体系化建设	txheiu
+提醒喝水	txheiv
 弹性恢复	txhfa
 图形绘制	txhfi
 推行河长制	txhfiu
@@ -267058,7 +266895,7 @@ sort: original
 调弦弄管	txng
 天下能有几个	txngv
 挺像你	txnii
-体系内	txniu
+体系内	txniui
 提醒您	txnivi
 退休年金	txnj
 退休年龄	txnla
@@ -267343,9 +267180,8 @@ sort: original
 溏心儿	txxaou
 涂序瑄	txxaov
 台西乡	txxava
-退行性变	txxba
 弹性形变	txxbao
-退行性病变	txxbau
+退行性变	txxbau
 天下笑柄	txxbv
 太恶心了吧	txxbvv
 弹性学习制度	txxda
@@ -269841,7 +269677,7 @@ sort: original
 网播热度	wbrdii
 微博热度	wbrduu
 我不认得	wbrduv
-我不认输	wbreu
+我不认输	wbreuv
 为别人而活	wbrh
 传播人	wbriii
 我不认识你	wbrnuv
@@ -276486,7 +276322,6 @@ sort: original
 武汉本地人	whbrva
 我会不好意思	whbsui
 武汉病毒所	whbsva
-武魂币	whbvv
 为何不去问	whbwo
 我喝不完	whbwu
 我后备箱	whbx
@@ -286048,7 +285883,6 @@ sort: original
 冲天之怒	wtfno
 我听着呢	wtfnu
 五天之内	wtfnv
-冲突中	wtfooi
 问题者	wtfoou
 误吞服	wtfovu
 卧榻之旁	wtfpv
@@ -287742,8 +287576,7 @@ sort: original
 重新编码	wxbmuo
 威而不猛	wxbmv
 婉儿别闹	wxbna
-我想抱抱你	wxbnu
-我想抱着你	wxbnuv
+我想抱抱你	wxbnuv
 吴二白	wxbovu
 重新编排	wxbpu
 重新编曲	wxbq
@@ -288032,7 +287865,6 @@ sort: original
 无线数传模块	wxekva
 卫星闪灵	wxela
 我消失了	wxelua
-重新审理	wxeluo
 我爱上了	wxeluu
 我想睡觉了	wxeluv
 五行神雷	wxelv
@@ -291528,8 +291360,8 @@ sort: original
 创造生命奇迹	wzejiu
 握在手里	wzeli
 茶子山路	wzelia
-我在市里	wzelu
 我坐上车了	wzelui
+我在市里	wzeluv
 创造什么	wzemi
 创作什么	wzemii
 文字说明	wzemo
@@ -292150,7 +291982,7 @@ sort: original
 二百八十万	xbbwvv
 小宝贝儿	xbbxi
 小版本更新	xbbxiu
-二百八十二	xbbxv
+二百八十二	xbbxvv
 二百八十一	xbbyv
 溪边村	xbcaa
 溪北村	xbcai
@@ -292172,7 +292004,6 @@ sort: original
 下坂村	xbcvvv
 信报财经新闻	xbcwi
 小白菜呀	xbcyiu
-细胞的	xbdauu
 阿布达比	xbdba
 想不到吧	xbdbv
 西北地区东部	xbdbvi
@@ -292315,8 +292146,7 @@ sort: original
 想必是	xbevoo
 而不伤	xbevvi
 而不是我	xbewvv
-细胞生物学	xbexa
-细胞生理学	xbexau
+细胞生物学	xbexau
 西北师范大学	xbexv
 小博士幼儿园	xbeyi
 兴办事业	xbeyo
@@ -292445,7 +292275,7 @@ sort: original
 洗鼻壶	xbhauv
 新版和老版	xbhbou
 新灰	xbhbov
-细胞活动	xbhda
+细胞活动	xbhdau
 小编还记得	xbhdia
 学步邯郸	xbhdoi
 新版红绿灯	xbhdou
@@ -292646,7 +292476,6 @@ sort: original
 二百六十五	xblwvv
 乡巴佬儿	xblxa
 小编联系	xblxia
-小白脸儿	xblxiu
 新良	xblxoo
 新版立项	xblxou
 奥布莱恩	xblxu
@@ -292678,7 +292507,7 @@ sort: original
 选兵秣马	xbmmuu
 西便门桥	xbmq
 下班没	xbmvva
-细胞模型	xbmx
+细胞模型	xbmxa
 想不明白啊	xbmxv
 细胞免疫	xbmya
 信步漫游	xbmyi
@@ -292867,9 +292696,8 @@ sort: original
 宣布投降	xbtxo
 行遍天下	xbtxu
 行不通啊	xbtxuv
-雄霸天下	xbtxv
 相伴同行	xbtxvi
-想不通啊	xbtxvv
+雄霸天下	xbtxvv
 心同	xbtyoi
 辛酮	xbtyov
 西北太平洋	xbtyvi
@@ -292976,7 +292804,7 @@ sort: original
 西宝兴路	xbxlvo
 敖包相恋	xbxlvu
 下不下来	xbxlvv
-习不习惯吗	xbxma
+习不习惯吗	xbxmav
 俺爸俺妈	xbxmiu
 休不休息吗	xbxmiv
 忻县	xbxmoi
@@ -293004,7 +292832,7 @@ sort: original
 吓不吓人	xbxro
 肖八肖四	xbxsiu
 想不想死	xbxsvv
-洗不洗头	xbxta
+洗不洗头	xbxtav
 小白系统	xbxtiu
 安保系统	xbxtoi
 下白垩统	xbxtv
@@ -293021,13 +292849,11 @@ sort: original
 安不安全哇	xbxwov
 爱不爱我	xbxwuv
 想不想我	xbxwvv
-洗不洗啊	xbxxav
 信步而行	xbxxii
 像不像啊	xbxxiv
 歆享	xbxxoo
 行不行啊	xbxxuv
 相伴而行	xbxxvi
-想不想啊	xbxxvv
 阿比西尼亚	xbxyav
 信步闲游	xbxyii
 像不像呀	xbxyiv
@@ -293050,9 +292876,8 @@ sort: original
 相伴一生	xbyevi
 下笔有神	xbyevu
 二百一十	xbyevv
-细胞移植	xbyfa
-雄霸一方	xbyfv
-西班牙海鲜饭	xbyfvv
+细胞移植	xbyfau
+雄霸一方	xbyfvv
 先不用管	xbyguv
 而不应该	xbygvv
 小白用户	xbyhiu
@@ -293437,8 +293262,8 @@ sort: original
 香草美人	xcmru
 乡村民宿	xcmsa
 小妈	xcmsia
-行测模拟题	xcmt
-行测模拟试题	xcmtu
+行测模拟题	xcmtu
+行测模拟试题	xcmtua
 香菜日	xcmui
 二次幂	xcmvo
 幸存日	xcmvv
@@ -293702,7 +293527,7 @@ sort: original
 下盗版	xdbvo
 小洞不堵沉大船	xdbwia
 爱得卑微	xdbwu
-阿达比尔	xdbxa
+阿达比尔	xdbxav
 凹多边形	xdbxi
 小得不能再小	xdbxiu
 性的暴行	xdbxo
@@ -294524,8 +294349,7 @@ sort: original
 下大了	xdlvva
 晓得了哇	xdlwou
 爱的礼物	xdlwuu
-阿德里安	xdlxa
-阿德勒心理学	xdlxau
+阿德里安	xdlxau
 艾德里安	xdlxiu
 行动路线	xdlxuv
 耳朵里响	xdlxv
@@ -295374,7 +295198,7 @@ sort: original
 二十大板	xedbv
 二手地磅	xedbvi
 恶调	xedc
-消失的子弹	xedda
+消失的子弹	xeddau
 销售地点	xeddii
 俄爹	xeddiu
 小声地道	xeddiv
@@ -295388,7 +295212,7 @@ sort: original
 二十多度	xeddv
 二手搭档	xeddvi
 消失的密室	xedea
-小暑大暑	xedei
+小暑大暑	xedeio
 小声地说	xedeiv
 相时度势	xedevo
 相声大师	xedevv
@@ -295483,7 +295307,6 @@ sort: original
 稀少的	xeduiu
 儿时的	xeduou
 二沙岛	xedvau
-二手东	xedviv
 现实的	xedvou
 二十度	xedvuo
 形式的	xedvvu
@@ -295728,7 +295551,7 @@ sort: original
 线上服务	xefwa
 信使服务	xefwii
 显示中文	xefwo
-行驶范围	xefwu
+行驶范围	xefwua
 二审法院经审理认为	xefwvo
 现生植物	xefwvu
 刑事执行检察	xefwvv
@@ -295916,9 +295739,9 @@ sort: original
 新水浒传游戏	xehxoa
 学生会主席	xehxou
 学士后医学系	xehxov
-胸式呼吸	xehxu
 先睡会儿	xehxui
 向社会公开发行	xehxuo
+胸式呼吸	xehxuv
 学术会议	xehy
 销售行业	xehyi
 携手行业	xehyii
@@ -296629,7 +296452,7 @@ sort: original
 血栓脱落	xetlu
 厦深铁路	xetlva
 下手太狠了	xetlvi
-先杀提莫	xetm
+先杀提莫	xetmu
 二十天内	xetnv
 新十条	xetouu
 显示图片	xetpo
@@ -296733,7 +296556,7 @@ sort: original
 饿哇	xewsuo
 爱生恶死	xewsuu
 二竖为祟	xewsvi
-细水雾灭火系统	xewta
+细水雾灭火系统	xewtaa
 昂首望天	xewtoo
 学术传统	xewtov
 现实问题	xewtv
@@ -297514,7 +297337,6 @@ sort: original
 消费指南	xffnaa
 安装指南	xffnoo
 雪兆丰年	xffnv
-安置费	xffoia
 安装方	xffooo
 旋转着	xffovo
 消费者安全权	xffqaa
@@ -297995,7 +297817,7 @@ sort: original
 阿芙乐尔	xflxai
 按法律程序	xflxia
 心中理想	xflxoi
-欧洲旅行	xflxv
+欧洲旅行	xflxva
 雪佛兰畅巡	xflxvi
 像疯了一样	xflyio
 安卓乐园	xflyoi
@@ -298061,8 +297883,8 @@ sort: original
 向风靡然	xfmru
 性质命题	xfmto
 写法没问题	xfmtoa
-向着明天	xfmtu
 先锋模范带头	xfmtui
+向着明天	xfmtuo
 想着明天	xfmtv
 幸福每一天	xfmtvo
 徐中民	xfmuia
@@ -298577,7 +298399,7 @@ sort: original
 消防宣传工作	xfxza
 安装卸载	xfxzoo
 幸福二重奏	xfxzv
-澳众院	xfyai
+澳众院	xfyaia
 限制于	xfyauv
 胺转运蛋白	xfybu
 想法有变	xfybva
@@ -299379,7 +299201,6 @@ sort: original
 恶搞配音	xgpyv
 析圭判野	xgpyvv
 香菇扒茄子	xgpzu
-洗垢求瘢	xgqbav
 写稿去吧	xgqbo
 爱国侨胞	xgqbu
 熬过去吧	xgqbv
@@ -299814,7 +299635,7 @@ sort: original
 喜欢本大爷	xhbyv
 喜欢不是罪	xhbzva
 雪堡	xhbzvi
-溪后村	xhcau
+溪后村	xhcauv
 凶狠残暴	xhcbuu
 循环次数	xhceu
 循环测试	xhceuv
@@ -301068,8 +300889,8 @@ sort: original
 徐辉祖	xhzui
 二号走	xhzvo
 下回再玩	xhzwv
-锡慧在线	xhzx
-小伙子啊	xhzxi
+锡慧在线	xhzxi
+小伙子啊	xhzxii
 雪还在下	xhzxv
 消化作用	xhzya
 艾总	xhzyio
@@ -303093,7 +302914,6 @@ sort: original
 项昆仑	xklvoi
 西康路	xklvoo
 细颗粒物	xklwai
-希伦	xklwui
 小可怜儿	xklxi
 安卡拉大学	xklxoi
 奥克兰大学	xklxuu
@@ -303186,7 +303006,7 @@ sort: original
 西科斯基	xksjvu
 艾克萨姆	xksm
 阿克赛钦	xksq
-阿克苏温宿	xkssa
+阿克苏温宿	xkssau
 阿科斯塔	xkstau
 奥克斯空调	xkstu
 埃克塞特	xkstvu
@@ -303271,7 +303091,7 @@ sort: original
 爱可欣	xkxuvu
 想看雪	xkxvi
 想看下	xkxviv
-垵口乡	xkxvo
+垵口乡	xkxvoa
 小考小玩	xkxwi
 小口小口地吃	xkxwio
 阿克希亚	xkxyau
@@ -303447,7 +303267,7 @@ sort: original
 心理测评	xlcpo
 二陆草堂	xlct
 香炉村	xlcuo
-希腊词	xlcuu
+希腊词	xlcuuo
 行李舱	xlcuvu
 爱联村	xlcuvv
 西梁村	xlcva
@@ -303463,7 +303283,6 @@ sort: original
 爱老慈幼	xlcyuu
 消了毒	xldaav
 纤立得	xldaou
-犀利的	xldauu
 阿连德	xldavu
 寻龙夺宝	xldbav
 心里都明白	xldboi
@@ -303634,7 +303453,7 @@ sort: original
 写了什么	xlemoa
 暗恋是什么	xlemoo
 心理是什么	xlemov
-想了什么	xlemv
+想了什么	xlemva
 想聊什么	xlemvv
 吸了水	xleoaa
 仙灵饰品	xlepia
@@ -303645,8 +303464,8 @@ sort: original
 效率神器	xleqoo
 香鹿山镇	xlequo
 徐盛	xleruv
-下陵上替	xlet
 新零售系统	xleto
+下陵上替	xletva
 向来是	xleuvo
 下了水	xlevaa
 雪浪山	xlevai
@@ -303662,9 +303481,9 @@ sort: original
 新零售体系	xlexov
 下拉刷新	xlexv
 恶劣社会影响	xlexvi
-新历史主义	xley
 瞎了双眼	xleyi
-庵罗树园	xleyo
+新历史主义	xleyo
+庵罗树园	xleyoi
 新乐市医院	xleyou
 新零售行业	xleyov
 系列摄影	xleyu
@@ -303708,9 +303527,8 @@ sort: original
 阿拉弗拉海	xlfhai
 仙灵之火	xlfhi
 系列重要讲话	xlfhuv
-醒来折花	xlfhv
 下了飞机后	xlfhva
-醒来之后	xlfhvv
+醒来折花	xlfhvv
 小岚中	xlfiii
 小刘寨	xlfioo
 修炼者	xlfiou
@@ -303781,7 +303599,7 @@ sort: original
 案例分析	xlfxoi
 序列分析	xlfxov
 系列之二	xlfxuv
-欧陆法系	xlfxv
+欧陆法系	xlfxva
 阿里中院	xlfyai
 修理费用	xlfyiv
 心灵之约	xlfyoa
@@ -303964,7 +303782,7 @@ sort: original
 想落户	xlhvio
 二〇后	xlhvou
 安络化纤丸	xlhwoa
-阿里和腾讯	xlhxa
+阿里和腾讯	xlhxai
 小狼毫儿	xlhxiu
 心里还想	xlhxoi
 下了狠心	xlhxva
@@ -304037,7 +303855,6 @@ sort: original
 显露出来	xljlo
 训练出来	xljloa
 秀了出来	xljlua
-爱老敬老	xljluu
 下了结论	xljlv
 想来就来	xljlvv
 泄露机密	xljmav
@@ -304129,7 +303946,6 @@ sort: original
 锡拉库萨	xlksii
 阿利坎特	xlkta
 鼷鹿科	xlkuou
-系列课	xlkuvo
 二类卡	xlkvoi
 迅雷快传	xlkwa
 阿列克谢	xlkxa
@@ -304213,8 +304029,6 @@ sort: original
 阿里旅行	xllxai
 奥拉伦肖	xllxui
 二〇〇二	xllxvo
-阿肋路亚	xllyau
-阿来路亚	xllyav
 二〇〇一	xllyv
 匣里龙吟	xllyvi
 夏露莉雅	xllyvv
@@ -304348,8 +304162,7 @@ sort: original
 奥林匹克广场	xlpjuv
 恶露排出	xlpjv
 训练频率	xlplo
-奥林匹克标志保护条例	xlplu
-系列评论	xlpluv
+奥林匹克标志保护条例	xlpluv
 奥林匹克日	xlpmu
 写了篇	xlpoau
 啊老婆	xlpoua
@@ -304361,7 +304174,7 @@ sort: original
 奥林匹斯	xlps
 奥林匹克赛	xlpsu
 奥林帕斯	xlpsuv
-系列配套	xlpt
+系列配套	xlptu
 爱乐普	xlpuuo
 二老婆	xlpvua
 二连破	xlpvvv
@@ -304829,8 +304642,7 @@ sort: original
 向流星雨	xlxyua
 狭路相遇	xlxyuo
 笑脸相迎	xlxyuu
-西里西亚	xlxyv
-雪落下的声音	xlxyvi
+西里西亚	xlxyvi
 二〇二一	xlxyvo
 杏林学院	xlxyvv
 迅雷下载	xlxz
@@ -304852,8 +304664,6 @@ sort: original
 许友	xlydov
 矮了一点	xlydua
 下了一单	xlydva
-夏令营基地	xlydvi
-二氯乙烷中毒	xlydvu
 洗礼仪式	xlyeao
 阿黎耶识	xlyeau
 阿赖耶识	xlyeav
@@ -304882,7 +304692,6 @@ sort: original
 耳聋眼花	xlyhv
 想了一会	xlyhva
 习练瑜伽	xlyja
-瞎了眼睛	xlyjia
 仙路烟尘	xlyjio
 叙利亚重建	xlyjiu
 小林裕介	xlyjiv
@@ -304951,7 +304760,6 @@ sort: original
 系列一	xlyuvv
 熬了夜	xlyvao
 西罗园	xlyvii
-雪莉杨	xlyviv
 夏霖园	xlyvvi
 叙利亚文	xlywi
 许允	xlywo
@@ -304990,9 +304798,9 @@ sort: original
 线路噪声	xlze
 新浪在台上	xlzeo
 心理咨询师	xlzeov
-希腊字符	xlzf
 小楼昨夜又东风	xlzfi
-系列杂志	xlzfu
+希腊字符	xlzfu
+系列杂志	xlzfuv
 下了诅咒	xlzfv
 效率最高	xlzgo
 系列最高	xlzgu
@@ -305027,7 +304835,7 @@ sort: original
 额勒再特乌鲁乡	xlzxov
 希腊字母大写	xlzxu
 希腊字母小写	xlzxuu
-下了最后的决心	xlzxv
+下了最后的决心	xlzxva
 新浪综艺	xlzyo
 系列资源	xlzyuv
 西邻责言	xlzyv
@@ -305038,9 +304846,8 @@ sort: original
 轩墨宝宝	xmbbv
 恶魔宝宝	xmbbvo
 项目报错	xmbcvi
-朽木不可雕	xmbdv
 厦门本岛	xmbdvo
-朽木不雕	xmbdvv
+朽木不可雕	xmbdvv
 阿米巴模式	xmbea
 阿米巴经营模式	xmbeao
 项目部署	xmbev
@@ -305057,7 +304864,6 @@ sort: original
 畜牧部门	xmbmou
 舷边	xmbmua
 耳满鼻满	xmbmva
-安美波	xmbooa
 畜牧病	xmbouo
 新模板	xmbov
 性命保证	xmbqoi
@@ -305104,7 +304910,6 @@ sort: original
 衔草	xmczui
 姓马的	xmdaau
 迅猛的	xmdau
-阿木冬	xmdavu
 乡民代表	xmdbaa
 纤毛动力蛋白	xmdbau
 镶木地板	xmdbi
@@ -305436,7 +305241,6 @@ sort: original
 犀目𫚔	xmhai
 熊明华	xmhaoi
 厦门海沧	xmhc
-澳门皇都酒店	xmhdao
 修母画荻	xmhdia
 县侯	xmhdii
 夏日活动	xmhdv
@@ -305664,7 +305468,7 @@ sort: original
 徙木立信	xmlxuv
 项目立项	xmlxvi
 欧美流行	xmlxvo
-熊猫乐园	xmlya
+熊猫乐园	xmlyau
 艾米利亚	xmlyio
 香苗玲音	xmlyui
 厦门旅游	xmlyvo
@@ -305717,7 +305521,7 @@ sort: original
 下面没有	xmmyvv
 澳门呢	xmnaoo
 熊猫牛	xmnau
-消灭你	xmnav
+消灭你	xmnavi
 香满嫩鸡加长堡	xmnbua
 欧盟内部	xmnbv
 恶魔奶爸	xmnbvo
@@ -305733,7 +305537,7 @@ sort: original
 艾米纳姆	xmnmi
 唵嘛呢叭咪哞	xmnmo
 欧美男模	xmnmvo
-吸蜜鸟	xmnoo
+吸蜜鸟	xmnoou
 恶魔女王	xmnwvo
 喜满你讯	xmnxva
 小木乃伊	xmnyiv
@@ -305772,7 +305576,6 @@ sort: original
 咸清	xmqgva
 挨门逐户	xmqhi
 新民主主义社会	xmqho
-小麻雀	xmqioi
 小蛮猪	xmqiou
 星马汽车	xmqjoa
 奥姆真理教	xmqjua
@@ -305960,7 +305763,6 @@ sort: original
 小妈文学	xmwxia
 厦门钨业	xmwyvo
 恶魔王子	xmwzvo
-细米巷	xmxaov
 阿木乡	xmxava
 下没下班	xmxbva
 鲜销	xmxcui
@@ -306446,7 +306248,7 @@ sort: original
 恶女花魁	xnhkv
 安宁和缓医疗	xnhl
 爱你很久了	xnhlu
-新年贺图	xnht
+新年贺图	xnhto
 小女孩儿	xnhx
 新年好啊	xnhxo
 爱你和我那么像	xnhxu
@@ -306794,7 +306596,7 @@ sort: original
 向你学	xnxuio
 向南行	xnxuu
 二娘啊	xnxvao
-埃内西	xnxvi
+埃内西	xnxviv
 咸宁县	xnxvoi
 西南行	xnxvuu
 喜怒哀愁	xnxw
@@ -309121,8 +308923,7 @@ sort: original
 杏色的	xsdvuu
 挨三顶五	xsdwi
 吸塑灯箱	xsdxoo
-埃斯蒂尼安	xsdxv
-想死的心	xsdxvv
+埃斯蒂尼安	xsdxvv
 艾瑟顿国际公寓	xsdyi
 心思都没有	xsdyo
 夏东	xsdyvv
@@ -309304,7 +309105,6 @@ sort: original
 下吏	xslkvv
 阿洛	xsllaa
 心酸落泪	xsllov
-阿瑟拉猫	xslmav
 小萨勒曼	xslmi
 下廉	xslmvo
 阿斯拉尼	xslna
@@ -309315,7 +309115,6 @@ sort: original
 新丝路模特大赛	xslsoa
 硝酸硫胺素	xslsvv
 虾卵	xsltiu
-希斯仑	xsluvi
 饿死啦	xsluvo
 相似率	xslvio
 形似龙	xslviv
@@ -309512,7 +309311,6 @@ sort: original
 阿修	xsxqai
 埃塞俄比亚人	xsxrv
 寻思寻思	xsxsai
-阿霞	xsxsav
 瞎啊	xsxsio
 辖下	xsxsvv
 迅速协调	xsxta
@@ -310178,8 +309976,7 @@ sort: original
 阿特拉斯	xtlsa
 阿特兰蒂斯	xtlsau
 奥特莱斯	xtlsuu
-阿塔兰塔	xtlta
-阿塔兰忒	xtltav
+阿塔兰塔	xtltav
 奥特朗托	xtltu
 系统联调	xtltua
 希特勒青年团	xtltuu
@@ -310269,9 +310066,9 @@ sort: original
 儿童牛仔	xtnzu
 熊天平	xtpav
 系统屏蔽	xtpbua
-系统判定	xtpd
 掀天扑地	xtpdi
-儿童爬行垫	xtpdu
+系统判定	xtpdu
+儿童爬行垫	xtpduo
 系统配置	xtpfua
 协调配合机制	xtpfuo
 刑天破军斧	xtpfv
@@ -312548,7 +312345,7 @@ sort: original
 小心使得万年船	xxewio
 详细审查	xxewoa
 邪恶生物	xxewvv
-线性时间排序	xxexa
+线性时间排序	xxexao
 小学数学	xxexio
 销项税额	xxexiv
 新形势下	xxexo
@@ -313160,7 +312957,6 @@ sort: original
 谢谢老板	xxlboo
 新鲜萝卜	xxlbou
 下雪了吧	xxlbvv
-消息列队	xxldau
 休闲绿地	xxldio
 信息量大	xxldiu
 谢谢老弟	xxldoo
@@ -313281,7 +313077,7 @@ sort: original
 新鲜面包	xxmbou
 选秀模板	xxmbuu
 湘西密藏	xxmca
-阿尔马达	xxmda
+阿尔马达	xxmdau
 信息密度	xxmdi
 信心满满地	xxmdio
 小儿麻痹病毒	xxmdiu
@@ -313367,7 +313163,7 @@ sort: original
 西夏末帝李𪾢	xxmxvv
 潇潇暮雨	xxmya
 阿尔梅里亚	xxmyau
-小小梦魇	xxmyi
+小小梦魇	xxmyii
 小学没毕业	xxmyio
 学校美育	xxmyo
 学校名誉	xxmyov
@@ -313395,7 +313191,6 @@ sort: original
 恶习难改	xxngva
 学校女孩	xxnho
 爱奥尼亚海	xxnhuu
-邪恶内涵	xxnhvv
 小按钮	xxniii
 小小年纪就	xxnji
 学校年鉴	xxnjo
@@ -313429,8 +313224,8 @@ sort: original
 希尔内科斯	xxnsuu
 奥西娜斯	xxnsuv
 埃尔南德斯	xxnsvu
-向暖	xxnt
 辛辛那提	xxnto
+向暖	xxntu
 饿饿年	xxnuuu
 邪恶男	xxnvvi
 下雪呢	xxnvvo
@@ -313486,11 +313281,11 @@ sort: original
 西二铺	xxpvvi
 细细品味	xxpwa
 喜讯频传	xxpwvo
-希尔排序	xxpx
 线性排序	xxpxa
 线性判别分析	xxpxao
 谢尔排序	xxpxo
 学校培训	xxpxov
+希尔排序	xxpxu
 恶性贫血	xxpxv
 学校培养	xxpyo
 信息披露规则	xxpzi
@@ -313739,7 +313534,6 @@ sort: original
 安享天伦之乐	xxtloo
 嘘下台来	xxtlov
 先行探路	xxtluu
-阿尔泰山脉	xxtmau
 恶心他妈	xxtmvo
 安享天年	xxtno
 谢安桐	xxtoov
@@ -313812,7 +313606,6 @@ sort: original
 邪恶无比	xxwbvv
 学校午餐	xxwco
 线性无关的	xxwdao
-消息传递	xxwdau
 信息传递	xxwdi
 艾兴瓦尔德	xxwdio
 信息传达	xxwdiu
@@ -313930,7 +313723,6 @@ sort: original
 洗洗啊	xxxaao
 细细想	xxxaav
 阿须乡	xxxaua
-阿西乡	xxxava
 嫌恶心	xxxavo
 新奥尔良烤鸡腿堡	xxxbou
 学校安保	xxxbov
@@ -313991,7 +313783,6 @@ sort: original
 秀恩爱死得快	xxxkui
 笑嘻嘻地看	xxxkuo
 细细想来	xxxlaa
-姓爱新觉罗	xxxlau
 小兴安岭	xxxlio
 仙霞西路	xxxliv
 学习效率	xxxloa
@@ -314207,7 +313998,6 @@ sort: original
 安闲自得	xxzdo
 诩诩自得	xxzdoo
 学校足球队	xxzdov
-轩轩自得	xxzdvv
 薰香自烧	xxzeiu
 性爱姿势	xxzeo
 兴讹造讪	xxzeoo
@@ -317222,7 +317012,7 @@ sort: original
 蚁鼻币	ybbiu
 异步编程	ybbjai
 廴部	ybbjao
-一般报价	ybbjv
+一般报价	ybbjvu
 阴逼	ybbkav
 一步步地掌控	ybbkv
 姻伯	ybblai
@@ -317837,21 +317627,18 @@ sort: original
 友阪理惠	yblhva
 援笔立成	ybljiu
 一般了解	ybljvu
-亚布力滑雪场	ybljvv
 尹礼	yblkao
 药不离口	yblkiv
-衣敝履空	yblko
+衣敝履空	yblkoo
 永不落空	yblkov
 引爆了网络	ybllao
 又不来了	ybllav
 一本录取率	ybllv
 预备辣妹	yblmau
-要不了命	yblmv
-要不了我的命	yblmvv
+要不了命	yblmvv
 也不理你	yblnav
 哑巴了呢	yblno
 邀不了你	yblnu
-亚比利尼	yblnvv
 烟波路	ybloao
 音波龙	ybloav
 宜白路	yblouo
@@ -317879,7 +317666,6 @@ sort: original
 一般来说啊	yblxvu
 易贝乐少儿英语	yblyoa
 永不录用	yblyov
-有病乱投医	yblyvo
 一百零一	yblyvv
 一帮老头子	yblzv
 用不明白	ybmbuv
@@ -317895,7 +317681,6 @@ sort: original
 隐埋	ybmhav
 月饼模具	ybmjuu
 洇墨	ybmlai
-亚比米勒	ybmlvv
 永不磨灭	ybmmo
 永不瞑目	ybmmov
 医保目录调整	ybmqv
@@ -317910,12 +317695,12 @@ sort: original
 淫猫	ybmzau
 也被你	ybnao
 已被你	ybnaoi
-有被暖到	ybnd
-一般难度	ybndv
+有被暖到	ybndv
 医保年度	ybndvi
+一般难度	ybndvu
 于本年度	ybndvv
 也不能放过	ybnga
-要被那个	ybngv
+要被那个	ybngvo
 一百年后	ybnhv
 一把年纪	ybnj
 摇摆女郎	ybnli
@@ -317929,14 +317714,14 @@ sort: original
 一百年前	ybnqv
 要不你先去	ybnqvv
 鱼奔鸟散	ybnsu
-引爆黏土	ybnt
+引爆黏土	ybnta
 要拜年	ybnviu
 要被那	ybnvoa
 一杯奶茶	ybnw
 一百廿万	ybnwv
 要不你给我	ybnwvv
 演八年戏	ybnxau
-一般男性	ybnxv
+一般男性	ybnxvu
 也不能这样	ybnya
 也不能做	ybnza
 已不能再	ybnzav
@@ -318079,13 +317864,13 @@ sort: original
 也不算委屈	ybsqa
 一百三情	ybsqv
 一边撒钱	ybsqva
-一百岁的人	ybsrv
+一百岁的人	ybsrvv
 一百四十四	ybss
 一蹦三跳	ybstvo
 杨宝森	ybsvov
 一板三眼	ybsyv
 淫骚	ybszaa
-已办妥	ybtaa
+已办妥	ybtaau
 以报天	ybtaiv
 也别太	ybtao
 已被他	ybtaoi
@@ -318117,7 +317902,6 @@ sort: original
 仪表堂堂	ybtti
 一表堂堂	ybttvv
 一边挑	ybtvai
-一拨推	ybtvii
 有补贴	ybtvoa
 一笔头	ybtvuo
 阴臀	ybtwa
@@ -318200,7 +317984,6 @@ sort: original
 一百万人	ybwrv
 余波未停	ybwtia
 一百万伏特	ybwtv
-一班船	ybwvvu
 夤畏	ybwwui
 要不问问	ybwwv
 一般违法行为	ybwwvu
@@ -318271,7 +318054,6 @@ sort: original
 一般系统	ybxtv
 医保系统	ybxtvi
 原版系统	ybxtvu
-岳巴乡	ybxuaa
 月孛星	ybxuuo
 岳坝乡	ybxuva
 原保险	ybxvia
@@ -318301,7 +318083,6 @@ sort: original
 一波一波	ybybva
 一把一把	ybybvi
 一般一般	ybybvu
-一百一百	ybybvv
 一步一错	ybyc
 要不要买菜	ybycv
 又笨又呆	ybydau
@@ -318385,7 +318166,7 @@ sort: original
 预备役军人	ybyra
 又蹦又跳	ybytao
 鱼鳖鼋鼍	ybytuo
-有病有痛	ybytv
+有病有痛	ybytvo
 要不要把他	ybytvv
 杨冰怡	ybyvoo
 一百元	ybyvvv
@@ -318398,7 +318179,6 @@ sort: original
 一般义务	ybywvu
 又悲又喜	ybyxai
 演八月戏	ybyxau
-允不允许	ybyxav
 拥抱一下	ybyxi
 优不优秀	ybyxiv
 影不影响	ybyxo
@@ -318757,7 +318537,7 @@ sort: original
 洋葱螺	yclaii
 饴村乱数	ycleu
 原材料价格	yclg
-云从龙风从虎	yclh
+云从龙风从虎	yclhv
 挹翠路	yclia
 英才路	ycliv
 榆次老城	yclj
@@ -319018,7 +318798,7 @@ sort: original
 一点半点	ydbdvi
 原地不动	ydbdvv
 异地办事	ydbeav
-艺多不压身	ydbei
+艺多不压身	ydbeiu
 有点不适	ydbevi
 有得必有失	ydbevu
 一丁不识	ydbevv
@@ -319288,8 +319068,6 @@ sort: original
 应对得宜	yddyoa
 移动电源	yddyu
 印度第一	yddyuo
-一定得注意	yddyvo
-一多对应	yddyvu
 元大都城垣遗址公园	yddyvv
 乐队的名字	yddzua
 一点都不做作	yddzvi
@@ -319958,7 +319736,6 @@ sort: original
 韵达快运	ydkyov
 已登录	ydlaa
 嫣朵拉	ydlaui
-引得来	ydlauv
 源动力	ydlava
 油淋	ydlbaa
 意大利杯	ydlbo
@@ -320027,7 +319804,7 @@ sort: original
 异地恋情	ydlqav
 遇到了爱情	ydlqiv
 永定路西里小区	ydlqoo
-移动浏览器	ydlqu
+移动浏览器	ydlquv
 一点力气	ydlqvi
 运动乐趣	ydlqvv
 异地恋人	ydlrav
@@ -320077,7 +319854,6 @@ sort: original
 赢得了荣誉	ydlyou
 印度旅游	ydlyuo
 一点邻域	ydlyvi
-亚得里亚	ydlyvu
 意大利饺子	ydlzov
 一大篓子	ydlzvv
 又当妈	ydmai
@@ -320122,7 +319898,6 @@ sort: original
 悠米	ydmkio
 油馍	ydmlau
 移动命令	ydmlu
-牙都磨碎了	ydmlvu
 源代码加密	ydmmai
 印度孟买	ydmmuo
 印度美女	ydmnu
@@ -320134,11 +319909,10 @@ sort: original
 永定门站	ydmqo
 永定门桥	ydmqoo
 牙都磨碎	ydmsvu
-一定没问题	ydmt
 印度媒体	ydmtu
 移动秘书台	ydmtuv
-一道面试题	ydmtv
-一定没有问题	ydmtvo
+一定没问题	ydmtv
+一道面试题	ydmtvo
 乐队们	ydmuai
 月洞门	ydmuao
 印度棉	ydmuov
@@ -320147,7 +319921,6 @@ sort: original
 有点猛	ydmviu
 一动漫	ydmvva
 与东盟	ydmvvo
-与地面	ydmvvv
 移动梦网	ydmwu
 雁荡毛峰茶	ydmwvi
 源代码分析	ydmxa
@@ -320168,11 +319941,10 @@ sort: original
 印度农村	ydncu
 阅读难度	ydndo
 印度尼西亚盾	ydndu
-右颞	ydndv
 有点难度	ydndvi
 一定难度	ydndvo
 盐的浓度	ydndvu
-运动黏度	ydndvv
+右颞	ydndvv
 异地年审	ydneav
 痒得难受	ydneo
 要对你说	ydneva
@@ -320187,7 +319959,6 @@ sort: original
 一定能成	ydnjvo
 运动能力下降	ydnjvv
 阅读能力	ydnlo
-有待努力	ydnlvu
 运动能力	ydnlvv
 印度农民	ydnmu
 一对男女	ydnnv
@@ -320206,8 +319977,8 @@ sort: original
 印度尼西亚爪哇	ydnwuo
 印度尼西	ydnxu
 印度女性	ydnxuo
-一定能行	ydnxv
 有点牛逼啊	ydnxvi
+一定能行	ydnxvo
 异地男友	ydnyav
 印度农业	ydnyu
 印度尼西亚语	ydnyuo
@@ -320734,7 +320505,6 @@ sort: original
 越读越迷糊	ydyhvo
 圆电鳐	ydyiiu
 优点有	ydyiiv
-摇到一	ydyivv
 又大又长	ydyja
 以短养长	ydyjau
 又大又沉	ydyjav
@@ -320909,7 +320679,7 @@ sort: original
 也上班	yebaiv
 以上版本	yebba
 演示版本	yebbav
-一生不变	yebbv
+一生不变	yebbvu
 也收不到	yebdaa
 也舍不得	yebdai
 也说不定	yebdao
@@ -320945,7 +320715,6 @@ sort: original
 逾时不候	yebhio
 遇事不慌	yebhiv
 远水不救近火	yebhva
-右手比画	yebhvi
 要是不介意的话	yebhvo
 一树百获	yebhvv
 艺术版	yebivu
@@ -320959,9 +320728,8 @@ sort: original
 一闪不见	yebjvo
 远水不解近渴	yebkva
 又上不了了	yeblai
-艺术玻璃	yebli
 伊莎贝拉	yeblii
-艺术表现力	yebliv
+艺术玻璃	yebliv
 原始部落	yeblv
 一手包揽	yeblvi
 一事不再理	yeblvv
@@ -321051,11 +320819,10 @@ sort: original
 艺术的高度	yeddiv
 忆山东兄弟	yeddoi
 应声倒地	yeddov
-原声大碟	yeddv
 玉上的斑点	yeddvi
 一时都有点	yeddvo
 一身都是胆	yeddvu
-运输调度	yeddvv
+原声大碟	yeddvv
 妖兽都市	yedeao
 鬻声钓世	yedeav
 艺术大师	yedeiv
@@ -321364,7 +321131,6 @@ sort: original
 用手肘	yefuiu
 玉水寨	yefvao
 雨水至	yefvav
-云首发	yefvoa
 严世蕃	yefvvi
 以示支持	yefwav
 野生植物	yefwi
@@ -321495,7 +321261,6 @@ sort: original
 约束规则	yegzav
 议事规则	yegzov
 印刷工作	yegzu
-尹诗涵	yehaoa
 羽扇挥兵	yehbao
 映山红行动	yehdoi
 有失厚道	yehdv
@@ -321524,7 +321289,6 @@ sort: original
 影视合集	yehjoo
 原始黄金	yehjva
 一上火车	yehjvi
-有啥好去处	yehjvo
 原生环境	yehjvu
 野兽汉克	yehk
 又是何苦	yehka
@@ -321541,8 +321305,8 @@ sort: original
 有时候记得住	yehqvo
 一生何所求	yehqvu
 一水护田将绿绕	yehrv
-岩沙海葵毒素	yehs
-眼神还有些涣散	yehsi
+岩沙海葵毒素	yehsi
+眼神还有些涣散	yehsio
 预售合同	yehtai
 雨水回收系统	yehtva
 一时糊涂	yehtvo
@@ -321569,7 +321333,6 @@ sort: original
 饮食行业	yehyui
 移商换羽	yehyuo
 衍生行业	yehyuu
-愿山河无恙	yehyvi
 运输行业	yehyvv
 以受贿罪	yehza
 玉石混杂	yehzvv
@@ -321643,7 +321406,6 @@ sort: original
 艺术长廊	yejliv
 议事记录	yejlov
 衍生出来	yejlu
-严守纪律	yejlvo
 云生结海楼	yejlvu
 羿射九日	yejmau
 野兽出没	yejmio
@@ -321798,8 +321560,8 @@ sort: original
 隐式类型转换	yelhav
 岩石里的花	yelhi
 永世轮回	yelhov
-一身冷汗	yelhv
 一双两好	yelhva
+一身冷汗	yelhvu
 由水路	yeliao
 银山路	yeliio
 预设立场	yeljao
@@ -321912,9 +321674,8 @@ sort: original
 艺术魅力	yemliv
 用什么聊	yemlu
 饮食没有规律	yemlui
-杨氏模量	yemlv
 有什么出路	yemlvi
-有生命力	yemlvu
+杨氏模量	yemlvu
 演什么像什么	yemmai
 用手摸吗	yemmu
 用手摸摸	yemmui
@@ -321950,9 +321711,8 @@ sort: original
 用手摸一下	yemxui
 原始模型	yemxva
 要啥没啥啊	yemxvo
-以什么样	yemya
-游什么泳	yemyai
-扬书魅影	yemyi
+以什么样	yemyai
+扬书魅影	yemyia
 喻世明言	yemyo
 用什么药	yemyu
 要是没有	yemyvo
@@ -322013,7 +321773,7 @@ sort: original
 音视频编解码	yepmo
 有视频吗	yepmv
 有视频没	yepmvo
-一生陪伴你	yepnv
+一生陪伴你	yepnvu
 原始凭证	yepq
 有审判权	yepqv
 原神仆人	yeprv
@@ -322130,7 +321890,7 @@ sort: original
 以上所述	yesea
 意识丧失	yeseoo
 应税所得率	yeseou
-一市三省	yesev
+一市三省	yesevo
 殒身碎首	yesevu
 野生酸枣汁	yesfi
 养生送终	yesfo
@@ -322259,7 +322019,6 @@ sort: original
 云山雾海	yewhvi
 有市无货	yewhvo
 一身臭汗	yewhvu
-悠视网	yewioi
 英盛网	yewivi
 以史为鉴	yewjai
 以慎为键	yewjao
@@ -322332,8 +322091,8 @@ sort: original
 应声而倒	yexdov
 鱼水相得	yexdu
 御手洗红豆	yexdui
-椰蟹	yexdv
 一水儿的	yexdva
+椰蟹	yexdvu
 运输协定	yexdvv
 胰十二指肠切除术	yexeuu
 一瞬而逝	yexev
@@ -322354,7 +322113,7 @@ sort: original
 岩石循环	yexhiv
 义山恩海	yexhoi
 叶爱	yexhou
-越山向海	yexhv
+越山向海	yexhvi
 原神新春会	yexhvo
 一生爱你千百回	yexhvu
 一束鲜花	yexhvv
@@ -322436,7 +322195,6 @@ sort: original
 影视形象	yexxoo
 应受刑罚惩罚性	yexxou
 衍射现象	yexxu
-原始信息	yexxva
 燕山雪花大如席	yexxvi
 与时偕行	yexxvo
 一世枭雄	yexxvv
@@ -323403,7 +323161,6 @@ sort: original
 岳志军	yfjuvo
 一发技	yfjvai
 杨浲街	yfjvau
-要付出	yfjvia
 要抓紧	yfjvii
 一拃长	yfjviu
 研制出	yfjvua
@@ -323459,7 +323216,6 @@ sort: original
 腌制萝卜	yflbu
 亚洲猎豹	yflbva
 玉折兰摧	yflcvi
-幼发拉底	yflda
 游蜂浪蝶	yfldai
 研发力度	yfldva
 一折两段	yfldvi
@@ -323506,7 +323262,6 @@ sort: original
 有专利权	yflqvv
 又发了一条	yfltaa
 衣着邋遢	yflto
-鸢飞戾天	yfltva
 一方灵田	yfltvo
 鱼峰路	yfluio
 胭脂路	yfluuo
@@ -323526,8 +323281,8 @@ sort: original
 亚菲利欧	yflxvi
 一直联系	yflxvu
 一封来信	yflxvv
-油封漏油	yflya
 引发了热议	yflyaa
+油封漏油	yflyav
 研发领域	yflyva
 一府两院	yflyvo
 一翻两瞪眼	yflyvu
@@ -324323,8 +324078,8 @@ sort: original
 一直在伴奏	yfzzvu
 应该不会吧	ygbbo
 应该不是吧	ygbboo
-乙肝病毒	ygbda
 也搞不懂	ygbdai
+乙肝病毒	ygbdau
 应该不会的	ygbdo
 月光白的	ygbdu
 一个百分点	ygbdv
@@ -324751,7 +324506,6 @@ sort: original
 颍国公	ygguiu
 用杠杆	ygguvv
 要改革	yggvav
-有广告	yggvou
 硬杠杠	yggvvv
 药裹关心	yggxio
 应该高兴	yggxoo
@@ -325494,7 +325248,6 @@ sort: original
 与个性	ygxvio
 于冠希	ygxvou
 杨各乡	ygxvua
-一管儿	ygxvuu
 云干乡	ygxvva
 应讯	ygxwoo
 越轨行为	ygxwv
@@ -325812,7 +325565,6 @@ sort: original
 已获得	yhdaiu
 也获得	yhdaiu
 又回到	yhdaiv
-隐晦地	yhdaov
 也很低	yhdaui
 淫秽的	yhdauu
 银行担保	yhdbi
@@ -325856,7 +325608,6 @@ sort: original
 银行队	yhdiua
 银行贷	yhdiui
 银行端	yhdiuo
-银行的	yhdiuu
 优惠的	yhdivu
 优厚的	yhdivu
 优惠到	yhdivv
@@ -325880,7 +325631,7 @@ sort: original
 议会大楼	yhdlo
 裕华东路	yhdloi
 用户登录	yhdluo
-以哈迪斯之名	yhdma
+以哈迪斯之名	yhdmao
 银行代码	yhdmi
 优化代码	yhdmii
 银行等部门	yhdmiu
@@ -325958,8 +325709,8 @@ sort: original
 银行上市	yheei
 养虎伤身	yheeo
 樱花盛开时	yheevi
-异花授粉	yhefa
 沿海省份	yhefaa
+异花授粉	yhefai
 优化设置	yhefi
 银行收费	yhefiu
 友好使者	yhefva
@@ -326432,7 +326183,7 @@ sort: original
 银行卡号码	yhkm
 银行卡密码	yhkmi
 银行卡号和密码	yhkmiu
-以后可能	yhkna
+以后可能	yhknau
 银行卡内	yhkni
 银行卡照片	yhkpiu
 余杭客栈	yhkqi
@@ -326468,7 +326219,6 @@ sort: original
 遗憾落败	yhlbio
 用户列表	yhlbuo
 友好邻邦	yhlbva
-要回来不	yhlbvi
 云鬟绿鬓	yhlbvv
 又火了一次	yhlcao
 银行理财	yhlci
@@ -326510,7 +326260,6 @@ sort: original
 一行两列	yhllvu
 硬核力量	yhllvv
 银行里面	yhlmi
-要回来吗	yhlmvi
 养活了	yhloaa
 忆红莲	yhloai
 育红路	yhloao
@@ -326596,7 +326345,7 @@ sort: original
 杨昊铭	yhmvoi
 一毫米	yhmvoo
 一毫秒	yhmvou
-与或门	yhmvv
+与或门	yhmvvo
 有画面	yhmvvv
 月美	yhmwuo
 演化模型	yhmxai
@@ -326923,7 +326672,6 @@ sort: original
 优惠额度	yhxdiv
 诱惑性的	yhxdo
 鱼和熊掌兼得	yhxduu
-一会儿就到	yhxdvi
 优惠销售	yhxei
 银行销售	yhxeiu
 义海恩山	yhxeo
@@ -327030,7 +326778,6 @@ sort: original
 银行营业网点	yhydiu
 优惠一点	yhydiv
 咽喉要地	yhydoo
-越花越多	yhydvi
 有害有毒	yhydvo
 越还越多	yhydvv
 沿海运输	yhyeaa
@@ -327210,9 +326957,8 @@ sort: original
 银行资料	yhzli
 银行资产质量	yhzliu
 用户资料	yhzluo
-一会再聊	yhzlv
 有孩子了	yhzlva
-一会走了	yhzlvi
+一会再聊	yhzlvi
 以后做什么	yhzm
 银行资信证明	yhzmi
 养虎自啮	yhzn
@@ -327231,11 +326977,11 @@ sort: original
 一哈子	yhzvo
 银行资本补充	yhzwi
 有何作为	yhzwv
-怨恨在心	yhzx
 以后再说啊	yhzxa
 银行资信	yhzxi
 银行咨询	yhzxiu
-用户坐标系	yhzxu
+怨恨在心	yhzxu
+用户坐标系	yhzxuo
 雨还在下	yhzxv
 异化作用	yhzya
 又会怎么样	yhzyai
@@ -327490,7 +327236,6 @@ sort: original
 已经到了	yjdla
 已经登录	yjdlaa
 液晶大楼	yjdlao
-业绩地雷	yjdlia
 眼睛瞪了	yjdlii
 愚蠢的人类	yjdliv
 延长电缆	yjdlu
@@ -328443,7 +328188,6 @@ sort: original
 一出口	yjkvao
 一级盔	yjkvav
 与健康	yjkvio
-有健康	yjkvio
 云监考	yjkviu
 有据可查	yjkw
 有迹可循	yjkx
@@ -328664,10 +328408,9 @@ sort: original
 液晶面板行业	yjmyao
 永井玛利亚	yjmyo
 永聚煤业	yjmyov
-一句名言	yjmyv
 右江民族医学院	yjmyva
 一件毛衣	yjmyvi
-有句名言	yjmyvu
+一句名言	yjmyvu
 液晶模组	yjmza
 已经没办法再	yjmzaa
 也就那么回事吧	yjnba
@@ -329128,7 +328871,6 @@ sort: original
 要矜持	yjwvai
 杨洁篪	yjwvau
 有姜味	yjwvoo
-有几位	yjwvui
 也就无所谓	yjwwao
 意出望外	yjwwo
 已经持续	yjwxa
@@ -329270,8 +329012,7 @@ sort: original
 遥寄相思	yjxsu
 用尽心思	yjxsua
 遥寄哀思	yjxsuo
-预警系统	yjxta
-油价下调	yjxtai
+预警系统	yjxtai
 渝长厦高铁	yjxtau
 邮件系统	yjxtii
 意见相同	yjxtoi
@@ -329875,7 +329616,6 @@ sort: original
 依林	yklbiv
 艺林	yklbiv
 译林	yklbov
-亚克力板	yklbvu
 溢料	yklcao
 异𫚭	ykldau
 蚁䴕	ykldiv
@@ -330102,10 +329842,9 @@ sort: original
 劓刑	ykxguv
 一型	ykxgvv
 一矮	ykxhvu
-优看侠	ykxii
+优看侠	ykxiii
 银坑乡	ykxiva
 尾儿	ykxjau
-英科学家	ykxjiu
 一吸	ykxkvo
 一夕	ykxkvu
 一喜	ykxkvv
@@ -330216,7 +329955,7 @@ sort: original
 又啃又咬	ykyyao
 已用	ykyyau
 也可以用	ykyyav
-眼科医院	ykyyi
+眼科医院	ykyyiu
 毅勇	ykyyoa
 越看越有	ykyyvi
 一客一用	ykyyvo
@@ -330264,7 +330003,6 @@ sort: original
 亚拉巴马州	ylbfvi
 羽柄	ylbga
 娱乐八卦	ylbgau
-燕岭宾馆	ylbgvi
 郁病	ylbgvo
 有理不在声高	ylbgvv
 摇篮百合	ylbhiu
@@ -330339,7 +330077,6 @@ sort: original
 娱乐餐饮	ylcyau
 阳了的	yldaau
 阴冷的	yldaou
-幼林地	yldavv
 月亮代表	yldbuo
 永利度假村	yldco
 伊朗导弹	ylddio
@@ -330419,7 +330156,6 @@ sort: original
 裕达	yldsov
 娱乐大厅	yldtau
 优良的传统	yldtio
-一路打上天	yldtvo
 一楼大厅	yldtvv
 用量大	ylduov
 有力的	yldvau
@@ -330554,8 +330290,7 @@ sort: original
 一类事儿	ylexvo
 有老鼠啊	ylexvu
 原来是这样啊	ylexvv
-娱乐盛宴	yleya
-娱乐事业	yleyau
+娱乐盛宴	yleyau
 营利事业	yleyi
 伊犁师范学院	yleyiu
 宜良烧鸭	yleyoo
@@ -330563,7 +330298,6 @@ sort: original
 岳麓书院	yleyuv
 永猎双子	ylezo
 院落中	ylfaii
-娱乐法	ylfaua
 娱乐中	ylfaui
 娱乐直播	ylfba
 应力分布	ylfbo
@@ -330595,7 +330329,7 @@ sort: original
 一两分钟	ylffvv
 鱼雷发射管	ylfgu
 有了这个	ylfgv
-陨落之后	ylfha
+陨落之后	ylfhai
 伊朗中央银行	ylfhio
 欲令智昏	ylfhu
 医疗符号	ylfhvo
@@ -330732,7 +330466,7 @@ sort: original
 伊里格瑞	ylgrii
 有了骨肉	ylgrva
 有两个人	ylgrvv
-娱乐公司	ylgs
+娱乐公司	ylgsa
 赢了官司	ylgso
 饮料公司	ylgsu
 一流公司	ylgsv
@@ -330899,7 +330633,7 @@ sort: original
 有理解力	yljlvv
 玉剑	yljmvi
 迂见	yljmvi
-游乐场内	yljna
+游乐场内	yljnau
 易拉胶	yljoiu
 羑里城	yljoiv
 永乐朝	yljouu
@@ -331085,8 +330819,6 @@ sort: original
 娱乐媒体	ylmta
 娱乐猛回头	ylmtau
 雨林木风系统	ylmtvv
-于鲁明	ylmvuo
-原来没	ylmvva
 御妹	ylmwu
 玉梅	ylmwvv
 娱乐明星	ylmxa
@@ -331346,7 +331078,6 @@ sort: original
 玉涛	yltzva
 已落网	ylwaii
 娱乐文	ylwauo
-娱乐我	ylwauu
 尹丽川	ylwavu
 以粮为本	ylwbao
 淫乱无比	ylwbau
@@ -331549,7 +331280,6 @@ sort: original
 陨落心炎	ylxya
 淫乱校园	ylxyau
 意懒心慵	ylxyoo
-运六歇一	ylxyvo
 榆林学院	ylxyvv
 娱乐选择	ylxzau
 因履行工作职责	ylxzia
@@ -331557,7 +331287,6 @@ sort: original
 已录用	ylyaau
 演练一遍	ylybaa
 又搂又抱	ylybai
-又老又病	ylybau
 摇了摇尾巴	ylybia
 赢了一半	ylyboa
 月离于毕	ylybuo
@@ -331569,14 +331298,12 @@ sort: original
 一拉一踩	ylycvi
 远离烟草	ylycvo
 越来越惨	ylycvv
-娱乐用地	ylydau
 愈有	ylydiv
 用力一打	ylydua
 越流越淡	ylydva
 越拉越大	ylydvi
 一路一带	ylydvo
 又冷又湿	ylyeao
-娱乐影视	ylyeau
 幽灵医生	ylyeia
 园林艺术	ylyeiv
 咦了一声	ylyeo
@@ -331604,7 +331331,6 @@ sort: original
 依赖于	ylyivv
 演了一场	ylyjaa
 又冷又潮	ylyjao
-以利亚敬	ylyjau
 优礼有加	ylyjio
 应了一句	ylyjo
 赢了一局	ylyjoa
@@ -331617,7 +331343,6 @@ sort: original
 喻义	ylykoo
 鱼翼	ylykua
 鱼医	ylykuv
-游乐园里	ylylau
 菀菀	ylylii
 用了一天了	ylylua
 欲语	ylyluo
@@ -331655,7 +331380,6 @@ sort: original
 越来越散	ylysvv
 又累又痛	ylytai
 又辣又烫	ylytao
-又老又土	ylytau
 伊利亚特	ylytiu
 用了一天	ylytua
 鱼螈	ylytui
@@ -331676,7 +331400,6 @@ sort: original
 又累又饿	ylyxai
 又冷又饿	ylyxao
 娱乐有限	ylyxau
-又聋又瞎	ylyxav
 摇了一下	ylyxi
 夜来幽梦忽还乡	ylyxo
 咬了一口儿	ylyxoa
@@ -331878,7 +331601,6 @@ sort: original
 有目的	ymdviu
 一摸到	ymdviv
 研磨度	ymdvoo
-郁闷的	ymdvou
 有名的	ymdvuu
 夜幕低垂	ymdwoi
 要梦到我	ymdwv
@@ -332231,8 +331953,8 @@ sort: original
 域名解析服务	ymjwv
 也没继续	ymjxa
 阴毛初现	ymjxau
-眼冒金星	ymjxi
 野马尘埃	ymjxia
+眼冒金星	ymjxii
 因梦成戏	ymjxiv
 移民朝鲜	ymjxu
 饮马长城窟行	ymjxua
@@ -332299,7 +332021,6 @@ sort: original
 益民路	ymloao
 羊膜卵	ymlouu
 益梅路	ymlovo
-亚摩利人	ymlrv
 一抹蓝色	ymlsv
 一抹亮色	ymlsvi
 玉米粒罐头	ymlt
@@ -332313,8 +332034,8 @@ sort: original
 英明领袖	ymlxio
 一抹冷笑	ymlxvi
 一秒沦陷	ymlxvu
-野蛮鲈鱼	ymly
-一抹绿意	ymlyv
+野蛮鲈鱼	ymlyi
+一抹绿意	ymlyvi
 已命名	ymmai
 姚某某	ymmavv
 页面模板	ymmb
@@ -332336,8 +332057,7 @@ sort: original
 页面描述语言	ymmy
 一梦漫言	ymmyv
 游牧民族	ymmz
-榆木脑袋	ymnd
-亚米拿达	ymndv
+榆木脑袋	ymndv
 艳抹浓妆	ymnfv
 页面内查找	ymnfvv
 亚美尼亚共和国	ymng
@@ -332345,7 +332065,6 @@ sort: original
 一日难再晨	ymnjvo
 一梦南柯	ymnk
 榆木脑壳	ymnkv
-以马内利	ymnla
 亚美尼亚历	ymnlvo
 有美女吗	ymnmv
 野蛮奶奶	ymnn
@@ -332481,7 +332200,7 @@ sort: original
 一毛四	ymsvui
 一脉斯文	ymswv
 原木色系	ymsx
-亚马孙平原	ymsyv
+亚马孙平原	ymsyva
 油门踏板	ymtb
 沿门托钵	ymtba
 郁闷透顶	ymtd
@@ -332547,7 +332266,7 @@ sort: original
 幽冥传奇	ymwqi
 硬膜外腔	ymwqv
 一抹温柔	ymwr
-烟迷雾锁	ymws
+烟迷雾锁	ymwso
 也没问题	ymwta
 移民网	ymwua
 杨梅疮	ymwvvo
@@ -333079,8 +332798,8 @@ sort: original
 妖孽奶爸在都市	ynnea
 永宁南关	ynng
 云南能投	ynnt
-要闹哪样	ynny
-要闹哪儿样	ynnyv
+要闹哪样	ynnyv
+要闹哪儿样	ynnyvo
 有你陪伴	ynpbv
 一年排行榜	ynpbvu
 一年排行	ynph
@@ -333127,7 +332846,6 @@ sort: original
 一年四班	ynsbv
 原南斯拉夫	ynsf
 叶尼塞河	ynsh
-英诺森	ynsio
 尤奈斯库	ynsk
 一年三百六十日	ynsm
 愿你三冬暖	ynsn
@@ -333262,7 +332980,7 @@ sort: original
 伊尼亚斯	ynys
 也能有类似	ynysa
 与纳音	ynyvao
-右颞叶	ynyvv
+右颞叶	ynyvvo
 益鸟益虫	ynywo
 有你有我	ynywv
 一内一外	ynywvi
@@ -333897,7 +333615,6 @@ sort: original
 一注册	yqcva
 要注册	yqcvau
 盐张村	yqcvav
-一阕词	yqcvoo
 雁丘词	yqcvuo
 杨竹村	yqcvuv
 一起测	yqcvva
@@ -335815,7 +335532,6 @@ sort: original
 预算不够了	ysbla
 疑似病例	ysblu
 压缩比率	ysblva
-雅博	ysblvu
 有所不满	ysbmvu
 牙巴	ysbsva
 腰酸背疼	ysbtu
@@ -335835,11 +335551,10 @@ sort: original
 已死的	ysdavu
 鹰隼大队	ysddo
 颜色单调	ysddou
-严肃的态度	ysddva
 哑的	ysdeou
 雅德	ysdevu
 阴司地府	ysdfaa
-银色的长发	ysdfi
+银色的长发	ysdfiu
 颜色多少做那个	ysdgo
 盐酸多塞平乳膏	ysdgvv
 余洒度	ysdiao
@@ -335967,7 +335682,6 @@ sort: original
 压缩感知	ysgfva
 有所改观	ysggvu
 压缩工具	ysgjva
-牙箍	ysgjvu
 预算管理	ysgla
 压缩干粮	ysglva
 预算规模	ysgma
@@ -336028,7 +335742,6 @@ sort: original
 轧出	ysjjva
 雅思成绩	ysjjvi
 耶稣降临节	ysjjvu
-亚基	ysjkvv
 预算尽量	ysjla
 预算超出了	ysjlau
 庸俗进化论	ysjlo
@@ -336044,7 +335757,7 @@ sort: original
 一岁九迁	ysjqvi
 运算寄存器	ysjqvu
 元素崛起	ysjqvv
-崖城	ysjri
+崖城	ysjriv
 轧成	ysjrvv
 牙城	ysjrvv
 鸦鹃	ysjtvo
@@ -336108,14 +335821,12 @@ sort: original
 以色列国防部长	yslqa
 伊斯兰建筑	yslqi
 亚丝拉琪	yslqva
-以色列人	yslr
+以色列人	yslra
 伊萨里奥斯	yslsii
 伊斯兰教徒	yslti
 腰酸了	ysluva
-元素龙	yslvvv
 一艘轮船	yslwvu
 以色列金蝎	yslxa
-伊斯兰经学院	yslyi
 盐酸利多卡因注射液	yslyvv
 盐酸林可霉素注射液	yslyvv
 盐酸洛贝林注射液	yslyvv
@@ -336141,19 +335852,17 @@ sort: original
 杨思敏	ysmviu
 伊思迈尔	ysmxi
 易司马仪	ysmyoa
-盐酸麻黄碱滴鼻液	ysmyv
+盐酸麻黄碱滴鼻液	ysmyvv
 预算年度	ysnda
 元素女皇	ysnh
 预算内资金	ysnja
 亚妮	ysnkva
 雅尼	ysnkva
 运算能力	ysnlvu
-盐酸尼卡地平缓释胶囊	ysnnv
-元素女皇奇亚娜	ysnnvv
+盐酸尼卡地平缓释胶囊	ysnnvv
 咬死你	ysnov
 愿随你去	ysnq
 一岁男童	ysntvi
-元三娘	ysnvva
 压死你	ysnvvi
 于松楠	ysnvvv
 预算内外	ysnwa
@@ -336161,8 +335870,6 @@ sort: original
 演三年戏	ysnxa
 演四年戏	ysnxai
 伊斯内尔	ysnxi
-盐酸奈福泮注射液	ysnyvv
-盐酸萘甲唑啉滴鼻液	ysnyvv
 异色瓢	yspau
 野三坡	yspiv
 颜色配置文件	yspjo
@@ -336173,7 +335880,6 @@ sort: original
 雅思培训学校	yspxvi
 伊索匹亚	yspyi
 野叟曝言	yspyiu
-衣索匹亚	yspyo
 一四七饼	ysqbvi
 隐私政策	ysqca
 鸭丝掐菜	ysqci
@@ -336350,7 +336056,6 @@ sort: original
 忧思郁结	ysyjo
 有色眼睛	ysyjvu
 又酸又苦	ysyka
-一岁一枯	ysykvi
 雅意	ysykvo
 又酸又辣	ysylav
 烟蓑雨笠	ysyloi
@@ -336415,7 +336120,7 @@ sort: original
 盐酸左氧氟沙星注射液	yszyvv
 源斌	ytbba
 元表	ytbcvv
-又听不懂	ytbda
+又听不懂	ytbdao
 倚天拔地	ytbdi
 依托本地	ytbdii
 烟头不落地	ytbdo
@@ -336612,7 +336317,6 @@ sort: original
 一套房子	ytfzvv
 又通过	ytgaa
 也提高	ytgaio
-又提高	ytgaio
 又抬杠	ytgaiv
 也太贵	ytgavi
 液态汞	ytgavv
@@ -336788,7 +336492,7 @@ sort: original
 又停课了	ytklai
 阴天快乐	ytklav
 一听可乐	ytklvo
-液态空气	ytkq
+液态空气	ytkqa
 亚托克斯	ytksvi
 一台空调	ytktv
 严调控	ytkvoi
@@ -336812,7 +336516,7 @@ sort: original
 掾吏	ytlkiv
 辕骡	ytllva
 一体两面	ytlmvi
-伊泰莲娜	ytlni
+伊泰莲娜	ytlniv
 益田路	ytloi
 晕碳了	ytlova
 永泰路	ytlovo
@@ -336822,7 +336526,6 @@ sort: original
 用途林	ytluiv
 云台路	ytlvao
 与同类	ytlvio
-雅特力	ytlvua
 雁塔路	ytlvvo
 一退六二五	ytlwva
 一推六二五	ytlwvi
@@ -337382,8 +337085,8 @@ sort: original
 陨世	ywekav
 又重生了	ywela
 又查水表了	ywelav
-于无声处听惊雷	ywelv
 一晚上了	ywelvo
+于无声处听惊雷	ywelvv
 以为什么	ywema
 又为什么	ywemao
 业务是什么	ywemi
@@ -337913,9 +337616,9 @@ sort: original
 业务培训	ywpxi
 英文拼写	ywpxio
 药物排泄	ywpxiu
-一位朋友	ywpy
 银川平原	ywpyi
-原创配乐	ywpyv
+一位朋友	ywpyv
+原创配乐	ywpyvi
 幼虫期	ywqaiv
 已完全	ywqaoi
 游重庆	ywqauo
@@ -338549,7 +338252,6 @@ sort: original
 淫笑道	yxdauo
 也行的	yxdauu
 以现代	yxdavi
-以二等	yxdavu
 隐形的翅膀	yxdba
 院校代表	yxdbav
 悠闲地散步	yxdbi
@@ -338574,7 +338276,6 @@ sort: original
 月下独酌	yxdfu
 有线电视管理暂行办法	yxdfva
 有效地址	yxdfvo
-一行到访	yxdfvu
 优秀的员工	yxdgiu
 音响灯光	yxdgoo
 一些大哥	yxdgv
@@ -338741,10 +338442,10 @@ sort: original
 远销世界各地	yxedvi
 有效手段	yxedvo
 运行时诊断	yxedvu
-一显身手	yxee
 院校师生	yxeea
 永新视博数字电视	yxeeo
 夜行书生	yxeeou
+一显身手	yxeev
 以案释法	yxefa
 游戏水浒传	yxefaa
 乙烯树脂	yxefao
@@ -338758,8 +338459,7 @@ sort: original
 运行事故	yxegv
 院学生会	yxehao
 影响社会	yxeho
-一小时后	yxehv
-一些时候	yxehvi
+一小时后	yxehvi
 芸香属	yxeiua
 游戏时间	yxejaa
 婴儿手推车	yxejau
@@ -338784,7 +338484,7 @@ sort: original
 有效税率	yxelvo
 游戏说明	yxema
 游戏是什么	yxemaa
-药安食美	yxemi
+药安食美	yxemio
 英雄是什么	yxemiv
 要学什么	yxemv
 运行寿命	yxemvu
@@ -339008,9 +338708,8 @@ sort: original
 羽小钩	yxgaii
 以香港	yxgaua
 渊下宫	yxgavo
-乙型肝炎人免疫球蛋白	yxgba
 游戏改编	yxgbaa
-异形钢模板	yxgbav
+乙型肝炎人免疫球蛋白	yxgbav
 优秀干部	yxgbiu
 有线广播	yxgbv
 一些干部	yxgbvi
@@ -339391,8 +339090,8 @@ sort: original
 一些看法	yxkfvi
 运行控制	yxkfvu
 油箱开关	yxkg
-一向可好	yxkh
 游戏开发大亨	yxkha
+一向可好	yxkhv
 游戏空间	yxkja
 游戏框架	yxkjaa
 亿安科技	yxkji
@@ -339513,7 +339212,6 @@ sort: original
 迎霞路	yxluvo
 杨小黎	yxlviu
 与心理	yxlvov
-原香岭	yxlvui
 雅尔龙	yxlvuv
 一下了	yxlvva
 有下列	yxlvvv
@@ -339612,21 +339310,19 @@ sort: original
 有戏吗	yxmvao
 杨小妹	yxmvia
 樱心美	yxmvoo
-椰香芒	yxmvui
 于秀敏	yxmvuu
 与欧盟	yxmvvo
 与欧美	yxmvvo
 右安门外	yxmw
 英雄模范人物	yxmwi
 与恶魔为伍	yxmwv
-医学美学	yxmx
 游戏模型	yxmxa
 营销模型	yxmxi
 营销模式创新	yxmxii
 英雄模型	yxmxiv
-右安门西	yxmxv
+医学美学	yxmxv
 有戏没有戏	yxmxva
-医学免疫学	yxmxvo
+右安门西	yxmxvo
 油箱没油	yxmya
 有戏没有戏呀	yxmyv
 游戏模组	yxmza
@@ -339635,9 +339331,9 @@ sort: original
 有些日子	yxmzv
 也许你曾	yxnc
 运行内存	yxncv
-英雄难度	yxnd
 游戏难度	yxnda
 允许浓度	yxndao
+英雄难度	yxndi
 有啊哪的	yxndv
 有效浓度	yxndvo
 艺校女生	yxnei
@@ -339888,7 +339584,6 @@ sort: original
 有序搜索	yxssvo
 迎新岁	yxsuoi
 杨二嫂	yxsvva
-有相似	yxsvvi
 婴儿死亡	yxswa
 液相色谱仪	yxsyav
 烟熏三文鱼	yxsyo
@@ -340149,9 +339844,9 @@ sort: original
 余小二	yxxiiv
 异性性接触	yxxjao
 印象形成	yxxju
-有效衔接	yxxjv
 尤溪县公安局	yxxjva
 一些细节	yxxjvi
+有效衔接	yxxjvo
 运行安静	yxxjvu
 一下下就	yxxjvv
 有些辛苦	yxxk
@@ -340166,7 +339861,6 @@ sort: original
 要小心了	yxxlvi
 有效线路	yxxlvo
 运行效率	yxxlvu
-要下雪了	yxxlvv
 约阿希姆	yxxma
 夜暗心明	yxxmoo
 有消息了吗	yxxmva
@@ -340211,7 +339905,6 @@ sort: original
 一小儿	yxxviu
 一星儿	yxxvou
 与学校	yxxvov
-远行鞋	yxxvuv
 与现行	yxxvvu
 游戏行为	yxxwaa
 阳性纤维	yxxwao
@@ -340329,9 +340022,8 @@ sort: original
 院校预录	yxylav
 裕安一路	yxylo
 寓学于乐	yxyloo
-有吸引力	yxylv
 有些忧虑	yxylvi
-有详有略	yxylvo
+有吸引力	yxylvo
 运行压力	yxylvu
 要下雨了	yxylvv
 又细又密	yxyma
@@ -340396,7 +340088,6 @@ sort: original
 研习院	yxyvaa
 杨仙逸	yxyviu
 有新意	yxyvoo
-一箱油	yxyvua
 以效益为	yxywa
 又细又弯	yxywaa
 隐性遗传	yxywao
@@ -340414,7 +340105,6 @@ sort: original
 意向院校	yxyxou
 印欧语系	yxyxu
 移星易宿	yxyxuo
-医学院校	yxyxv
 有限与无限	yxyxva
 一箱一箱	yxyxvu
 一项一项	yxyxvv
@@ -340493,7 +340183,7 @@ sort: original
 优秀作文	yxzw
 因循坐误	yxzwi
 雅安藏茶	yxzwv
-游戏资讯	yxzxa
+游戏资讯	yxzxaa
 妖星再现	yxzxao
 院校资讯	yxzxav
 有选择性	yxzxv
@@ -340684,8 +340374,6 @@ sort: original
 隐喻的	yydaou
 孕育地	yydaov
 引用的	yydau
-又一代	yydavi
-又有点	yydavi
 又要等	yydavu
 影院倒闭	yydbo
 永远都不	yydbov
@@ -340748,7 +340436,6 @@ sort: original
 英勇的	yydiau
 耀眼的	yydiiu
 圆圆的	yydiiu
-业余的	yydiiu
 英语的	yydiou
 拥有的	yydivu
 优越的	yydivu
@@ -341544,7 +341231,6 @@ sort: original
 杨应君	yyjvoa
 愿意将	yyjvoo
 有益处	yyjvou
-要养成	yyjvov
 一月九	yyjvuu
 有一集	yyjvvi
 有一家	yyjvvo
@@ -342423,8 +342109,7 @@ sort: original
 源源而来	yyxla
 阴阳燮理	yyxlaa
 液压系统压力	yyxlav
-野营训练	yyxli
-营业性演出管理条例	yyxlii
+野营训练	yyxlii
 眼要瞎了	yyxliv
 语言训练	yyxloo
 应邀而来	yyxlou
@@ -342594,7 +342279,6 @@ sort: original
 永毅	yyykoo
 一月一刊	yyykv
 又圆又亮	yyylai
-又硬又冷	yyylav
 影音娱乐	yyyloo
 音乐音量	yyylou
 医药原料	yyylvi
@@ -343520,7 +343204,6 @@ sort: original
 坐标几何	zbjhi
 咋不接电话	zbjhov
 做不长	zbjivu
-做不成	zbjivv
 淄博基金	zbjja
 总部经济	zbjjoo
 在北京城	zbjjv
@@ -345577,7 +345260,7 @@ sort: original
 做什么样的工作	zemzii
 在沙漠中行走	zemzv
 暂时没这么做	zemzvo
-左手拿着	zenfv
+左手拿着	zenfvi
 早上那个	zengo
 自身能力	zenl
 再生能力	zenlv
@@ -347454,7 +347137,6 @@ sort: original
 做好什么	zhemi
 最好时	zheoao
 最耗时	zheovo
-最后审判	zhepou
 总护士长	zheqo
 最好是都去	zheqoa
 最后十天	zhet
@@ -349898,8 +349580,8 @@ sort: original
 资料图片	zltpoo
 自来投	zltuv
 左臀	zltw
-在聊天啊	zltx
 糟老头儿	zltxo
+在聊天啊	zltxv
 责令停产停业	zltyv
 责令停止使用	zltyvi
 泽陆蛙	zlwaai
@@ -352988,7 +352670,6 @@ sort: original
 作为系统	zwxti
 走为先	zwxvou
 再重新	zwxvuo
-再往下	zwxvuv
 再玩儿	zwxvvu
 在玩雪	zwxvvv
 作为宣传	zwxwi

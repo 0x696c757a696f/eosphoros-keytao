@@ -8,7 +8,7 @@
 # Curated local vocabulary takes precedence; colliding rows are omitted.
 # Accepted codes are protected while the lower-priority Rime-Ice fallback is rebuilt.
 # Source rows in category: 22125
-# Generated rows in category: 9331
+# Generated rows in category: 9291
 ---
 name: eosphoros.wanxiang.mingren
 version: "2026-10-12"
@@ -106,7 +106,6 @@ sort: original
 布什内尔	benx
 八杉贞利	beqluv
 宝生如来	berlo
-伯沙撒	besia
 兵圣孙武	besw
 伯沙撒王	beswi
 八神太一	betyu
@@ -202,8 +201,8 @@ sort: original
 贝肯熊	bkxaia
 坂口安吾	bkxwvo
 布朗巴克	blbkv
-波里比阿	blbx
-波利比阿	blbxa
+波里比阿	blbxa
+波利比阿	blbxau
 别莱茨基	blcjo
 布罗茨基	blcjv
 彼拉多说	bldeui
@@ -458,7 +457,7 @@ sort: original
 北畠具教	btjji
 北畠教具	btjjiu
 变态假面	btjmo
-薄田兼相	btjx
+薄田兼相	btjxi
 滨田靖一	btjya
 坂田靖子	btjz
 庇塔库斯	btks
@@ -476,10 +475,10 @@ sort: original
 北条泰时	bttei
 北条泰家	bttj
 本田透	bttviu
-巴托尔迪	btxda
+巴托尔迪	btxdai
 北田显家	btxji
 百特星人	btxr
-贝托尔特	btxt
+贝托尔特	btxtai
 北条义时	btyei
 坂田银时	btyev
 本堂瑛海	btyh
@@ -533,7 +532,7 @@ sort: original
 博尔吉亚	bxjy
 博尔基亚	bxjyu
 贝尔兰加	bxlja
-比尔罗特	bxlt
+比尔罗特	bxltv
 贝尔摩德	bxmd
 贝尔尼尼	bxnna
 比尔詹德	bxqdv
@@ -795,7 +794,7 @@ sort: original
 渡边直子	dbfzaa
 渡边淳一	dbjyaa
 德布劳内	dbln
-德布罗意	dblyu
+德布罗意	dblyuv
 戴炳南	dbnuou
 多宝如来	dbrlu
 呆伯特	dbtoiu
@@ -982,7 +981,6 @@ sort: original
 狄考文	dkwuuo
 达朗贝尔	dlbxv
 多拉蒂	dlduii
-大流士	dlevav
 达理札雅	dlfyv
 邓龙光	dlgav
 狄梁公碑	dlgbua
@@ -1284,7 +1282,6 @@ sort: original
 手冢国光	efggio
 沈志华	efhavi
 顺治皇帝	efhdua
-圣方济各	efjgao
 蜀昭烈帝	efldi
 山中鹿介	efljii
 圣哲罗姆	eflma
@@ -1538,7 +1535,7 @@ sort: original
 神原康政	eykqo
 上月良夫	eylf
 鲨鱼辣椒	eylj
-石原立也	eylyv
+石原立也	eylyvv
 少彦名	eymiou
 史云梅耶	eymyi
 神原秋人	eyqr
@@ -1759,7 +1756,6 @@ sort: original
 卓兰芳	flfioi
 范凌志	flfiov
 查良钊	flfvoi
-弗雷格	flgavv
 夫琅禾费	flhf
 夫琅和费	flhfv
 查理九世	fljev
@@ -1773,7 +1769,6 @@ sort: original
 菲洛劳斯	fllsia
 弗莱明	flmaio
 佛莱明哥	flmgii
-哲罗姆	flmiia
 佛莱明	flmiio
 钟离昧	flmio
 钟离牧	flmiou
@@ -2020,7 +2015,6 @@ sort: original
 戈巴契夫	gbqfv
 戈宝权	gbqvov
 郭伯雄	gbxoiv
-戈贝尔	gbxvau
 宫本由美	gbymo
 葛从周	gcfii
 冈村宁次	gcnc
@@ -2167,8 +2161,6 @@ sort: original
 高隆之	glfoao
 格里菲斯	glfsvi
 葛利格	glgiu
-格里高利	glglvi
-格列高利	glglvv
 格里高尔	glgxv
 葛立恒数	glheio
 郭槐	glhgov
@@ -2645,7 +2637,6 @@ sort: original
 胡介鸣	hjmuio
 霍加木	hjmvav
 胡娜	hjnsua
-胡平	hjpguv
 黄初平	hjpvov
 黄楚平	hjpvv
 洪常青	hjqaiv
@@ -2890,7 +2881,7 @@ sort: original
 忽思慧	hsh
 桓肃皇帝	hshd
 汉斯季默	hsjm
-哈斯金斯	hsjso
+哈斯金斯	hsjsov
 胡思敬	hsjui
 郝思嘉	hsjviv
 哈斯克尔	hskx
@@ -3233,7 +3224,6 @@ sort: original
 陈仲金	jfjaii
 杰夫昆斯	jfks
 加富罗夫	jflfa
-贾卓伦	jflvii
 加夫列尔	jflxa
 加夫里尔	jflxav
 加扎尼加	jfnj
@@ -3780,7 +3770,7 @@ sort: original
 克洛普	klpua
 克罗齐	klquio
 克伦斯基	klsju
-克鲁斯卡	klsk
+克鲁斯卡	klsku
 克林斯曼	klsm
 夸雷斯马	klsmv
 卡莉斯塔	klst
@@ -3987,10 +3977,10 @@ sort: original
 娄师德	ledoiu
 烈山氏	leeviu
 李世石	leevvv
-李书福	lef
 拉什福德	lefd
 洛神宓妃	leffao
 黎双富	lefuao
+李书福	lefva
 灵寿公主	legqa
 林世功	legvvv
 陆士衡	lehavu
@@ -4065,7 +4055,6 @@ sort: original
 梁凤仪	lfyaui
 罗卓瑶	lfyiiv
 荔非元礼	lfylii
-厉飞雨	lfyvav
 吕凤子	lfzou
 李光弼	lgbvia
 林桂生	lgevvu
@@ -4243,7 +4232,7 @@ sort: original
 罗慕路斯	lmlsi
 拉米雷斯	lmlsio
 利姆路	lmlua
-罗马里奥	lmlxi
+罗马里奥	lmlxia
 拉米雷兹	lmlzi
 铃木敏夫	lmmfiv
 林妹妹	lmmvaa
@@ -4407,7 +4396,6 @@ sort: original
 罗桑嘉措	lsjcia
 利斯科夫	lskfu
 李森科	lskvvu
-拉撒路	lsliio
 兰斯洛特	lslto
 林四娘	lsnvi
 拉斯普京	lspjiv
@@ -4502,7 +4490,6 @@ sort: original
 梁表	lxbca
 利奥波德	lxbdu
 列奥波德	lxbdv
-利奥八世	lxbeuu
 卢兴邦	lxbiov
 李兴霸	lxbvov
 陆逊伯言	lxbya
@@ -4527,7 +4514,6 @@ sort: original
 绫小路	lxlai
 卢阿拉巴	lxlbia
 罗翔老师	lxlei
-利奥六世	lxleu
 梁璐	lxlja
 罗西里尼	lxlni
 兰晓龙	lxloov
@@ -4557,7 +4543,6 @@ sort: original
 梁震	lxqnav
 林祥谦	lxqvoo
 老阿萨德	lxsdu
-利奥三世	lxseu
 刘孝孙	lxsoua
 栗宪庭	lxtvo
 梁涛	lxtza
@@ -4569,7 +4554,7 @@ sort: original
 梁位	lxwwai
 罗歇瓦扬	lxwyi
 梁信	lxxba
-鲁迅先生	lxxeu
+鲁迅先生	lxxeua
 卢西奥	lxxivu
 廉希宪	lxxouo
 黎新祥	lxxuoo
@@ -4793,8 +4778,7 @@ sort: original
 明皇	mghmo
 麻宫淳子	mgjzoo
 莫格莱尼	mglni
-门格勒	mglov
-忙哥剌	mglovv
+门格勒	mglovv
 马格利特	mglta
 玛格丽特	mgltv
 麦格雷尔	mglxv
@@ -4838,7 +4822,7 @@ sort: original
 马哈维亚	mhwya
 孟怀玉	mhyaov
 摩诃衍那	mhyn
-米哈伊尔	mhyx
+米哈伊尔	mhyxo
 马加比	mjbaav
 名将白起	mjbq
 梅津采夫	mjcfv
@@ -5067,11 +5051,11 @@ sort: original
 木桑道长	msdqv
 明僧绍	mseoi
 马逢	msfra
-米思翰	msho
+米思翰	mshoi
 闵嗣鹤	mshoo
 马建	msjmaa
 马萨林	mslaiv
-麦绥莱勒	msllv
+麦绥莱勒	msllva
 墨索里尼	mslni
 美苏冷战	mslqoi
 马敏	msmbau
@@ -5168,7 +5152,7 @@ sort: original
 穆阿维叶	mxwyu
 木心先生	mxxev
 密庵咸杰	mxxjoo
-魔仙小蓝	mxxlo
+魔仙小蓝	mxxloi
 米歇尔斯	mxxs
 米歇尔森	mxxso
 米夏埃尔	mxxxov
@@ -5248,7 +5232,6 @@ sort: original
 侬智高	nfgiuo
 倪志钦	nfqiv
 纳夫塔利	nftlav
-拿弗他利	nftlia
 南方熊楠	nfxnu
 年贵妃	ngfuia
 南公怀瑾	nghju
@@ -6346,7 +6329,6 @@ sort: original
 宋金刚	sjgoi
 思嘉丽	sjlivv
 司城乐喜	sjlxa
-撒迦利亚	sjlyia
 斯捷奇金	sjqjv
 萨金塞夫	sjsfi
 桑贾尔	sjxav
@@ -6358,7 +6340,6 @@ sort: original
 苏卡穆约	skmy
 索科尼	sknuu
 斯凯瑞	skrvi
-所罗巴伯	slbb
 斯勒茨基	slcj
 斯卢茨基	slcjv
 撒拉丁	sldiiv
@@ -6452,7 +6433,7 @@ sort: original
 斯皮格尔	spgx
 斯皮克曼	spkm
 斯普朗格	splgv
-桑普拉斯	splsa
+桑普拉斯	splsao
 斯普劳尔	splx
 孙培青	spqa
 萨皮尔	spxi
@@ -7661,8 +7642,6 @@ sort: original
 额贝都拉	xbdloa
 谢柏德	xbdovu
 西博德	xbdvuu
-阿比达尔	xbdxav
-俄巴底亚	xbdyi
 阿布舍克	xbekav
 徐滨士	xbeua
 安倍昭惠	xbfhoi
@@ -7851,7 +7830,6 @@ sort: original
 荀灌娘	xgniaa
 西谷启治	xgqfvu
 欧根亲王	xgqwvv
-奥古斯丁	xgsdu
 安格斯特	xgsto
 恩古瓦比	xgwb
 肖古王	xgwiuv
@@ -7883,7 +7861,7 @@ sort: original
 萧韩家奴	xhjniu
 夏侯瑾轩	xhjxvi
 萧惠开	xhkiv
-阿赫里曼	xhlma
+阿赫里曼	xhlmav
 夏侯令女	xhlnv
 谢惠连	xhlovv
 夏侯妙才	xhmcv
@@ -7976,7 +7954,6 @@ sort: original
 阿肯那顿	xknda
 阿库尼亚	xknyao
 向恺然	xkruo
-西科塞斯	xkssvu
 安克瓦布	xkwbou
 显克维支	xkwfou
 休克尔	xkxiuu
@@ -8028,7 +8005,7 @@ sort: original
 徐磊	xllwuv
 徐亮	xllxu
 奥雷利安	xllxuv
-阿雷路亚	xllya
+阿雷路亚	xllyav
 奥拉罗尤	xllyui
 小绿魔	xlmiao
 谢黎明	xlmouo
@@ -8053,7 +8030,6 @@ sort: original
 西梁宣帝	xlxdva
 徐翔	xlxxuo
 爱莉希雅	xlxyui
-夏里亚宾	xlybvi
 萧令嫕	xlyiia
 爱洛依丝	xlysua
 徐勇	xlyyua
@@ -8115,7 +8091,7 @@ sort: original
 犀牛人	xnra
 安年斯基	xnsj
 奥努阿库	xnxku
-阿尼西母	xnxma
+阿尼西母	xnxmaa
 奥纳西斯	xnxsu
 小鸟游空	xnyki
 阿难尊者	xnzf
@@ -8141,7 +8117,7 @@ sort: original
 萧菩萨哥	xpsg
 希帕提娅	xpty
 希帕提亚	xptyu
-熊培云	xpyav
+熊培云	xpyavv
 萧正德	xqdivu
 尔朱度律	xqdluu
 谢章铤	xqdooi
@@ -8240,7 +8216,7 @@ sort: original
 幸田敏行	xtmxv
 奥田民义	xtmyu
 安托诺夫	xtnfoi
-小缇娜	xtnia
+小缇娜	xtniaa
 阿塔纳索	xtnsa
 西田征史	xtqev
 喜田贞吉	xtqjvi
@@ -8321,7 +8297,7 @@ sort: original
 俄耳甫斯	xxfsiv
 西西弗斯	xxfsvv
 潇湘妃子	xxfza
-熊选国	xxgau
+熊选国	xxgaui
 萧相国	xxgivi
 茜茜公主	xxgqii
 咸安公主	xxgqvo
@@ -8354,7 +8330,7 @@ sort: original
 奥恩斯坦	xxstui
 安闲天皇	xxthoo
 小小兔	xxtiiu
-阿尔特曼	xxtma
+阿尔特曼	xxtmau
 埃厄忒斯	xxtsvv
 阿尔特塔	xxtta
 阿尔维斯	xxwsa
@@ -8466,7 +8442,6 @@ sort: original
 阎宝航	ybhoo
 殷保华	ybhui
 袁保恒	ybhvio
-杨不悔	ybhvvo
 野坂浩贤	ybhxiv
 岩本虎眼	ybhyiv
 伊壁鸠鲁	ybjlia
@@ -8474,15 +8449,14 @@ sort: original
 阎步克	ybkoi
 亚布拉罕	yblhvv
 优波离	ybliao
-尤伯连纳	yblnv
+尤伯连纳	yblnvi
 颜伯龙	ybloiv
 尤伯罗斯	yblsv
-亚伯兰	yblvio
 杨宝玲	yblvov
 伊卜拉欣	yblxii
 易卜拉欣	yblxo
 御坂美琴	ybmq
-岩波茂雄	ybmx
+岩波茂雄	ybmxi
 岩本仁志	ybrfi
 俞陛云	ybyi
 押坂彦人	ybyr
@@ -8500,7 +8474,7 @@ sort: original
 义存禅师	ycjeo
 勇次郎	yclao
 寅次郎	ycloo
-岩仓玲音	ycly
+岩仓玲音	yclyii
 岩村明宪	ycmx
 亚采纽克	ycnk
 姚从吾	ycwaiv
@@ -8528,14 +8502,11 @@ sort: original
 裕德龄	ydloui
 亚德里安	ydlxvu
 尤登尼奇	ydnqva
-亚多尼雅	ydnyvu
 伊达政宗	ydqziv
 亚当斯密	ydsmv
 俞岱曦	ydxiio
-亚达薛西	ydxxvv
 叶笃义	ydyouo
 一代蚁人	ydyr
-伊施波设	yebe
 于少保	yebvii
 姚硕德	yedavu
 移山大圣	yedeui
@@ -8557,13 +8528,12 @@ sort: original
 叶山浩树	yeheoi
 医神华佗	yehtv
 叶红	yehyoa
-远山和叶	yehyv
+远山和叶	yehyvi
 延寿禅师	yejeu
 杨受成	yejvuv
 叶澜	yelfoa
 叶朗	yelpoo
 于绍良	yelvao
-以实玛利	yemlao
 俞叔平	yepiiv
 药上菩萨	yepsi
 叶盛章	yeqov
@@ -8576,7 +8546,7 @@ sort: original
 余绍宋	yesiao
 羊绍素	yesoav
 叶挺	yetgo
-耶输陀罗	yetlv
+耶输陀罗	yetlvv
 元始天王	yetwv
 伊什塔尔	yetx
 御手洗洁	yexjui
@@ -8620,7 +8590,6 @@ sort: original
 殷仲容	yfruio
 伊凡四世	yfseiu
 叶夫苏赫	yfshov
-元法僧	yfsvai
 严范孙	yfsvia
 鸭志田	yftiv
 一方通行	yftxv
@@ -8646,7 +8615,6 @@ sort: original
 因格莱塞	yglsiv
 御伽龙儿	yglxu
 姚淦铭	ygmaai
-耶哥尼雅	ygnyv
 袁国平	ygpviv
 月冈贞夫	ygqfu
 俞国桢	ygqiiv
@@ -8677,7 +8645,6 @@ sort: original
 于汉超	yhjvav
 叶护可汗	yhkhoi
 燕侯克	yhkviu
-约翰洛克	yhlkau
 亦黑迷失	yhmeo
 易会满	yhmoia
 约翰密尔	yhmxau
@@ -8759,7 +8726,7 @@ sort: original
 殷践猷	yjyuoo
 颜继祖	yjzoao
 雅克布森	ykbsvu
-阴康氏	ykeao
+阴康氏	ykeaou
 庾开府	ykfov
 颜宽恒	ykhoo
 杨开慧	ykhvvv
@@ -8816,10 +8783,9 @@ sort: original
 英梨梨	ylliuu
 叶隆礼	ylloao
 耶律隆	yllvua
-耶律隆绪	yllxvu
 耶律隆运	yllyvu
 永濑丽子	yllzoa
-姚立明	ylmao
+姚立明	ylmaoo
 耶律抹只	ylmfvu
 耶律马六	ylmlvu
 移剌买奴	ylmnuv
@@ -8864,7 +8830,6 @@ sort: original
 喻林祥	ylxovo
 颜柳欧	ylxovv
 尤利西斯	ylxsvu
-耶律安抟	ylxtvu
 耶律喜隐	ylxyvu
 姚令言	ylyaio
 尹伶瑛	ylyaiv
@@ -8874,7 +8839,6 @@ sort: original
 耶律引吉	ylyjvu
 叶澜依	ylyoai
 野利遇乞	ylyqiu
-以利亚撒	ylysau
 耶律资忠	ylzfvu
 耶律宗霖	ylzlvu
 耶律宗真	ylzq
@@ -9008,8 +8972,7 @@ sort: original
 扬斯基	ysjivv
 亚苏卡	yskvii
 英萨利	ysliiu
-亚撒利雅	yslyvi
-伊斯玛仪	ysmyi
+伊斯玛仪	ysmyiv
 亦思马因	ysmyo
 尹思贞	ysqai
 鹰司政熙	ysqxoa
@@ -9038,14 +9001,12 @@ sort: original
 叶廷眷	ytjouo
 野田佳彦	ytjy
 因陀罗神	ytleia
-叶忒罗	ytlovi
 因陀罗天	ytltia
 亚特鲁	ytlvuu
 因陀罗网	ytlwia
 袁敏	ytmbvu
 燕帖木儿	ytmxv
 燕铁木儿	ytmxvi
-亚他那修	ytnx
 杨太真	ytqvvu
 伊藤仁斋	ytrfi
 俞天任	ytriv
@@ -9190,7 +9151,6 @@ sort: original
 尹元衡	yyhavu
 尹玉姬	yyjava
 玉阳君	yyjvaa
-姚玉兰	yylavo
 野依良治	yylfii
 隐元隆琦	yylqav
 杨于陵	yylvva

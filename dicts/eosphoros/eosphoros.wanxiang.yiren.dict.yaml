@@ -8,7 +8,7 @@
 # Curated local vocabulary takes precedence; colliding rows are omitted.
 # Accepted codes are protected while the lower-priority Rime-Ice fallback is rebuilt.
 # Source rows in category: 14444
-# Generated rows in category: 865
+# Generated rows in category: 864
 ---
 name: eosphoros.wanxiang.yiren
 version: "2026-10-12"
@@ -79,7 +79,6 @@ sort: original
 手冢治虫	effwio
 是枝裕和	efyho
 世良真纯	elqjv
-折笠爱	elxiuu
 沙马兰	emlaao
 邵明明	emmaoo
 少女时代	enedi
@@ -238,7 +237,7 @@ sort: original
 韩雯雯	hwwuvv
 黄伟文	hwwvi
 河西智美	hxfma
-怀恩豪斯	hxhs
+怀恩豪斯	hxhsoi
 黄心颖	hxyvou
 洪欣	hyxbau
 火云邪神	hyxeo
@@ -458,7 +457,7 @@ sort: original
 李祥祥	lxxvoo
 李晓霞	lxxvov
 刘晓宇	lxyooo
-刘馨予	lxyov
+刘馨予	lxyova
 李易峰	lyfvoi
 李毓芬	lyfvui
 刘晏含	lyhooi

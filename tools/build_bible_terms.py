@@ -6,11 +6,17 @@ terms, popes, saints and orders. Every word that no repository dictionary
 already contains is written with a legal JianDao 6 code that no fixed local
 dictionary uses. Words whose legal codes are all taken are skipped, so the
 dictionary adds no code collisions.
+
+Only dictionaries maintained in this repository, plus the upstream single
+character table, are read. The other dictionaries written by
+sync_upstream_dictionaries.py are rebuilt around this one, so reading them
+here would make the two generators depend on each other.
 """
 
 from __future__ import annotations
 
 import argparse
+import json
 import sys
 from collections import Counter, defaultdict
 from dataclasses import dataclass
@@ -36,6 +42,9 @@ DICT_DIR = ROOT / "dicts" / "eosphoros"
 TARGET_NAME = "eosphoros.bible.dict.yaml"
 DICTIONARY_NAME = "eosphoros.bible"
 MANIFEST_NAME = "tools/bible_terms_2026.txt"
+UPSTREAM_LOCK_NAME = "tools/upstream_dictionaries.lock.json"
+# The single character table comes from upstream but every code derives from it.
+KEPT_GENERATED_DICTIONARIES = {"eosphoros.danzi.dict.yaml"}
 
 # Readings that differ from the character's most common reading in existing
 # two-character words. Everything else ambiguous uses that most common reading,
@@ -71,8 +80,18 @@ def repository_version(root: Path = ROOT) -> str:
     return version
 
 
+def upstream_generated_dictionaries(root: Path) -> set[str]:
+    lock = json.loads((root / UPSTREAM_LOCK_NAME).read_text(encoding="utf-8"))
+    return {
+        Path(path).name
+        for path in lock["generated"]
+        if path.endswith(".dict.yaml") and Path(path).name not in KEPT_GENERATED_DICTIONARIES
+    }
+
+
 def source_dictionaries(root: Path) -> list[Path]:
-    return [path for path in sorted((root / "dicts" / "eosphoros").glob("*.dict.yaml")) if path.name != TARGET_NAME]
+    skipped = upstream_generated_dictionaries(root) | {TARGET_NAME}
+    return [path for path in sorted((root / "dicts" / "eosphoros").glob("*.dict.yaml")) if path.name not in skipped]
 
 
 def relevant_positions(word: str) -> range | tuple[int, ...]:
@@ -125,17 +144,15 @@ def build_entries(root: Path = ROOT) -> BuildResult:
     danzi = root / "dicts" / "eosphoros" / "eosphoros.danzi.dict.yaml"
     code_options = load_character_code_options(danzi)
 
-    # Every dictionary counts for "already included"; only fixed local
-    # dictionaries reserve codes, since ICE and 万象 are rebuilt around them.
-    # Words that differ only by the display separator are the same word.
+    # Upstream-synced dictionaries are rebuilt around this one, so only the
+    # local dictionaries count. Words that differ only by the display
+    # separator are the same word.
     existing_words: set[str] = set()
     occupied: dict[str, set[str]] = defaultdict(set)
     for path in dictionary_paths:
-        reserves_codes = path.name != "eosphoros.ice.dict.yaml" and ".wanxiang." not in path.name
         for word, code in iter_dictionary_rows(path):
             existing_words.add(coding_word(word))
-            if reserves_codes:
-                occupied[code].add(coding_word(word))
+            occupied[code].add(coding_word(word))
 
     new_rows: list[tuple[str, str]] = []
     skipped_existing: list[str] = []
@@ -173,7 +190,7 @@ def render_dictionary(result: BuildResult, version: str) -> str:
         "# encoding: utf-8",
         "#",
         "# 圣经人名地名、经书名、教会术语、教宗与圣人",
-        "# 同时收录《和合本》与《思高本》译名，分节存放；只收其他词库尚未收录的词。",
+        "# 同时收录《和合本》与《思高本》译名，分节存放；只收本地维护的词库尚未收录的词。",
         "---",
         f"name: {DICTIONARY_NAME}",
         f'version: "{version}"',
@@ -184,8 +201,8 @@ def render_dictionary(result: BuildResult, version: str) -> str:
         "  - code",
         "...",
         "",
-        "# 编码由 tools/build_bible_terms.py 按键道六码规则生成，逐码避开固定本地词典，不新增重码；",
-        "# 所有合法码都被占用的词不收录。",
+        "# 编码由 tools/build_bible_terms.py 按键道六码规则生成，逐码避开本地词典，不新增重码；",
+        "# 所有合法码都被占用的词不收录。雾凇、万象、xmjd6-rere 和圣经译名表同步时绕开本词典的词和码。",
         "# 多音字取该字在现有双字词中最常用的读音，人名特殊读音单独指定。",
         "# 审核清单：tools/bible_terms_2026.txt",
     ]

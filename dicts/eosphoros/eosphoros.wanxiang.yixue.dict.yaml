@@ -8,7 +8,7 @@
 # Curated local vocabulary takes precedence; colliding rows are omitted.
 # Accepted codes are protected while the lower-priority Rime-Ice fallback is rebuilt.
 # Source rows in category: 21408
-# Generated rows in category: 17665
+# Generated rows in category: 17652
 ---
 name: eosphoros.wanxiang.yixue
 version: "2026-10-12"
@@ -231,7 +231,7 @@ sort: original
 斑状皮肤萎缩	bfpsv
 丙种球蛋白	bfqbvu
 并发症的发生	bfqeoa
-白质前连合	bfqhu
+白质前连合	bfqhuu
 白昼青盲证	bfqqu
 胞肿如桃病	bfrbu
 杓状软骨底	bfrdvo
@@ -518,7 +518,7 @@ sort: original
 玻璃体抽吸术	bltevv
 玻璃体混浊	bltfv
 玻璃体基质	bltfvv
-巴雷特食管	bltga
+巴雷特食管	bltgav
 玻璃体机化	blthv
 玻璃体疾患	blthvv
 玻璃体脱出	bltjv
@@ -533,7 +533,7 @@ sort: original
 丙类传染病	blwb
 布里翁凯二氏病	blwbv
 变狼妄想症	blwq
-巴里血红蛋白	blxba
+巴里血红蛋白	blxbai
 巴黎血红蛋白	blxbau
 伯罗二氏病	blxbii
 布里尔津瑟病	blxbv
@@ -825,7 +825,7 @@ sort: original
 补体成分受体	btjto
 补体激活前体	btjtoi
 补体结合试验	btjyo
-博塔洛孔未闭	btlb
+博塔洛孔未闭	btlbu
 巴托兰珀综合征	btlq
 波特瘤浮肿性	btlxa
 贝特曼氏病	btmba
@@ -846,19 +846,18 @@ sort: original
 扁桃体角化症	bttq
 扁桃体上窝	bttwo
 扁桃体小窝	bttwov
-扁桃体周围炎	btty
+扁桃体周围炎	bttyo
 波特弯曲脊柱	btwq
 白头翁茎叶	btwy
-贝坦二氏病	btxb
+贝坦二氏病	btxba
 本托尔手术	btxe
 扁桃腺结石	btxeo
 扁桃腺摘除术	btxeov
 布陶二氏手术	btxev
-贝特二氏定律	btxla
+贝特二氏定律	btxlau
 布提二氏卵	btxlv
 巴体二氏综合征	btxq
 扁桃心脏综合征	btxqo
-剥脱性唇炎	btxyau
 扁桃腺发炎	btxyo
 布特二氏试验	btxyvu
 补体抑制因子	btyz
@@ -1276,7 +1275,7 @@ sort: original
 杜博维茨综合征	dbwqv
 丹布二氏神经病	dbxbu
 大便性状改变	dbxbvi
-顶部胸廓成形术	dbxev
+顶部胸廓成形术	dbxevo
 邓伯二氏征	dbxqa
 迪布二氏综合征	dbxqi
 窦比二氏综合征	dbxqo
@@ -2768,7 +2767,6 @@ sort: original
 神经母细胞瘤	ejmloa
 深静脉穿刺针	ejmq
 深静脉栓塞	ejmsav
-肾静脉肾素	ejmsiv
 肾静脉造影	ejmyi
 神经内分泌细胞	ejnb
 神经内科医师	ejneo
@@ -4232,7 +4230,7 @@ sort: original
 治疗骨质疏松症	flgqa
 直流感应电检查	flgwu
 副流感病毒型	flgxv
-治疗黑色素瘤	flhla
+治疗黑色素瘤	flhlao
 放疗和化疗	flhlo
 肿瘤坏死因子	flhzu
 副卵巢囊肿	fljfv
@@ -5084,7 +5082,7 @@ sort: original
 鼓室胆脂瘤	gedlvo
 骨闪烁测量	geelio
 鼓室上动脉	geemvo
-鼓室上隐窝	geewv
+鼓室上隐窝	geewvo
 肝肾功能衰竭	gegjui
 肝肾功能不全	gegqui
 肝首过效应	gegyuo
@@ -5915,8 +5913,8 @@ sort: original
 肝血不足证	gxbqu
 冠心病介入	gxbro
 肝细胞坏死	gxbsua
-肝细胞变性	gxbx
-肝细胞性肝癌	gxbxu
+肝细胞变性	gxbxu
+肝细胞性肝癌	gxbxua
 弓形病脑炎	gxby
 骨性病关节炎	gxbyi
 果尔德筛二氏病	gxdbiu
@@ -6179,7 +6177,7 @@ sort: original
 滑石粉尘肺	heffa
 滑石粉肉芽肿	heffav
 寒疝腹中痛	hefto
-环勺关节复位术	hegev
+环勺关节复位术	hegevu
 患上高血压	hegyii
 红杉锯屑病	hejbav
 喉收肌麻痹	hejboa
@@ -6350,7 +6348,7 @@ sort: original
 回肠代膀胱术	hjdeiu
 回肠代膀胱造影	hjdyiu
 滑车神经支	hjefav
-滑车神经核	hjeh
+滑车神经核	hjeha
 滑车上神经	hjejav
 滑车上动脉	hjema
 滑车上静脉	hjemav
@@ -6990,7 +6988,7 @@ sort: original
 系带切断术	jdqeuv
 肠道气滞证	jdqquo
 基底蛛网膜炎	jdqyv
-沉淀素试验	jdsya
+沉淀素试验	jdsyaa
 肌电图检测	jdtcui
 颈大腿比值	jdtfa
 肠道传染病	jdwbu
@@ -7536,7 +7534,6 @@ sort: original
 结节漏斗束	jjleai
 结肠瘘修补术	jjleau
 颊肌淋巴结	jjljv
-颈静脉包裹术	jjmeav
 睑睫毛电解术	jjmei
 角结膜增生	jjmeu
 胫静脉结扎术	jjmeuv
@@ -9503,7 +9500,6 @@ sort: original
 类库欣综合征	lkxqo
 轮廓性湿疹	lkxqvo
 洛伦茨截骨术	llce
-罗兰多骨折	lldfio
 力量的象征	lldqa
 赖利戴综合征	lldqvu
 勒里什氏综合征	lleq
@@ -9945,9 +9941,8 @@ sort: original
 马方综合征	mfzqa
 毛发纵裂症	mfzqu
 梅腹综合征	mfzqv
-面骨病害切除术	mgbe
-面骨病灶清除术	mgbev
-面骨部分切除术	mgbevi
+面骨病害切除术	mgbev
+面骨病灶清除术	mgbevi
 脉管壁血管	mgbg
 毛干白节症	mgbq
 猫古丁中毒	mgdduu
@@ -10180,10 +10175,10 @@ sort: original
 梦想的远征	mxdq
 慢性单纯性苔藓	mxdxo
 慢性单纯性苔癣	mxdxoo
-毛细胆管炎	mxdy
 慢性单纯性鼻炎	mxdyo
 慢性单纯性喉炎	mxdyoo
-毛细胆管性肝炎	mxdyu
+毛细胆管炎	mxdyu
+毛细胆管性肝炎	mxdyua
 膜性肾小球肾病	mxeb
 慢性肾功衰	mxee
 慢性肾功能衰竭	mxejoo
@@ -10225,13 +10220,13 @@ sort: original
 毛癣菌性肉芽肿	mxjfu
 慢性精神分裂症	mxjqo
 慢性紧张性头痛	mxjt
-膜性结膜炎	mxjy
 慢性甲状腺炎	mxjyo
 慢性间质性肝炎	mxjyoo
+膜性结膜炎	mxjyu
 慢性溃疡修复术	mxke
 慢性眶骨膜炎	mxkyo
-米尔罗伊水肿	mxlf
-慢性粒细胞缺乏	mxlfo
+米尔罗伊水肿	mxlfo
+慢性粒细胞缺乏	mxlfoo
 毛细淋巴管	mxlgu
 毛细淋巴管瘤	mxll
 慢性淋球菌感染	mxlr
@@ -10247,9 +10242,8 @@ sort: original
 慢性葡萄膜炎	mxpy
 慢性气道炎症	mxqq
 慢性全身性充血	mxqxo
-慢性气管炎	mxqy
-慢性前列腺炎	mxqyo
-慢性全鼻窦炎	mxqyoo
+慢性气管炎	mxqyo
+慢性前列腺炎	mxqyoo
 慢性肉芽肿病	mxrb
 目息肉淫肤	mxrf
 慢性髓性白血病	mxsb
@@ -10573,7 +10567,7 @@ sort: original
 脑基底动脉瘤	njdlu
 脑寄生虫病	njeb
 脑积水综合征	njequ
-尿结石成份分析	njexa
+尿结石成份分析	njexaa
 尿沉渣镜检	njfj
 脑继发恶性肿瘤	njfl
 拟交感胺类	njgl
@@ -11289,7 +11283,7 @@ sort: original
 普通视力检查	ptew
 葡糖神经酰胺	ptexi
 葡萄状球菌病	ptfb
-葡萄状肉瘤	ptfl
+葡萄状肉瘤	ptfli
 胚胎植入前	ptfq
 胚胎肝细胞移植	ptgf
 偏瘫后舞蹈病	pthb
@@ -12784,7 +12778,7 @@ sort: original
 鳃裂肿物切除术	slfeuv
 粟粒状脓肿	slffv
 塞隆风湿软胶吓	slfxo
-粟粒坏死性痤疮	slhwv
+粟粒坏死性痤疮	slhwvo
 鳃裂瘘管切除术	slleuv
 三联密码子	slmzv
 腮裂囊肿切除术	slneuv
@@ -12941,7 +12935,7 @@ sort: original
 头部创伤性切断	tbwd
 体被系统手术	tbxei
 透壁性心肌梗死	tbxsu
-退变性关节炎	tbxy
+退变性关节炎	tbxya
 体表异物取出术	tbyeiv
 泰比综合征	tbzqv
 铁磁共振线宽	tcgk
@@ -13289,7 +13283,7 @@ sort: original
 天行赤眼暴翳病	txwbv
 胎儿穿颅术	txweu
 胎心外监护术	txweuo
-弹性纤维病	txxb
+弹性纤维病	txxba
 脱屑性红皮病	txxbu
 同向性病毒	txxdi
 同心性硬化	txxh
@@ -14227,7 +14221,7 @@ sort: original
 耳部痛性结节	xbtjv
 耳部特殊治疗	xbtlv
 艾伯特综合征	xbtq
-二倍体细胞系	xbtx
+二倍体细胞系	xbtxv
 型变态反应	xbtyv
 性别重置手术	xbweoo
 心包穿刺术	xbweou
@@ -15542,7 +15536,7 @@ sort: original
 恶性多形性腺瘤	xxdlvo
 心虚胆怯证	xxdqo
 奥尔德氏综合征	xxdqu
-涎腺导管癌	xxdx
+涎腺导管癌	xxdxa
 性腺的发育	xxdyou
 希尔施普龙病	xxebuu
 恶性神经鞘瘤	xxelvo
@@ -15649,7 +15643,7 @@ sort: original
 阿埃二氏损害	xxxhav
 凹陷性疤痕	xxxhia
 恶性心律失常	xxxjvo
-涎腺恶性肿瘤	xxxla
+涎腺恶性肿瘤	xxxlau
 小涎腺恶性肿瘤	xxxlia
 星形细胞瘤	xxxlov
 胸腺恶性肿瘤	xxxluu
@@ -15662,7 +15656,6 @@ sort: original
 心虚血少证	xxxqoi
 邪陷心包证	xxxqva
 胸腺细胞生长素	xxxsuu
-阿希二氏变形	xxxxau
 阿欧二氏变性	xxxxav
 胸心血管外科学	xxxxuo
 艾谢二氏试验	xxxyio
@@ -16034,7 +16027,6 @@ sort: original
 亚声波眩晕	yebyv
 右室刺伤修补术	yecev
 原生动物性疾病	yedbv
-元神神圣战甲术	yeeevo
 右肾上腺静脉	yeemv
 原生殖细胞	yefbv
 胰食管吻合术	yegeu
@@ -16437,8 +16429,7 @@ sort: original
 硬结性红斑	yjxbv
 亚急性白血病	yjxbvu
 淤积性紫癜	yjxda
-亚急性中毒	yjxdv
-郁积性紫癜	yjxdvu
+亚急性中毒	yjxdvu
 眼肌下移术	yjxe
 阴茎血管重建术	yjxea
 眼睑修补术	yjxei
@@ -16451,7 +16442,7 @@ sort: original
 牙间按摩器	yjxqv
 原基性侏儒	yjxrv
 亚急性咳嗽	yjxsvu
-异常心电图	yjxt
+异常心电图	yjxta
 眼睑新生物	yjxwi
 硬结性痤疮	yjxwva
 阴茎下弯畸形	yjxxa
@@ -16632,7 +16623,7 @@ sort: original
 阴囊坏死扩创术	ynhe
 幼年黄色肉芽肿	ynhf
 阴囊后神经	ynhj
-阴囊横纹肌肉瘤	ynhl
+阴囊横纹肌肉瘤	ynhla
 阴囊后静脉	ynhm
 阴囊角化囊肿	ynjf
 阴囊静脉曲张	ynjq
@@ -16642,9 +16633,8 @@ sort: original
 硬脑膜下穿刺术	ynme
 硬脑膜外血肿	ynmf
 硬脑膜下血肿	ynmfv
-硬脑膜下水瘤	ynml
-硬脑膜动静脉瘘	ynmlv
-硬脑膜修补材料	ynmlvu
+硬脑膜下水瘤	ynmlv
+硬脑膜动静脉瘘	ynmlvu
 阴囊脓肿引流术	ynne
 阴囊内肿瘤种植	ynnfa
 疑难皮肤病	ynpb
@@ -16774,7 +16764,6 @@ sort: original
 右锁骨下干	ysggv
 圆丝弓带环	ysghi
 右锁骨下静脉	ysgmvi
-牙髓活力检查	yshwvi
 疑似精神病	ysjbu
 右三角韧带	ysjdvv
 阴损及阳证	ysjqa
@@ -16973,9 +16962,8 @@ sort: original
 异性装扮癖	yxfp
 阴虚风动证	yxfqa
 婴儿肢痛症	yxfqau
-婴儿支气管炎	yxfya
-婴儿支气管肺炎	yxfyau
-隐性冠心病	yxgb
+婴儿支气管炎	yxfyau
+隐性冠心病	yxgba
 眼型格林氏病	yxgbi
 腋血管损伤	yxge
 胰腺根治切除术	yxgeu
@@ -17001,9 +16989,9 @@ sort: original
 翼下颌间隙	yxhxav
 胰腺壶腹部腺癌	yxhxu
 婴儿坏疽性皮炎	yxhya
-炎性肠疾病	yxjb
 婴儿肌纤维瘤病	yxjba
 婴儿假性白血病	yxjbau
+炎性肠疾病	yxjbo
 胰腺假囊肿	yxjfu
 胰腺假性囊肿	yxjfuu
 隐性脊柱裂	yxjla
@@ -17034,9 +17022,8 @@ sort: original
 瘀血留滞证	yxlqo
 有效滤过压	yxlyv
 婴儿闷热综合征	yxmq
-胰腺囊肿切除术	yxne
-胰腺囊肿造袋术	yxneu
-胰腺囊肿造口术	yxneuu
+胰腺囊肿切除术	yxneu
+胰腺囊肿造袋术	yxneuu
 婴儿黏液性水肿	yxnf
 阳虚内寒证	yxnq
 阴虚内热证	yxnqa
@@ -17206,7 +17193,7 @@ sort: original
 游走肾危象	yzexa
 牙再植入术	yzfevv
 瘀阻中焦证	yzfqoa
-眼眦后天畸形	yzhxi
+眼眦后天畸形	yzhxii
 伊族棘口吸虫病	yzjbio
 眼眦成形术	yzjeii
 鹰嘴腱内囊	yzjno
@@ -17266,7 +17253,7 @@ sort: original
 足底内外侧神经	zdnjo
 最大尿流率	zdnlo
 自动酿酒综合征	zdnqu
-最大平台压	zdpy
+最大平台压	zdpyo
 足底缺损修复术	zdqeo
 自动去极化	zdqh
 紫癜性苔藓	zdxxi

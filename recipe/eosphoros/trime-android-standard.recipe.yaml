@@ -29,6 +29,7 @@ install_files: >-
   eosphoros.standard.dict.yaml
   dicts/eosphoros/eosphoros.assyrian.dict.yaml
   dicts/eosphoros/eosphoros.bible.cuv.dict.yaml
+  dicts/eosphoros/eosphoros.bible.dict.yaml
   dicts/eosphoros/eosphoros.bible.sigao.dict.yaml
   dicts/eosphoros/eosphoros.catholicism.dict.yaml
   dicts/eosphoros/eosphoros.cizu.dict.yaml
