@@ -33,6 +33,7 @@ DICTIONARIES = (
     ("eosphoros.ice.dict.yaml", "雾凇拼音中文词，重新编码后的补充库"),
     ("eosphoros.rere.cizu.dict.yaml", "xmjd6-rere 近期新增的基础词，只占空闲码位"),
     ("eosphoros.rere.fjcy.dict.yaml", "xmjd6-rere 近期新增的扩展词，只占空闲码位，仅 Full"),
+    ("eosphoros.bible.dict.yaml", "圣经人名地名、经书名、教会术语、教宗与圣人补充词表"),
     ("eosphoros.bible.cuv.dict.yaml", "和合本圣经人名地名，只占空闲码位"),
     ("eosphoros.bible.sigao.dict.yaml", "思高本圣经人名地名，只占空闲码位"),
     ("eosphoros.en.dict.yaml", "雾凇拼音英文词，`i` 开头输入"),

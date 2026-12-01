@@ -8,7 +8,7 @@
 # Curated local vocabulary takes precedence; colliding rows are omitted.
 # Accepted codes are protected while the lower-priority Rime-Ice fallback is rebuilt.
 # Source rows in category: 33102
-# Generated rows in category: 14634
+# Generated rows in category: 14602
 ---
 name: eosphoros.wanxiang.huaxue
 version: "2026-10-12"
@@ -474,7 +474,6 @@ sort: original
 苯甲酰苯酚	bjxfii
 苯基溴化汞	bjxgiv
 苯甲酰化	bjxhii
-苯甲酰肼	bjxji
 苯基氨乙醇	bjxjiv
 苯甲酰氯	bjxli
 苯基二氯膦	bjxliv
@@ -518,7 +517,7 @@ sort: original
 伯克利三酮	bkltiu
 苯醌四甲酸二酐	bksg
 并六苯	blbooi
-苄氯贝特	blbt
+苄氯贝特	blbti
 八氯丙烷	blbwu
 苯硫苯咪唑	blbzi
 丙硫苯并咪唑	blbzv
@@ -536,14 +535,13 @@ sort: original
 百里酚蓝钠盐	blfyvi
 白磷分子	blfzu
 八氯合二铼酸钾	blhjuu
-苯拉海明	blhm
+苯拉海明	blhmi
 苯六甲酸酯	bljfio
 苄氯菊酯	bljfiu
 苯六甲酸酐	bljgi
 苯六甲酸三酐	bljgio
 苯硫醇	bljivv
 苄硫基乙醇	bljjiv
-钡莱隽酸	bljsii
 苄硫基烟酸	bljsiv
 苯硫基甲烷	bljwi
 白榴碱玄岩	bljyu
@@ -591,7 +589,7 @@ sort: original
 八钼酸铵	bmsx
 蓖麻酸盐	bmsyio
 铋镁碳酸氢钠	bmtni
-柏木萜烯	bmtx
+柏木萜烯	bmtxv
 柏木烯	bmxvvo
 蓖麻油脂肪酸	bmysio
 苯咪唑类	bmzli
@@ -728,13 +726,13 @@ sort: original
 丙酮苯腙	btbz
 丙酮丁醇发酵	btdjvv
 苯托沙敏	btemi
-丙酮合亚硫酸钠	bthn
+丙酮合亚硫酸钠	bthnv
 丙酮合氰化氢	bthq
 冰糖葫芦酸	bths
 丙酮肌酸酶	btjm
 补糖醇酸奶	btjno
 丙酮基丙酮	btjtv
-丙酮氯仿	btlf
+丙酮氯仿	btlfv
 丙糖磷酸	btlsv
 苯替酪胺	btlxiv
 倍他米松戊酸酯	btmf
@@ -858,7 +856,7 @@ sort: original
 丙二硫醇	bxljv
 胞二磷胆碱钠	bxln
 苯胺蓝醇溶	bxlri
-苯西卤铵	bxlx
+苯西卤铵	bxlxi
 苯胺硫酸盐	bxlyi
 苯溴马隆	bxml
 丙酰马嗪	bxmq
@@ -1012,9 +1010,8 @@ sort: original
 苯乙炔	byqiao
 苯乙炔基	byqji
 苯乙炔亚铜	byqt
-苯乙酸甲酯	bysf
-苯乙酸乙酯	bysfi
-苯乙酸异丁酯	bysfia
+苯乙酸甲酯	bysfi
+苯乙酸乙酯	bysfia
 表异瑟模环烯醇	bysjv
 苯乙酸睾丸素	byss
 苯乙酸睾酮	bysti
@@ -2237,7 +2234,6 @@ sort: original
 沙巴酸脚杆	ebsga
 十八酸铅	ebsqu
 十八酸	ebsuuv
-双丙酮	ebtavv
 舒巴坦匹酯	ebtfi
 舒巴坦匹戊酯	ebtfia
 双丙酮醇	ebtjav
@@ -2323,7 +2319,7 @@ sort: original
 树脂酸	efsvu
 十钒酸盐	efsyu
 树脂酸盐	efsyv
-树脂天青钠盐	eftyv
+树脂天青钠盐	eftyvu
 释放二氧化碳	efxtuo
 水甘草碱	egcj
 蛇根碱	egjivv
@@ -3599,7 +3595,7 @@ sort: original
 高氯酸铅	glsqo
 高磷酸盐血症	glsqov
 过氯酸铅	glsqvu
-高氯酸铷	glsr
+高氯酸铷	glsro
 高氯酸铯	glsso
 过铼酸铯	glssv
 高氯酸铁	glsto
@@ -3706,8 +3702,7 @@ sort: original
 高乳酸血症	grsqo
 铬酸钡	gsbivi
 硅酸钡钛矿	gsbk
-硅酸钡	gsbvv
-硅酸铋	gsbvvi
+硅酸钡	gsbvvi
 癸酸雌二醇	gscja
 庚酸雌二醇	gscjo
 铬酸叔丁酯	gsef
@@ -4274,7 +4269,7 @@ sort: original
 胡霉酸湿空气	hmsqu
 胡敏酸	hmsuu
 哈米特酸度函数	hmte
-红霉脱氧糖胺	hmtx
+红霉脱氧糖胺	hmtxa
 环木香烯内酯	hmxfv
 桦木烯醇	hmxjv
 蛤蟆蕈氨酸	hmxsi
@@ -4643,7 +4638,6 @@ sort: original
 间苯三酚	jbsfo
 间苯三酚冻干	jbsg
 均苯四甲酸二酐	jbsgv
-均苯三甲酰氯	jbslvi
 均苯三酚醚	jbsm
 均苯三甲酸钠	jbsnv
 间苯三酚醛	jbsq
@@ -4904,9 +4898,8 @@ sort: original
 甲磺酸酚妥拉明	jhsm
 甲磺酸伊马替尼	jhsni
 甲磺酸氨氯地平	jhspiv
-甲磺酸丙氯拉嗪	jhsq
-甲磺酸多沙唑嗪	jhsqi
-甲磺酸托烷司琼	jhsqiv
+甲磺酸丙氯拉嗪	jhsqi
+甲磺酸多沙唑嗪	jhsqiv
 甲磺酸溴隐亭	jhsti
 甲磺酸倍他司汀	jhstiv
 甲磺酸亚锡	jhsx
@@ -5268,9 +5261,9 @@ sort: original
 焦磷酸酶	jlsm
 焦磷酸锰	jlsmi
 焦磷酸激酶	jlsmiv
-聚磷酸钠	jlsn
 焦硫酸钠	jlsni
 焦磷酸钠	jlsniv
+聚磷酸钠	jlsnv
 甲氯噻嗪	jlsq
 焦磷酸锶	jlssiv
 焦磷酸铜	jlstiv
@@ -6932,7 +6925,6 @@ sort: original
 氯卡宾	lkbui
 氯咖甘片	lkgpuo
 洛柯碱	lkja
-氯卡菌素	lkjsui
 氯喹啉	lkluoo
 氯喹那多	lknd
 氯卡色林	lkslui
@@ -7618,7 +7610,7 @@ sort: original
 氯戊烷	lwwuvo
 氯虫酰胺	lwxxu
 螺虫乙酯	lwyfi
-氯溴比值系数	lxbeu
+氯溴比值系数	lxbeua
 邻溴苯三酚红	lxbhi
 氯胺苯醇	lxbju
 氯二苯甲醇	lxbjuv
@@ -8025,7 +8017,7 @@ sort: original
 麦康比去氧反应	mkbyv
 麦考酚酸	mkfsv
 煤矿用聚乙烯束管	mkygo
-咪康唑氯倍他索	mkzso
+咪康唑氯倍他索	mkzsoo
 吗氯贝胺	mlbxo
 木兰花碱	mlhjvo
 木兰醇	mljvov
@@ -8087,7 +8079,7 @@ sort: original
 钼酸铋	msbivi
 钼酸钐	mseiv
 免酸蚀粘接系统	msetu
-木素磺酸	mshsv
+木素磺酸	mshsvv
 木素磺酸盐	mshyv
 钼酸钾	msjiv
 钼酸铝	mslivi
@@ -8107,7 +8099,6 @@ sort: original
 母体苯丙酮尿症	mtbq
 木糖醇五乙酸酯	mtjf
 木糖醇氯化钠	mtjn
-美他硫脲	mtlnoi
 米他氯铵	mtlxoi
 墨脱酸脚杆	mtsg
 锰钽酸铁矿	mtsk
@@ -8365,7 +8356,7 @@ sort: original
 萘胺磺酸	nxhsi
 萘二甲酸酐	nxjg
 萘二甲酸	nxjsi
-耐尔蓝硫酸盐	nxly
+耐尔蓝硫酸盐	nxlyv
 鸟氨酸血症型	nxsx
 鸟氨酸醋酸盐	nxsy
 鸟氨酸硫酸盐	nxsyu
@@ -8499,7 +8490,6 @@ sort: original
 偏磷酸盐	plsyi
 偏铝酸盐	plsyii
 偏磷酸镱	plsyiv
-蒲勒酮	pltivv
 哌拉酰胺	plxxoi
 偏氯乙烯	plyx
 帕米磷酸二钠	pmln
@@ -9817,7 +9807,7 @@ sort: original
 三氯苯甲醚	slbmv
 四氯钯酸钠	slbn
 三氯吡啶醇钠	slbnv
-梭链孢酸	slbsv
+梭链孢酸	slbsvi
 三氯苯甲酸	slbsvu
 三氯丙酮	slbt
 四氯苯酞	slbti
@@ -10010,7 +10000,7 @@ sort: original
 三氯乙酸镱	slyyvu
 三硫杂环己烷	slzwv
 三硫杂环壬烷	slzwvv
-四硫杂戊搭烯	slzx
+四硫杂戊搭烯	slzxi
 萨姆醇酸	smjs
 三吗啉基氧磷	smll
 四钼酸铵	smsx
@@ -10179,7 +10169,7 @@ sort: original
 三硝基苯酚	sxjfvv
 三硝基苯肼	sxjjv
 四烯甲萘醌	sxjk
-三辛基氧化膦	sxjl
+三辛基氧化膦	sxjlv
 三硝基苯甲醚	sxjm
 缩氨基硫脲	sxjna
 三硝基苯磺酸	sxjs
@@ -10478,7 +10468,7 @@ sort: original
 铁氯铅矿	tlqkiu
 脱落醛	tlquiv
 脱磷酸裸盖菇素	tlssu
-糖磷酸代谢	tlsx
+糖磷酸代谢	tlsxo
 脱硫酸作用	tlsy
 脱氯塔	tltuuv
 酮类小作品	tlxp
@@ -10530,7 +10520,7 @@ sort: original
 天然硼酸	trps
 脱乳清酸奶	trqnu
 土壤酸度探测器	trsq
-铁酸铋	tsbiv
+铁酸铋	tsbivi
 碳酸钡矿	tsbkvv
 碳酸钯	tsbvvi
 碳酸苄胺	tsbx
@@ -11114,7 +11104,7 @@ sort: original
 乌药醚内酯	wymfu
 五乙酸二锝	wysdv
 五乙酸葡糖酯	wysfv
-五乙酸葡糖	wystv
+五乙酸葡糖	wystva
 五乙二醇	wyxjv
 五乙烯六胺	wyxxv
 五亚乙基六胺	wyyxv
@@ -11131,7 +11121,7 @@ sort: original
 二苯丙烯酮	xbbt
 二苯并	xbbvio
 二苯丙烷	xbbwv
-二苯并对戴奥辛	xbbx
+二苯并对戴奥辛	xbbxv
 二苯并对二恶英	xbby
 二苯并咔唑	xbbzvi
 二苯次膦酸	xbcsv
@@ -11145,7 +11135,6 @@ sort: original
 硝苯地平胶丸	xbdwv
 二吡啶胺	xbdxv
 氨苯喋啶试验	xbdyui
-硝苯地平片糖衣	xbdyvi
 奥苯达唑	xbdzu
 氨苯胂酸	xbesu
 厄贝沙坦氢氯噻	xbesv
@@ -11231,7 +11220,6 @@ sort: original
 溴百里酚蓝	xblla
 二丙硫醚	xblmvv
 氨苯硫脲	xblnu
-安贝氯铵	xblxoa
 西吡氯铵	xblxv
 二苯联苯胺	xblxvi
 西吡氯胺	xblxvo
@@ -11257,7 +11245,6 @@ sort: original
 二丙酸倍氯米松	xbss
 二丙酸倍他米松	xbssv
 二丙酸睾酮	xbstv
-溴苯肽	xbtaiu
 洗苯塔	xbtaiv
 洗必泰氯己定	xbtda
 洗必太氯己定	xbtdao
@@ -11288,7 +11275,7 @@ sort: original
 二苯胺二羧酸	xbxsv
 二丙胺	xbxvvu
 二苯溴甲烷	xbxwvi
-溴丙酰溴	xbxxa
+溴丙酰溴	xbxxav
 烯丙型迁移	xbxyov
 二苯恶唑	xbxzv
 二苄氧基苯	xbybvi
@@ -11671,7 +11658,7 @@ sort: original
 二环己基胺	xhjxvv
 溴化钪	xhkaii
 溴化抗肝素灵	xhkl
-溴化六氨合镍	xhlna
+溴化六氨合镍	xhlnai
 二后莫亚麻酸	xhmsvu
 溴化镍	xhnaii
 溴化铍	xhpaii
@@ -11683,7 +11670,7 @@ sort: original
 恶环壬四烯	xhrx
 溴化铯	xhsai
 溴化锶	xhsaii
-溴磺酸基联苯	xhsba
+溴磺酸基联苯	xhsbav
 二磺酸基联苯	xhsbv
 溴化四乙酸二锝	xhsd
 硝化酸磷酸钾	xhsjvi
@@ -12037,7 +12024,7 @@ sort: original
 二氯苯基二甲脲	xlbnvu
 二氯丙酸	xlbsv
 二氯苯甲酸	xlbsvu
-溴氯苯乙酮	xlbta
+溴氯苯乙酮	xlbtau
 二氯丙酮	xlbtv
 二氯苯乙酮	xlbtvu
 溴氯丙烷	xlbwau
@@ -12050,8 +12037,7 @@ sort: original
 二氯醋酸甲酯	xlcfv
 二氯醋酸	xlcs
 二氯对二甲苯	xldbvu
-二硫代二吡啶	xlddv
-二硫代联吡啶	xlddvv
+二硫代二吡啶	xlddvv
 二氯靛酚	xldfv
 二氯对溴苯酚	xldfvu
 二硫代二萘酚	xldfvv
@@ -12081,7 +12067,6 @@ sort: original
 二氯氟烟酸	xlfsvu
 二氯氟苯乙酮	xlftvu
 二硫氟化碳	xlftvv
-二氯酚	xlfvuv
 溴氯氟甲烷	xlfwa
 溴氯氟碘甲烷	xlfwau
 二氯氟甲烷	xlfwvu
@@ -12091,13 +12076,11 @@ sort: original
 二磷化铂	xlhbvv
 二氯化双氮	xlhdvu
 二氯化砷	xlhevu
-二氯化锗	xlhfv
-二氯化钒	xlhfvu
+二氯化锗	xlhfvu
 二氯化汞	xlhgv
 二氯化六氨合钴	xlhgvu
 二硫化钴	xlhgvv
 二氯化镓	xlhjvu
-二硫化二甲基	xlhjvv
 二氯化磷	xlhlv
 二氯化钌	xlhlvu
 二硫化联喹啉	xlhlvv
@@ -12208,7 +12191,6 @@ sort: original
 二氯硝基苯腈	xlxjvu
 锌硫锡铅矿	xlxkiv
 二氯二氰苯醌	xlxkv
-二氯二氧化硫	xlxlvu
 降龙涎香醚	xlxmav
 二氯二乙醚	xlxmv
 二氯二乙硫醚	xlxmvu
@@ -12217,10 +12199,8 @@ sort: original
 二氯辛烷	xlxwvu
 二硫二甲烷	xlxwvv
 二氯二氨合锌	xlxxvu
-二氯氧化二苯	xlybvu
 二氯乙基胂	xlyev
-二氯氧钒	xlyfv
-二氯乙酸甲酯	xlyfvu
+二氯氧钒	xlyfvu
 二氯氧化铬	xlygv
 二氯氧化锆	xlygvu
 二氯乙醇	xlyjvu
@@ -12468,12 +12448,11 @@ sort: original
 硝酸咪康唑栓	xsmevv
 硝酸钼	xsmvvi
 硝酸咪康唑溶液	xsmy
-溴酸钠	xsnav
-溴酸钕	xsnavi
+溴酸钠	xsnavi
 锌酸钠	xsnivi
 硝酸萘唑啉	xsnlvv
 辛酸钠	xsnovi
-硝酸钕镨	xsnp
+硝酸钕镨	xsnpv
 硝酸脲	xsnvvu
 硝酸钕铵	xsnxv
 溴酸镨	xspavi
@@ -12638,7 +12617,7 @@ sort: original
 溴二碘甲烷	xxdwav
 二溴丁烷	xxdwv
 二溴代物	xxdwva
-线型低密度聚乙烯	xxdxa
+线型低密度聚乙烯	xxdxav
 二溴丁烯	xxdxv
 消旋山莨菪碱	xxejao
 硝旋山莨菪碱	xxejvo
@@ -12998,7 +12977,7 @@ sort: original
 异丙硫醇	ybljav
 异丙硫醇钠	yblna
 伊班膦酸钠	yblni
-原卟啉二钠盐	yblyv
+原卟啉二钠盐	yblyvo
 乙丙醚	ybmavv
 药苯嘧啶	ybmdii
 异冰片基氯	ybplao
@@ -13020,7 +12999,7 @@ sort: original
 异丙氧乙基苯	ybybav
 异丙氧基乙醇	ybyjav
 异丙氧基化合物	ybywav
-异丙氧基丙胺	ybyxa
+异丙氧基丙胺	ybyxav
 油菜固醇	ycgja
 异翠雀碱	ycqj
 油层酸处理	ycsl
@@ -13029,7 +13008,7 @@ sort: original
 氧代丙二腈	ydbjui
 氧代丙醛	ydbqu
 吲哚丙酸	ydbso
-氧代丙酸	ydbsu
+氧代丙酸	ydbsui
 吲哚丁酸	yddso
 氧代丁酸	yddsui
 吲哚丁酸钾盐	yddyoo
@@ -13050,7 +13029,7 @@ sort: original
 异丁基醚	ydjmav
 吲哚甲醛	ydjqo
 吲哚甲酸	ydjso
-氧代己二酸	ydjsu
+氧代己二酸	ydjsui
 亚丁基苯酞	ydjtvv
 吲哚甲基丙烷	ydjwo
 一碘甲硅烷	ydjwvv
@@ -13520,7 +13499,7 @@ sort: original
 盐类的水解	yldjv
 一硫代磷酸钠	yldn
 一氯代醋酸	yldsvu
-一粒大酸葡萄	yldtv
+一粒大酸葡萄	yldtvo
 一氯代物	yldwv
 一氯代磷酰铵	yldxvu
 游离脂肪酸	ylfsao
@@ -13603,12 +13582,11 @@ sort: original
 乙硫氨酸	ylxsa
 异亮氨酸	ylxsao
 一氯二氟甲烷	ylxwvu
-一氯乙酰氯	ylylvu
 伊利优酸乳	ylyri
 隐绿原酸	ylysaa
 一氯乙酸	ylysvu
 一氯乙烷	ylywvu
-乙硫异烟胺	ylyxa
+乙硫异烟胺	ylyxav
 一氯乙烯	ylyxvu
 阴离子酸	ylzs
 氧离子	ylzu
@@ -13624,7 +13602,7 @@ sort: original
 羊毛蜡酸	ymls
 乙醚络合物	ymlwa
 亚麻酸甲酯	ymsf
-亚锰酸盐	ymsy
+亚锰酸盐	ymsyv
 茚满酮	ymtiav
 杨梅酮	ymtvv
 玉米赤霉醇	ymwjv
@@ -13714,8 +13692,8 @@ sort: original
 异壬酸	yrsa
 油溶性抗氧剂	yrxja
 乙酸钯	ysbavi
-盐酸倍他司丁	ysbd
-盐酸比哌立登	ysbdv
+盐酸倍他司丁	ysbdv
+盐酸比哌立登	ysbdvv
 乙酸丙酯	ysbfa
 乙酸苯酯	ysbfav
 盐酸苄吗啡	ysbfvv
@@ -13757,8 +13735,6 @@ sort: original
 乙酸十二酯	ysefa
 乙酸叔丁酯	ysefav
 烟酸生育酚酯	ysefov
-盐酸沙格雷酯	ysefvv
-盐酸山梗碱	ysejvv
 盐酸舒托必利	yselvv
 盐酸双肼屈嗪	yseqv
 盐酸肾上腺酮	ysetvv
@@ -13831,7 +13807,6 @@ sort: original
 盐酸可乐定滴丸	yskwvv
 盐酸卡替洛尔	yskx
 盐酸克立咪唑	yskz
-乙酸氯	yslavu
 盐酸赖氨酸注射	yslevv
 乙酸龙脑酯	yslfa
 乙酸里哪醇酯	yslfav
@@ -13849,9 +13824,7 @@ sort: original
 盐酸莫索尼定	ysmdv
 乙酸蘑菇酯	ysmfa
 盐酸吗啉呱	ysmgvv
-盐酸麻黄碱	ysmjvv
 盐酸米托蒽醌	ysmkvv
-盐酸米帕林	ysmlvv
 盐酸美克洛嗪	ysmq
 盐酸莫雷西嗪	ysmqv
 盐酸吗茚酮	ysmt
@@ -13875,7 +13848,7 @@ sort: original
 盐酸萘乙二胺	ysnxv
 盐酸诺氟沙星	ysnxvv
 烟酸内盐	ysnyo
-盐酸萘替芬溶液	ysnyv
+盐酸萘替芬溶液	ysnyvv
 乙酸铍	yspav
 乙酸镨	yspavi
 盐酸普罗吗酯	yspfvv
@@ -13885,12 +13858,12 @@ sort: original
 盐酸普诺地嗪	yspq
 盐酸哌啶酸	yspsv
 盐酸平阳霉素	yspsvv
-盐酸帕罗西汀	yspt
-盐酸普罗帕酮	ysptv
+盐酸帕罗西汀	ysptv
+盐酸普罗帕酮	ysptvv
 盐酸普罗吩胺	yspx
 盐酸普奈洛尔	yspxv
 盐酸普萘洛尔	yspxvv
-盐酸普鲁卡因	yspy
+盐酸普鲁卡因	yspyv
 乙酸铅	ysqavi
 盐酸曲普利啶	ysqd
 盐酸曲马多栓	ysqevv
@@ -13943,7 +13916,7 @@ sort: original
 盐酸塞利洛尔	yssxv
 盐酸三乙醇胺	yssxvv
 油酸三乙醇胺皂	yssza
-盐酸四咪唑	ysszv
+盐酸四咪唑	ysszvv
 乙酸铜	ystavi
 盐酸替罗非班	ystbvv
 盐酸替诺立定	ystdvv
@@ -13988,7 +13961,6 @@ sort: original
 盐酸小僻碱	ysxjvv
 乙酸阿法多龙	ysxlav
 盐酸氨丙啉	ysxlvv
-盐酸氨氯吡咪	ysxmvv
 一缩二亚硫酸钠	ysxnva
 烟酸铵	ysxovi
 盐酸阿唑嗪	ysxqv
@@ -13999,8 +13971,7 @@ sort: original
 盐酸安非他酮	ysxtvv
 油酸酰胺	ysxxa
 烟酸酰胺	ysxxo
-盐酸阿替卡因	ysxyv
-盐酸奥布卡因	ysxyvv
+盐酸阿替卡因	ysxyvv
 乙酸银	ysyavi
 元素氧化态列表	ysybvv
 盐酸乙苯恶啶	ysydvv
@@ -14033,8 +14004,8 @@ sort: original
 盐酸依替卡因	ysyyv
 盐酸左旋咪唑栓	yszev
 盐酸左西替利嗪	yszq
-盐酸组氨酸	yszs
 氧噻唑烷酸	yszsu
+盐酸组氨酸	yszsv
 异噻唑啉酮	yszta
 盐酸左卡巴斯汀	ysztv
 盐酸左旋咪唑丸	yszwvv
@@ -14044,7 +14015,7 @@ sort: original
 依他苯酮	ytbtii
 液态甲烷	ytjwav
 液态氯	ytlavu
-依替膦酸二钠	ytln
+依替膦酸二钠	ytlni
 已糖磷酸	ytlsa
 异土木香内酯	ytmfa
 抑肽酶氯化钠	ytmniu
@@ -14279,7 +14250,6 @@ sort: original
 烟酰氯	yxlovu
 乙酰磷酸	yxlsa
 乙酰酪氨酸	yxlsav
-亚胺类	yxlvuo
 乙酰酪胺	yxlxa
 氧烯洛尔	yxlxu
 乙酰磷酸二锂盐	yxlya
@@ -14292,13 +14262,12 @@ sort: original
 孕烯诺龙	yxnlao
 乙酰萘胺	yxnx
 亚锡葡庚糖酸钠	yxpnv
-乙酰葡糖胺	yxpx
-乙酰葡萄糖胺	yxpxav
+乙酰葡糖胺	yxpxav
 乙酰正丙醇	yxqja
 烟胺羟丙茶碱	yxqjo
 乙二醛酶	yxqm
 一溴樟脑	yxqn
-乙烯气体	yxqt
+乙烯气体	yxqta
 乙酰羟色胺	yxqxa
 乙烯正离子	yxqz
 乙酰肉碱	yxrj
@@ -14307,7 +14276,6 @@ sort: original
 乙胺溶液	yxry
 异辛酸	yxsao
 乙辛酸	yxsaov
-乙酰酸	yxsavv
 亚硝酸钡	yxsbv
 亚硒酸钡	yxsbvv
 亚硝酸氮	yxsd
@@ -14331,11 +14299,11 @@ sort: original
 亚硝酸锂	yxsl
 亚硒酸铝	yxslv
 亚硝酸盐类	yxslvv
-亚硒酸镁	yxsm
 异辛酸锰	yxsma
 依西酸喷他脒	yxsmi
 依西酸羟芪巴脒	yxsmiv
-原矽酸镁	yxsmv
+亚硒酸镁	yxsmv
+原矽酸镁	yxsmvv
 乙二酸钠	yxsna
 异辛酸钠	yxsnao
 亚硝酸钠	yxsnv
@@ -14396,7 +14364,7 @@ sort: original
 乙酰氨基	yxxjav
 乙烯二吗啉	yxxlao
 乙二酰氯	yxxlav
-亚硝胺类	yxxlv
+亚硝胺类	yxxlvv
 烟酰胺酶	yxxmo
 乙二酰脲	yxxn
 亚硝胺重排	yxxpv
@@ -14435,7 +14403,7 @@ sort: original
 乙酰左旋肉碱	yxzj
 乙酰组氨酸	yxzsa
 异雄甾酮	yxzt
-乙酰唑胺	yxzx
+乙酰唑胺	yxzxa
 亚异丙酯	yybfva
 营养必需氨基酸	yybsi
 异亚丙基丙酮	yybt

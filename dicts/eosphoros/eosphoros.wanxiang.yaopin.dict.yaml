@@ -8,7 +8,7 @@
 # Curated local vocabulary takes precedence; colliding rows are omitted.
 # Accepted codes are protected while the lower-priority Rime-Ice fallback is rebuilt.
 # Source rows in category: 19924
-# Generated rows in category: 16249
+# Generated rows in category: 16239
 ---
 name: eosphoros.wanxiang.yaopin
 version: "2026-10-12"
@@ -134,7 +134,7 @@ sort: original
 布舍瑞林	berl
 补肾润肺口服液	bery
 波生坦	betauv
-补肾通淋颗粒	betl
+补肾通淋颗粒	betlo
 波生坦片	betp
 白芍汤	betuia
 补肾填精丸	betwo
@@ -349,7 +349,7 @@ sort: original
 吡喹酮片	bktpo
 吡喹酮缓释片	bktpoo
 丙卡特罗片	bktpvi
-白蔻调中丸	bktwu
+白蔻调中丸	bktwui
 保坤丸	bkwivu
 巴坎西林片	bkxpa
 冰连滴耳剂	bldjo
@@ -641,7 +641,7 @@ sort: original
 鼻通滴鼻剂	btdju
 波替单抗	btdk
 必妥碘	btdou
-鼻通滴鼻液	btdy
+鼻通滴鼻液	btdyu
 布他沙明	btem
 丙通沙	btevaa
 宝田氏增肥丸	btew
@@ -665,12 +665,12 @@ sort: original
 倍他美沙朵	btmdi
 倍他米松乳膏	btmg
 倍他米松软膏	btmgi
-倍他米松搽剂	btmj
-倍他米隆	btml
+倍他米松搽剂	btmji
+倍他米隆	btmli
 倍他米松片	btmp
 倍他米松	btms
 倍他米松新霉素	btmsi
-苄替米特	btmt
+苄替米特	btmti
 巴特日七味	btmw
 巴特日七味丸	btmwa
 倍他米松注射液	btmy
@@ -782,11 +782,11 @@ sort: original
 宝儿康糖浆	bxkj
 博性康药膜	bxkm
 吡西卡尼	bxkn
-宝儿康散	bxks
+宝儿康散	bxkso
 丙胺卡因	bxky
 半夏露冲剂	bxlj
 半夏露糖浆	bxljo
-半夏露颗粒	bxll
+半夏露颗粒	bxllo
 苯溴马隆胶囊	bxmn
 苯溴马隆片	bxmp
 表阿霉素	bxmsv
@@ -828,8 +828,8 @@ sort: original
 半夏泻心汤方	bxxfo
 保儿安冲剂	bxxji
 半夏泻心汤加减	bxxjo
-巴氨西林	bxxla
 巴恩二氏颗粒	bxxlai
+巴氨西林	bxxlau
 保儿安颗粒	bxxliu
 白消安马利兰	bxxlu
 百癣夏塔热胶囊	bxxnv
@@ -842,7 +842,7 @@ sort: original
 白消安注射液	bxxyu
 百安洗液	bxxyv
 百艾洗液	bxxyvi
-补血益母颗粒	bxyl
+补血益母颗粒	bxylo
 苄胺唑啉	bxzl
 半夏左经汤	bxzto
 搏延补肾斑龙片	bybp
@@ -1604,7 +1604,6 @@ sort: original
 度拉糖肽	dltto
 达罗他胺	dltx
 都梁丸	dlwua
-丹羚心舒胶囊	dlxnuo
 地洛西泮	dlxp
 黛力新片	dlxpi
 度洛西汀	dlxto
@@ -2224,7 +2223,6 @@ sort: original
 双黄连针	ehlq
 双黄连粉针	ehlqa
 生化六和汤	ehlt
-双黄连滴眼液	ehlya
 水合氯醛口服液	ehlyai
 手绘明信片	ehmp
 双环霉素	ehmsa
@@ -2287,7 +2285,7 @@ sort: original
 舒筋活络酒	ejhjiu
 舒筋活血胶囊	ejhni
 舒筋活血片	ejhpi
-舒筋活血定痛散	ejhs
+舒筋活血定痛散	ejhsiu
 疏筋活血汤	ejhtau
 伸筋活络丸	ejhwi
 舒筋琥珀丸	ejhwiu
@@ -2363,7 +2361,7 @@ sort: original
 鼠李铋镁片	elbpu
 参苓白术散	elbsa
 参苓白术丸	elbwa
-参苓白术口服液	elby
+参苓白术口服液	elbya
 山莨菪麝香膏	eldgi
 少林跌打止痛膏	eldgiv
 山莨菪碱	eldji
@@ -2994,7 +2992,7 @@ sort: original
 湿痒洗液	eyxy
 食欲抑制剂中毒	eyydi
 神应养真丹	eyydoo
-双氧异嗪栓	eyye
+双氧异嗪栓	eyyea
 上眼药膏	eyygi
 食欲抑制剂	eyyji
 升阳益胃汤	eyyt
@@ -4790,8 +4788,8 @@ sort: original
 更年宁丸	gnnw
 骨宁注射液	gnqy
 戈那瑞林	gnrl
-更年安胶囊	gnxn
-更年欣胶囊	gnxnv
+更年安胶囊	gnxnv
+更年欣胶囊	gnxnvu
 更年安片	gnxp
 更年安胶蘘	gnxr
 桂蒲肾清胶囊	gpenvi
@@ -5441,9 +5439,9 @@ sort: original
 汇仁氧氟沙星片	hrypa
 红色打样膏	hsdga
 核酸合成抑制剂	hshjv
-茴三硫片	hslp
+茴三硫片	hslpi
 环索奈德	hsndv
-海索那林	hsnl
+海索那林	hsnla
 海索那林片	hsnp
 红色正金软膏	hsqg
 磺酸氨氯地平片	hsxp
@@ -5924,7 +5922,7 @@ sort: original
 九制豨莶草药酒	jfxjuu
 产妇安颗粒	jfxlo
 产复欣颗粒	jfxlou
-产妇安胶囊	jfxn
+产妇安胶囊	jfxno
 甲状腺片	jfxp
 产妇安丸	jfxwo
 九制香附丸	jfxwu
@@ -6520,7 +6518,7 @@ sort: original
 金嗓利咽胶囊	jsln
 金嗓利咽丸	jslwio
 金斯利安	jslxiv
-甲噻嘧啶	jsmdi
+甲噻嘧啶	jsmdio
 蟾酥镇痛巴布膏	jsqgiv
 加斯清片	jsqpav
 金嗓清音丸	jsqwi
@@ -7901,7 +7899,7 @@ sort: original
 荔花鼻窦炎片	lhbpi
 氯磺丙脲片	lhbpu
 羚黄宝儿丸	lhbwo
-龙黄补血口服液	lhby
+龙黄补血口服液	lhbyvv
 芦荟大黄素甙	lhddi
 六和定中丸	lhdwo
 六合定中丸	lhdwoi
@@ -8121,7 +8119,7 @@ sort: original
 鲁米那针	lmnqu
 鲁米那斯	lmnsu
 鲁米那	lmnuo
-铝镁匹林	lmpli
+铝镁匹林	lmplii
 雷米普利	lmplvo
 铝镁匹林片	lmppi
 氯咪帕明片	lmppuo
@@ -8635,7 +8633,7 @@ sort: original
 麦神开胃口服液	meky
 美沙拉嗪栓	mele
 美沙拉秦栓	meleo
-美沙拉秦灌肠剂	melj
+美沙拉秦灌肠剂	meljo
 敏使朗片	melp
 美沙拉嗪肠溶片	melpo
 美沙拉秦肠溶片	melpoa
@@ -8791,7 +8789,6 @@ sort: original
 吗氯贝胺片	mlbpou
 妙灵丹	mldaau
 敏乐啶	mlduuo
-摩罗丹小蜜丸	mldwoi
 美拉胂醇	mlejo
 脉络舒通颗粒	mlelu
 马栗种子提取物	mlfwa
@@ -8836,7 +8833,7 @@ sort: original
 美洛西林舒巴坦	mlxto
 美洛昔康注射液	mlxyo
 马蔺子素胶囊	mlzn
-牡蛎泽泻散	mlzs
+牡蛎泽泻散	mlzsu
 明目拔云散	mmbso
 明目拨云散	mmbsoi
 麦门冬煎	mmdjv
@@ -8945,7 +8942,7 @@ sort: original
 木糖醇注射液	mtjyv
 面瘫颗粒	mtklv
 妙泰口服液	mtky
-美托洛尔胶囊	mtlno
+美托洛尔胶囊	mtlnoi
 美托洛尔片	mtlp
 美托洛尔缓释片	mtlpo
 美替拉酮	mtlt
@@ -9029,7 +9026,7 @@ sort: original
 美息伪麻软胶囊	mxwn
 美息伪麻片	mxwp
 美尔伪麻溶液	mxwyo
-麻杏宣肺颗粒	mxxl
+麻杏宣肺颗粒	mxxlo
 迈尔欣注射液	mxxy
 麻杏苡甘汤	mxyt
 麻杏薏甘汤	mxyto
@@ -11376,7 +11373,6 @@ sort: original
 三勒浆口服液	sljyv
 饲料颗粒机	slkju
 苏乐康胶囊	slkn
-斯鲁利单抗	sllkvu
 桑龙利肝颗粒	slllav
 塞利洛尔胶囊	slln
 塞利洛尔片	sllpou
@@ -11521,7 +11517,7 @@ sort: original
 散痛舒片	stepv
 司他夫定	stfd
 司坦夫定	stfda
-司他夫定胶囊	stfna
+司他夫定胶囊	stfnai
 司他夫定片	stfp
 桑塔缓释片	sthp
 索他洛尔片	stlp
@@ -12024,7 +12020,7 @@ sort: original
 托克络辛钠	tkln
 托克络辛	tklxiu
 他克莫司软膏	tkmgiu
-他克莫司胶囊	tkmni
+他克莫司胶囊	tkmniu
 他克莫司	tkmsiu
 土块霉素	tkmsvv
 他克莫司注射液	tkmy
@@ -12054,7 +12050,6 @@ sort: original
 通络生骨胶囊	tlena
 替罗非班	tlfb
 酮洛芬栓	tlfeva
-通络止痛药酒	tlfjaa
 酮洛芬搽剂	tlfjv
 酮洛芬贴剂	tlfjva
 通络止痛胶囊	tlfna
@@ -12963,8 +12958,8 @@ sort: original
 硝苯地平片	xbdpvi
 奥贝胆酸	xbdsua
 氨苄毒霉素	xbdsui
-阿比多尔	xbdxa
-硝苯地平注射液	xbdyv
+阿比多尔	xbdxav
+硝苯地平注射液	xbdyvi
 玄柏爽声颗粒	xbelov
 欧博士止咳露	xbelvu
 厄贝沙坦胶囊	xbenv
@@ -13036,7 +13031,7 @@ sort: original
 小檗胺片	xbxpi
 氨苄西林片	xbxpu
 艾贝尔润喉糖	xbxtia
-溴苄铵注射液	xbxya
+溴苄铵注射液	xbxyai
 小半夏口服液	xbxyio
 烯雌酚	xcfoiv
 苋菜黄连素胶囊	xchni
@@ -13169,7 +13164,7 @@ sort: original
 新胂凡纳明	xefmo
 消石矾石散	xefsa
 硝石矾石散	xefsvv
-香砂枳术丸	xefw
+香砂枳术丸	xefwu
 安舒法辛	xefxo
 玄参甘桔颗粒	xegloa
 新生化冲剂	xehjo
@@ -13198,9 +13193,9 @@ sort: original
 先食酒饮下三丸	xejwui
 二十九味能消	xejxv
 安神健脑液	xejy
-消食颗粒	xekl
-消栓颗粒	xekla
+消食颗粒	xekla
 消食开胃颗粒	xeklai
+消栓颗粒	xeklav
 先声咳喘宁	xekn
 消栓口服液	xekya
 血生口服液	xekyu
@@ -13208,7 +13203,7 @@ sort: original
 息伤乐酊	xeldui
 奥沙利铂冻干	xelgua
 二十六味通经	xeljvu
-消食理气颗粒	xella
+消食理气颗粒	xellai
 奥沙拉秦钠	xeln
 消石利胆胶囊	xelna
 奥沙拉秦钠胶囊	xelnu
@@ -13264,7 +13259,7 @@ sort: original
 香砂胃痛散	xewsu
 二十味金汤散	xewsvu
 香砂胃苓丸	xewwu
-雪山胃宝丸	xewwv
+雪山胃宝丸	xewwvi
 二十味沉香丸	xewwvu
 二十味沉香	xewxv
 玄霜雪梨膏	xexgov
@@ -13405,7 +13400,7 @@ sort: original
 奥芬那君	xfnju
 氨酚那敏颗粒	xfnlu
 氨酚那敏	xfnmu
-二氟尼柳胶囊	xfnn
+二氟尼柳胶囊	xfnnv
 矽肺宁片	xfnpv
 二氟尼柳片	xfnpvu
 消风宁嗽汤	xfnta
@@ -13553,7 +13548,7 @@ sort: original
 西湖莼菜汤	xhjtva
 消火解毒丸	xhjwa
 小活络丹	xhldi
-消核灵胶囊	xhln
+消核灵胶囊	xhlna
 消褐灵片	xhlpa
 小活络片	xhlpia
 玄胡六合汤	xhlto
@@ -13796,7 +13791,7 @@ sort: original
 西利宾胺片	xlbpv
 消淋败毒散	xlbsaa
 消瘤碧玉散	xlbsao
-阿洛巴比妥	xlbt
+阿洛巴比妥	xlbta
 消淋败毒丸	xlbwa
 泻痢保童丸	xlbwao
 阿仑单抗	xldka
@@ -13821,7 +13816,7 @@ sort: original
 仙灵骨葆片	xlgpi
 泻痢固肠丸	xlgwa
 雪莲归芪口服液	xlgyvi
-二硫化硒洗剂	xlhjv
+二硫化硒洗剂	xlhjvv
 锡类含片	xlhpi
 香连化滞片	xlhpuv
 香连化滞丸	xlhwuv
@@ -13856,8 +13851,8 @@ sort: original
 泻痢宁片	xlnpa
 心律宁片	xlnpo
 氨力农注射液	xlnyu
-奥拉帕利	xlpl
 阿拉普利	xlpla
+奥拉帕利	xlplu
 西拉普利	xlplv
 奥拉帕尼	xlpn
 阿立哌唑片	xlppa
@@ -13912,7 +13907,7 @@ sort: original
 安络血注射液	xlxyoa
 奥拉西坦注射液	xlxyu
 雪莲药酒	xlyjv
-香鹿益阳胶囊	xlyn
+香鹿益阳胶囊	xlynu
 耳聋左慈浓缩丸	xlzw
 安眠补脑糖浆	xmbjoi
 安眠补脑口服液	xmbyo
@@ -14085,7 +14080,7 @@ sort: original
 阿普林定片	xplp
 爱普列特片	xplpu
 阿普洛尔	xplxa
-安普莱士注射液	xply
+安普莱士注射液	xplyoo
 阿扑吗啡	xpmf
 安普霉素	xpms
 喜普妙	xpmvo
@@ -14319,7 +14314,7 @@ sort: original
 西替利嗪片	xtlpv
 新泰洛其	xtlqov
 西替利嗪	xtlqv
-阿替洛尔	xtlxa
+阿替洛尔	xtlxav
 鲜天麻蜜膏	xtmguv
 仙特敏	xtmiuu
 阿拓莫兰	xtmla
@@ -14338,8 +14333,8 @@ sort: original
 厄他培南	xtpnv
 阿托品片	xtppa
 阿托品异丙嗪	xtpq
-阿托品滴眼液	xtpy
-阿托品注射液	xtpya
+阿托品滴眼液	xtpya
+阿托品注射液	xtpyai
 奥妥珠单抗	xtqkuu
 安特镇脑宁颗粒	xtqlou
 儿童七珍丸	xtqwuo
@@ -14548,8 +14543,7 @@ sort: original
 安尔眠糖浆	xxmjo
 小儿麻甘颗粒	xxmliu
 小儿麻痺疫苗	xxmmiu
-阿西美辛胶囊	xxmna
-阿昔莫司胶囊	xxmnav
+阿西美辛胶囊	xxmnav
 阿昔莫司分散片	xxmpa
 小儿麦枣片	xxmpi
 小儿磨积片	xxmpiu
@@ -14562,7 +14556,7 @@ sort: original
 小儿麻痹糖丸	xxmwiu
 阿西美辛	xxmx
 消旋吗拉胺	xxmxa
-小儿秘通口服液	xxmy
+小儿秘通口服液	xxmyi
 小儿暖脐膏	xxngi
 安儿宁颗粒	xxnlou
 细辛脑片	xxnpa
@@ -14666,9 +14660,9 @@ sort: original
 小儿喜食颗粒	xxxliu
 小儿氨酚那敏	xxxmi
 小儿氨酚伪麻	xxxmiu
-氨酰心安片	xxxp
 小儿喜食片	xxxpi
 小儿消咳片	xxxpiu
+氨酰心安片	xxxpu
 小儿泻止散	xxxsiu
 陷胸泻心汤	xxxtau
 小陷胸汤	xxxti
@@ -14806,7 +14800,7 @@ sort: original
 异丙基阿托品	ybjpa
 宜鳖甲煎丸	ybjwo
 亚宝甲硝唑	ybjzv
-原卟啉钠	ybln
+原卟啉钠	yblnv
 伊班膦酸	yblsi
 伊班膦酸注射液	yblyiv
 益鼻喷雾剂	ybpjou
@@ -14834,7 +14828,6 @@ sort: original
 右丙氧芬	ybyfvv
 异丙烟肼	ybyja
 疡必愈止痛片	ybypo
-右丙亚胺	ybyxvv
 蚁参护肝口服液	ychy
 薏参胶囊	ycjn
 延参健胃胶囊	ycjnu
@@ -14926,9 +14919,9 @@ sort: original
 鸦胆子油	ydzyvu
 洋参保肺胶囊	yebnaa
 洋参保肺丸	yebwaa
-益肾补骨液	yeby
-洋参保肺口服液	yebya
-益肾补骨口服液	yebyo
+洋参保肺口服液	yebyaa
+益肾补骨液	yebyo
+益肾补骨口服液	yebyoi
 益寿大补酒	yedjov
 雅施达片	yedpv
 洋参炖鸡汤	yedtaa
@@ -14983,7 +14976,6 @@ sort: original
 益肾强身丸	yeqwoi
 亚砷酸注射液	yesyv
 益肾糖浆	yetjoi
-洋参五加口服液	yewyaa
 益肾乌发口服液	yewyoi
 依沙吖啶	yexdia
 依沙吖啶软膏	yexgia
@@ -15165,7 +15157,7 @@ sort: original
 银胡感冒散	yhgsi
 银黄含片	yhhpi
 芫蒿护肝片	yhhpii
-阳和解凝膏	yhjga
+阳和解凝膏	yhjgau
 银黄胶囊	yhjni
 银花解毒汤	yhjti
 颐和春口服液	yhjyvu
@@ -15219,7 +15211,7 @@ sort: original
 月见草油胶丸	yjcw
 鱼精蛋白	yjdb
 烟肼丁醇	yjdjo
-眼洁滴眼露	yjdli
+眼洁滴眼露	yjdlia
 烟肼丁醇片	yjdp
 鱼精蛋白注射液	yjdyu
 茵陈术附汤	yjet
@@ -15364,9 +15356,9 @@ sort: original
 乙嘧啶	ymdaoo
 野牡丹止痢片	ymdp
 胰酶大豆肉汤	ymdt
-依米丁注射液	ymdy
-依马打正红花油	ymdyi
-益母胜金丹	ymed
+依米丁注射液	ymdyi
+依马打正红花油	ymdyia
+益母胜金丹	ymedo
 右美沙芬	ymef
 右美沙芬糖浆	ymej
 右美沙芬颗粒	ymel
@@ -15647,15 +15639,13 @@ sort: original
 乙三联菌苗	yslma
 盐酸赖氨酸片	yslpvv
 盐酸硫胺	yslxv
-盐酸吗啡	ysmfvv
 盐酸美西律胶囊	ysmnvv
 盐酸麻黄碱片	ysmp
 盐酸吗啉胍片	ysmpv
 盐酸美沙酮片	ysmpvv
-盐酸吗啡注射液	ysmy
+盐酸吗啡注射液	ysmyv
 盐酸萘替芬软膏	ysngvv
-盐酸奈福泮胶囊	ysnn
-盐酸纳洛酮片	ysnpvv
+盐酸奈福泮胶囊	ysnnv
 盐酸哌甲酯片	yspp
 盐酸哌替啶片	ysppv
 盐酸哌唑嗪片	ysppvv
@@ -15742,7 +15732,7 @@ sort: original
 益糖平颗粒	ytplo
 依托泊苷胶囊	ytpni
 依托泊苷软胶囊	ytpnii
-依托泊苷注射液	ytpy
+依托泊苷注射液	ytpyi
 牙痛清火口服液	ytqy
 樱桃糖浆	yttjvv
 月泰贴脐片	yttpu
@@ -15834,9 +15824,9 @@ sort: original
 益西丹	yxdovu
 乙胺丁醇片	yxdp
 乙胺碘呋酮片	yxdpa
-养心定悸口服液	yxdy
 银杏达莫注射液	yxdyi
-养血当归口服液	yxdyo
+养心定悸口服液	yxdyo
+养血当归口服液	yxdyou
 银锌霜	yxeiiv
 养血生发洗剂	yxej
 益心舒颗粒	yxel
@@ -15891,9 +15881,9 @@ sort: original
 乙胺嘧啶片	yxmp
 乙酰麦迪霉素片	yxmpa
 依西美坦片	yxmpi
-乙酰麦迪霉素	yxms
+乙酰麦迪霉素	yxmsa
 依西美坦	yxmti
-银杏蜜环口服液	yxmy
+银杏蜜环口服液	yxmyi
 幼泻宁冲剂	yxnj
 油性凝胶剂	yxnja
 抑眩宁颗粒	yxnl

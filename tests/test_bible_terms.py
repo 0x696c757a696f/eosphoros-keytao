@@ -39,10 +39,10 @@ class BibleTermsTests(unittest.TestCase):
     def test_adds_no_code_collisions(self) -> None:
         from tools.eosphoros_codes import iter_dictionary_rows
 
-        # 与固定本地词典和本词典内部都不重码；ICE 与万象会围绕本地词典重建
+        # 与所有中文词库和本词典内部都不重码；上游同步的词库会绕开本词典的码
         occupied: dict[str, set[str]] = defaultdict(set)
         for path in DICT_DIR.glob("*.dict.yaml"):
-            if path.name == "eosphoros.ice.dict.yaml" or ".wanxiang." in path.name:
+            if path.name == "eosphoros.en.dict.yaml":
                 continue
             for word, code in iter_dictionary_rows(path):
                 occupied[code].add(plain(word))

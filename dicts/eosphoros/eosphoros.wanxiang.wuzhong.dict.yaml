@@ -8,7 +8,7 @@
 # Curated local vocabulary takes precedence; colliding rows are omitted.
 # Accepted codes are protected while the lower-priority Rime-Ice fallback is rebuilt.
 # Source rows in category: 66333
-# Generated rows in category: 3305
+# Generated rows in category: 3303
 ---
 name: eosphoros.wanxiang.wuzhong
 version: "2026-10-12"
@@ -1807,7 +1807,6 @@ sort: original
 裂鳍亚口	lqykvu
 领雀嘴鹎	lqzbi
 露蕊乌头	lrwt
-凉伞树	lseoiv
 蜡蚧	lsjdii
 两色乌头	lswtv
 拉萨岩蜥	lsyxi
@@ -1866,7 +1865,7 @@ sort: original
 轮藻纲	lzgvi
 轮藻门	lzmvi
 棱子芹	lzqvai
-利兹鱼	lzyu
+利兹鱼	lzyuo
 毛瓣杓兰	mbblu
 毛鼻袋熊	mbdx
 马鞭石斛	mbeha
@@ -2673,7 +2672,7 @@ sort: original
 皖西白鹅	wxbxuv
 川续断目	wxdmu
 威尔士梗	wxeg
-垂序商陆	wxelu
+垂序商陆	wxeluo
 赤蠵龟	wxgviu
 微凹黄檀	wxhtui
 纹胸巨鹛	wxjma
@@ -2850,7 +2849,7 @@ sort: original
 小蓝雪花	xlxhii
 二粒小麦	xlxmvo
 雪岭云杉	xlyevi
-小绿叶蝉	xlyji
+小绿叶蝉	xlyjia
 二列叶柃	xlylvv
 希凌鱼	xlyuou
 阿米巴虫	xmbwao
@@ -2960,7 +2959,6 @@ sort: original
 蜥形类	xxlivo
 绣线梅	xxmaa
 腺萼木	xxmuiv
-夏雪片莲	xxplvv
 兴安虫实	xxweo
 吸血蚊子	xxwzo
 小二仙草	xxxciv
@@ -3003,7 +3001,7 @@ sort: original
 优钵罗华	yblhii
 隐鲈	ybljau
 腰鞭毛虫	ybmwuv
-疣柄魔芋	ybmy
+疣柄魔芋	ybmyo
 银背藤	ybtiii
 隐孢子虫	ybzwaa
 一丛杜鹃	ycdj
@@ -3079,7 +3077,7 @@ sort: original
 远环蚓	yhyvvi
 羊胡子草	yhzc
 岩胡子草	yhzci
-鸭脚板	yjb
+鸭脚板	yjbiuv
 盐角草	yjcvui
 月季石榴	yjelu
 瘿椒树	yjeovv
@@ -3118,7 +3116,7 @@ sort: original
 鸭绿乌头	ylwtia
 玉龙乌头	ylwtvv
 羽藓	ylxmai
-羽裂叶荠	ylyja
+羽裂叶荠	ylyjav
 鱼亚	ylysuv
 裕民贝母	ymbmo
 油麻菜	ymcaoi
@@ -3199,7 +3197,7 @@ sort: original
 银杏纲	yxgiva
 野西瓜苗	yxgmi
 亚硝化菌	yxhjv
-夜香木兰	yxml
+夜香木兰	yxmlo
 夜香牛	yxnouu
 叶仙人掌	yxrqo
 翼形亚纲	yxyg
@@ -3265,7 +3263,7 @@ sort: original
 紫花前胡	zhqhi
 紫花针茅	zhqmi
 紫花瑞香	zhrx
-醉魂藤	zhtvv
+醉魂藤	zhtvvi
 紫花橐吾	zhtwi
 紫花野菊	zhyji
 棕黑疣螈	zhyyvi

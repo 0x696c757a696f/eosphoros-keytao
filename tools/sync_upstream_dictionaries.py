@@ -82,6 +82,7 @@ LOCAL_WORD_DICTIONARIES = (
     "eosphoros.assyrian.dict.yaml",
     "eosphoros.core.dict.yaml",
     "eosphoros.fjcy.dict.yaml",
+    "eosphoros.bible.dict.yaml",
 )
 
 # Curated specialty dictionaries must remain collision-free even when every
@@ -92,6 +93,7 @@ STRICT_LOCAL_COLLISION_DICTIONARIES = (
     "eosphoros.orthodoxy.dict.yaml",
     "eosphoros.oriental.dict.yaml",
     "eosphoros.assyrian.dict.yaml",
+    "eosphoros.bible.dict.yaml",
 )
 
 RIME_ICE_FILES = (
