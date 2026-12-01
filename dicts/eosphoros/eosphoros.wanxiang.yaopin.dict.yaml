@@ -2,16 +2,16 @@
 # encoding: utf-8
 #
 # Generated from amzxyz/rime-wanxiang-data; do not edit by hand.
-# Source commit: 04b2efa8968ae69e84f7373e7c06057a05c5d7ec
+# Source commit: 92b32292f36285a8ddf98efcfb8b371fddc0b225
 # Selected source: dicts/yaopin.dict.yaml.
 # Pinyin weights are used only for filtering/order; codes are regenerated as eosphoros.
 # Curated local vocabulary takes precedence; colliding rows are omitted.
 # Accepted codes are protected while the lower-priority Rime-Ice fallback is rebuilt.
-# Source rows in category: 19924
+# Source rows in category: 19929
 # Generated rows in category: 16239
 ---
 name: eosphoros.wanxiang.yaopin
-version: "2026-10-12"
+version: "2026-12-01"
 sort: original
 ...
 

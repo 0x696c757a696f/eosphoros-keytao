@@ -2,16 +2,16 @@
 # encoding: utf-8
 #
 # Generated from amzxyz/rime-wanxiang-data; do not edit by hand.
-# Source commit: 04b2efa8968ae69e84f7373e7c06057a05c5d7ec
+# Source commit: 92b32292f36285a8ddf98efcfb8b371fddc0b225
 # Selected source: dicts/yiren.dict.yaml.
 # Pinyin weights are used only for filtering/order; codes are regenerated as eosphoros.
 # Curated local vocabulary takes precedence; colliding rows are omitted.
 # Accepted codes are protected while the lower-priority Rime-Ice fallback is rebuilt.
-# Source rows in category: 14444
-# Generated rows in category: 864
+# Source rows in category: 14441
+# Generated rows in category: 846
 ---
 name: eosphoros.wanxiang.yiren
-version: "2026-10-12"
+version: "2026-12-01"
 sort: original
 ...
 
@@ -123,7 +123,6 @@ sort: original
 扎克拉文	fklwiu
 智秀	fkxqu
 周梁淑怡	fleyu
-赵丽娜	flnvv
 赵丽蓉	flrv
 福雷斯特	flstov
 赵露思	flsvvi
@@ -171,10 +170,10 @@ sort: original
 周子瑜	fzyuav
 高宝宝	gbboo
 告东尼	gdnuv
-盖美	gemwo
 高圣远	geyoav
 官志宏	gfhovo
 管虎导演	ghdyu
+盖美	ghmwoo
 顾靖	gjjgvo
 郭晶晶	gjjooo
 格林德沃	gldwv
@@ -182,7 +181,6 @@ sort: original
 郭静	gljgov
 郭军	gljwoo
 桂纶镁	glmvai
-盖里奇	glqoiv
 高桥广树	gqgeov
 高桥礼华	gqlho
 高桥李依	gqly
@@ -274,7 +272,6 @@ sort: original
 沉珂	jnkea
 陈明	jnmga
 陈铭	jnmgai
-陈梦	jnmr
 陈燃	jnrfa
 陈婷	jntg
 陈创	jnwmai
@@ -298,7 +295,6 @@ sort: original
 姜晓冲	jxwoo
 陈晓雪	jxxaov
 陈小艺	jxyaii
-陈雨菲	jyfavi
 堺雅人	jyrvvi
 陈芋汐	jyxaia
 程媛媛	jyyua
@@ -340,9 +336,7 @@ sort: original
 林志炫	lfxvvo
 洛国富	lgfai
 刘国华	lghoii
-刘国梁	lgloia
 林国雄	lgxviv
-林高远	lgyvov
 刘海波	lhboaa
 李鹤彪	lhbvoi
 刘浩存	lhcoa
@@ -361,7 +355,6 @@ sort: original
 刘春红	ljhova
 李佳航	ljhviu
 李晨浩	ljhvoa
-梁靖崑	ljkaoi
 陆琳	ljlbav
 陆玲	ljlgav
 罗俊林	ljliiv
@@ -474,7 +467,6 @@ sort: original
 李依晓	lyxvi
 刘园园	lyyoii
 李媛媛	lyyvaa
-李盈莹	lyyvai
 李源一	lyyvav
 李宗盛	lzevo
 刘子豪	lzhoao
@@ -562,12 +554,9 @@ sort: original
 张楚寒	qjhavo
 郑俊弘	qjhoia
 秦俊杰	qjjviv
-张继科	qjkaa
-张常宁	qjnai
-张佳宁	qjnaio
+张佳宁	qjnai
 朱建平	qjpuav
 张家齐	qjqaoo
-朱婷	qjtgua
 张婧仪	qjyaai
 张朝阳	qjyau
 朱茵	qjybui
@@ -605,12 +594,10 @@ sort: original
 张月	qpyhau
 张远	qpytav
 张瑶	qpyzav
-张镇麟	qqlaio
 邱启明	qqmuoo
 张庆鹏	qqpao
 张真源	qqyaua
 郑玉	qrylov
-郑思维	qswoi
 张颂欣	qsxauu
 张铁泉	qtqai
 张卫健	qwjaa
@@ -737,21 +724,18 @@ sort: original
 汪晨蕊	wjraoi
 王楚然	wjrvvu
 吴昕	wjxboo
-吴曦	wjxkoo
 吴谨言	wjyooo
 王佳宇	wjyvio
 王珞丹	wldvvu
 王乐乐	wllvuu
 万丽娜	wlnvva
 王丽云	wlyvvv
-王梦洁	wmjvva
 王茂蕾	wmlvii
 乌玛瑟曼	wmsm
 吴莫愁	wmwoi
 王博	wpblvu
 汪铎	wpdla
 王珂	wpkevv
-王陵	wplgva
 汪强	wpqxa
 王婷	wptgva
 王绾	wpwfv
@@ -780,14 +764,13 @@ sort: original
 王小伟	wxwvii
 王玥波	wybvva
 王一博	wybvvu
-王艺迪	wydvii
 吴亦凡	wyfoou
 吴云飞	wyfova
 王宇航	wyhvou
 吴业坤	wykoi
 王媛可	wykvav
 王易木	wymvov
-王一梅	wymvvv
+王亚梅	wymvvv
 王一楠	wynvvv
 吴宇森	wysoo
 王子清	wzqvaa
@@ -851,7 +834,6 @@ sort: original
 依灵	yklgia
 忆莲	yklmoi
 友梨奈	ylnvuv
-于谦	ylqmvo
 柚木凉香	ymlxv
 杨俊	ypjwvi
 杨倩	ypqmvi
