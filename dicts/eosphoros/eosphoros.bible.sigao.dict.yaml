@@ -6,10 +6,10 @@
 # Selected source: 译名对照.tsv, 思高本 names used at least 3 times in the CUV text.
 # Codes are regenerated from the eosphoros single-character table.
 # Only codes unused by every other dictionary are taken; colliding rows are omitted.
-# Generated rows: 34
+# Generated rows: 33
 ---
 name: eosphoros.bible.sigao
-version: "2026-10-12"
+version: "2026-12-01"
 sort: original
 ...
 
@@ -39,7 +39,6 @@ sort: original
 厄里阿布	xlxbvi
 厄黎	xelkvu
 希农	xknyu
-曷黎	helkou
 步尼	bjnkia
 漆哈	qkhsa
 色辣黑	slhu

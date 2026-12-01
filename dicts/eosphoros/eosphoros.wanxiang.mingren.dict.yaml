@@ -2,16 +2,16 @@
 # encoding: utf-8
 #
 # Generated from amzxyz/rime-wanxiang-data; do not edit by hand.
-# Source commit: 04b2efa8968ae69e84f7373e7c06057a05c5d7ec
+# Source commit: 92b32292f36285a8ddf98efcfb8b371fddc0b225
 # Selected source: dicts/mingren.dict.yaml.
 # Pinyin weights are used only for filtering/order; codes are regenerated as eosphoros.
 # Curated local vocabulary takes precedence; colliding rows are omitted.
 # Accepted codes are protected while the lower-priority Rime-Ice fallback is rebuilt.
-# Source rows in category: 22125
-# Generated rows in category: 9291
+# Source rows in category: 22281
+# Generated rows in category: 9292
 ---
 name: eosphoros.wanxiang.mingren
-version: "2026-10-12"
+version: "2026-12-01"
 sort: original
 ...
 
@@ -1810,7 +1810,6 @@ sort: original
 飞鸟信	fnxau
 菲涅耳	fnxiav
 冯诺依曼	fnym
-冯诺伊曼	fnymo
 傅鹏博	fpbiu
 钟沛林	fplia
 范平明	fpmivo
@@ -5881,6 +5880,7 @@ sort: original
 裘锦秋	qjqviu
 朱瑞	qjrbuv
 朱然	qjrfu
+朱婷	qjtgua
 钱君陶	qjtiaa
 朱仝	qjtyui
 张佳玮	qjwaiv
@@ -6582,6 +6582,7 @@ sort: original
 苏兹贝格	szbg
 苏兹伯格	szbgi
 四祖道信	szdx
+苏姿丰	szfio
 松赞干布	szgb
 寺泽广高	szggv
 宋子侯	szhoa

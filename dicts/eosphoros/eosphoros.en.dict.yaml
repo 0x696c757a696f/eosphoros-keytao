@@ -2,18 +2,18 @@
 # encoding: utf-8
 #
 # Generated from iDvel/rime-ice; do not edit by hand.
-# Source commit: da1fbe602e38f26db846fa10120ee64c2b0324c0
+# Source commit: 927e1cf1d3eeb9bf4be85e3f684dba4dd485b6f6
 # Sources: en_dicts/en.dict.yaml, en_dicts/en_ext.dict.yaml
 # Codes are normalized to lowercase letters and prefixed with i.
 # Imported by the main eosphoros table; no auxiliary schema is needed.
-# Source rows: 23898
-# Generated rows: 23648
-# Deduplicated inside upstream: 248
+# Source rows: 23986
+# Generated rows: 23730
+# Deduplicated inside upstream: 247
 # Skipped unreachable rows: 0
-# Skipped local code collisions: 2
+# Skipped local code collisions: 9
 ---
 name: eosphoros.en
-version: "2026-10-12"
+version: "2026-12-01"
 sort: original
 ...
 
@@ -1286,6 +1286,7 @@ atom	iatom
 atomic	iatomic
 atoms	iatoms
 Atreyu	iatreyu
+atropine	iatropine
 attach	iattach
 attached	iattached
 attachment	iattachment
@@ -1626,6 +1627,7 @@ barker	ibarker
 barking	ibarking
 barley	ibarley
 barn	ibarn
+barnacle	ibarnacle
 Barnes	ibarnes
 Barnett	ibarnett
 barney	ibarney
@@ -2836,6 +2838,7 @@ carbs	icarbs
 carcass	icarcass
 carcinoma	icarcinoma
 card	icard
+cardamom	icardamom
 cardboard	icardboard
 cardiac	icardiac
 Cardiff	icardiff
@@ -3039,6 +3042,7 @@ cellphone	icellphone
 cells	icells
 cellular	icellular
 celluloid	icelluloid
+cellulose	icellulose
 Celtic	iceltic
 cement	icement
 cemeteries	icemeteries
@@ -3151,6 +3155,8 @@ characteristics	icharacteristics
 characterization	icharacterization
 characterize	icharacterize
 characterized	icharacterized
+characterizes	icharacterizes
+characterizing	icharacterizing
 characters	icharacters
 charcoal	icharcoal
 charge	icharge
@@ -3200,6 +3206,8 @@ cheap	icheap
 cheaper	icheaper
 cheapest	icheapest
 cheat	icheat
+cheated	icheated
+cheater	icheater
 cheating	icheating
 cheats	icheats
 check	icheck
@@ -3322,6 +3330,8 @@ choral	ichoral
 chord	ichord
 chords	ichords
 chore	ichore
+choreograph	ichoreograph
+choreography	ichoreography
 chores	ichores
 chorus	ichorus
 chose	ichose
@@ -3655,6 +3665,7 @@ coin	icoin
 coincide	icoincide
 coincidence	icoincidence
 coins	icoins
+coir	icoir
 coke	icoke
 col	icol
 cola	icola
@@ -4674,6 +4685,7 @@ cubes	icubes
 cubic	icubic
 cubs	icubs
 cucumber	icucumber
+cuddly	icuddly
 cue	icue
 cues	icues
 cuff	icuff
@@ -4692,6 +4704,7 @@ cum	icum
 Cumberland	icumberland
 Cumbria	icumbria
 cumfiesta	icumfiesta
+cumin	icumin
 cumming	icumming
 Cummings	icummings
 cumshot	icumshot
@@ -4762,6 +4775,7 @@ cutters	icutters
 cutting	icutting
 cuttlefish	icuttlefish
 cyan	icyan
+cyanide	icyanide
 cyber	icyber
 cyberpunk	icyberpunk
 cyberspace	icyberspace
@@ -5082,8 +5096,10 @@ delegates	idelegates
 delegation	idelegation
 delete	idelete
 deleted	ideleted
+deletes	ideletes
 deleting	ideleting
 deletion	ideletion
+deletions	ideletions
 Delhi	idelhi
 deliberate	ideliberate
 deliberately	ideliberately
@@ -5105,6 +5121,7 @@ Della	idella
 Delphi	idelphi
 Delphic	idelphic
 delta	idelta
+delusional	idelusional
 deluxe	ideluxe
 demand	idemand
 demanded	idemanded
@@ -5156,6 +5173,7 @@ Denny	idenny
 denote	idenote
 denoted	idenoted
 denotes	idenotes
+denoting	idenoting
 denounce	idenounce
 dense	idense
 densities	idensities
@@ -5315,6 +5333,7 @@ deter	ideter
 deteriorate	ideteriorate
 deterioration	ideterioration
 determinants	ideterminants
+determinate	ideterminate
 determination	idetermination
 determinations	ideterminations
 determine	idetermine
@@ -6338,7 +6357,11 @@ emirates	iemirates
 emission	iemission
 emissions	iemissions
 emit	iemit
+emits	iemits
+emittance	iemittance
+emitted	iemitted
 emitter	iemitter
+emitting	iemitting
 Emma	iemma
 Emmanuel	iemmanuel
 emo	iemo
@@ -6535,6 +6558,7 @@ entropy	ientropy
 entry	ientry
 enum	ienum
 enumeration	ienumeration
+enunciation	ienunciation
 env	ienv
 envelope	ienvelope
 envelopes	ienvelopes
@@ -6726,6 +6750,10 @@ everyone	ieveryone
 everything	ieverything
 everytime	ieverytime
 everywhere	ieverywhere
+evict	ievict
+evicted	ievicted
+evicting	ievicting
+evicts	ievicts
 evidence	ievidence
 evidenced	ievidenced
 evident	ievident
@@ -7803,6 +7831,7 @@ fries	ifries
 frieze	ifrieze
 fright	ifright
 frighten	ifrighten
+frightening	ifrightening
 frightful	ifrightful
 fringe	ifringe
 Fritz	ifritz
@@ -9273,6 +9302,7 @@ hurts	ihurts
 husband	ihusband
 husbands	ihusbands
 hush	ihush
+husk	ihusk
 huskies	ihuskies
 husky	ihusky
 Hussein	ihussein
@@ -9304,6 +9334,7 @@ hyphening	ihyphening
 hyphens	ihyphens
 hypnosis	ihypnosis
 hypocrisy	ihypocrisy
+hypocrite	ihypocrite
 hypotheses	ihypotheses
 hypothesis	ihypothesis
 hypothetical	ihypothetical
@@ -9898,6 +9929,7 @@ interceptive	iinterceptive
 interceptor	iinterceptor
 intercepts	iintercepts
 interchange	iinterchange
+intercom	iintercom
 interconnect	iinterconnect
 interconnection	iinterconnection
 intercontinental	iintercontinental
@@ -10023,6 +10055,7 @@ investments	iinvestments
 investor	iinvestor
 investors	iinvestors
 invidious	iinvidious
+invincible	iinvincible
 invisible	iinvisible
 invitation	iinvitation
 invitational	iinvitational
@@ -10865,7 +10898,6 @@ lend	ilend
 lender	ilender
 lenders	ilenders
 lending	ilending
-LendingTree	ilendingtree
 length	ilength
 lengthen	ilengthen
 lengths	ilengths
@@ -10883,7 +10915,6 @@ Leone	ileone
 leopard	ileopard
 Leroy	ileroy
 lesbian	ilesbian
-lesbianas	ilesbianas
 lesbians	ilesbians
 Lesbo	ilesbo
 Lesbos	ilesbos
@@ -11309,6 +11340,7 @@ Luke	iluke
 lullaby	ilullaby
 lulu	ilulu
 lumber	ilumber
+luminance	iluminance
 luminous	iluminous
 lump	ilump
 Luna	iluna
@@ -12132,7 +12164,7 @@ miser	imiser
 miserable	imiserable
 misery	imisery
 misfortune	imisfortune
-mishief	imishief
+mishap	imishap
 mislead	imislead
 misleading	imisleading
 misnomer	imisnomer
@@ -12478,6 +12510,7 @@ musicals	imusicals
 musician	imusician
 musicians	imusicians
 musings	imusings
+musk	imusk
 Muslim	imuslim
 Muslims	imuslims
 mussel	imussel
@@ -12702,10 +12735,12 @@ neu	ineu
 neural	ineural
 neurological	ineurological
 neurology	ineurology
+neuron	ineuron
 neurons	ineurons
 neuroscience	ineuroscience
 neuter	ineuter
 neutral	ineutral
+neutrino	ineutrino
 neutron	ineutron
 Nevada	inevada
 never	inever
@@ -12963,6 +12998,7 @@ nurture	inurture
 nut	inut
 nutlet	inutlet
 nutlets	inutlets
+nutmeg	inutmeg
 nutrient	inutrient
 nutrients	inutrients
 nutrition	inutrition
@@ -13405,6 +13441,7 @@ outs	iouts
 outset	ioutset
 outside	ioutside
 outskirts	ioutskirts
+outsole	ioutsole
 outsourcing	ioutsourcing
 outstanding	ioutstanding
 outward	ioutward
@@ -13620,11 +13657,14 @@ paragon	iparagon
 paragraph	iparagraph
 paragraphs	iparagraphs
 Paraguay	iparaguay
+parakeet	iparakeet
 paralegal	iparalegal
 parallel	iparallel
 paralyse	iparalyse
 paralyze	iparalyze
 param	iparam
+paramedic	iparamedic
+paramedics	iparamedics
 parameter	iparameter
 parameters	iparameters
 parametric	iparametric
@@ -13912,6 +13952,7 @@ periodicals	iperiodicals
 periods	iperiods
 peripheral	iperipheral
 peripherals	iperipherals
+periphery	iperiphery
 perish	iperish
 perk	iperk
 Perkins	iperkins
@@ -14597,6 +14638,8 @@ predominant	ipredominant
 predominantly	ipredominantly
 preedit	ipreedit
 preface	ipreface
+prefecture	iprefecture
+prefectures	iprefectures
 prefer	iprefer
 preferable	ipreferable
 preferably	ipreferably
@@ -14933,6 +14976,7 @@ prosperous	iprosperous
 prostate	iprostate
 prostitution	iprostitution
 prostores	iprostores
+protagonist	iprotagonist
 protect	iprotect
 protected	iprotected
 protecting	iprotecting
@@ -15996,6 +16040,7 @@ retort	iretort
 retractable	iretractable
 retreat	iretreat
 retreats	iretreats
+retribution	iretribution
 retried	iretried
 retries	iretries
 retrieval	iretrieval
@@ -16092,6 +16137,7 @@ rhodium	irhodium
 rhyme	irhyme
 rhymes	irhymes
 rhythm	irhythm
+rhythmical	irhythmical
 rhythms	irhythms
 rib	irib
 ribbon	iribbon
@@ -17817,6 +17863,7 @@ spectacular	ispectacular
 spectator	ispectator
 spectra	ispectra
 spectral	ispectral
+spectre	ispectre
 spectroscopy	ispectroscopy
 spectrum	ispectrum
 speculate	ispeculate
@@ -17897,6 +17944,8 @@ sponsoring	isponsoring
 sponsors	isponsors
 sponsorship	isponsorship
 spontaneous	ispontaneous
+spook	ispook
+spooky	ispooky
 spoon	ispoon
 spore	ispore
 sport	isport
@@ -17948,6 +17997,9 @@ square	isquare
 squared	isquared
 squares	isquares
 squash	isquash
+squashed	isquashed
+squashes	isquashes
+squashing	isquashing
 squeeze	isqueeze
 squeezed	isqueezed
 squeezes	isqueezes
@@ -18713,8 +18765,10 @@ swivel	iswivel
 sword	isword
 swords	iswords
 sworn	isworn
-Sybase	isybase
 Sydney	isydney
+syllabic	isyllabic
+syllable	isyllable
+syllables	isyllables
 syllabus	isyllabus
 Sylvia	isylvia
 symantec	isymantec
@@ -19762,6 +19816,8 @@ trudgers	itrudgers
 trudges	itrudges
 trudging	itrudging
 true	itrue
+truffle	itruffle
+truffles	itruffles
 truly	itruly
 Truman	itruman
 Trump	itrump
@@ -19871,7 +19927,14 @@ twinks	itwinks
 twins	itwins
 twist	itwist
 twisted	itwisted
-Twiztid	itwiztid
+twitch	itwitch
+twitched	itwitched
+twitches	itwitches
+twitching	itwitching
+twitter	itwitter
+twittered	itwittered
+twittering	itwittering
+twitters	itwitters
 two	itwo
 txt	itxt
 tycoon	itycoon
@@ -20069,10 +20132,12 @@ unsafe	iunsafe
 unsecured	iunsecured
 unseen	iunseen
 unselfish	iunselfish
+unsettling	iunsettling
 unsigned	iunsigned
 unsolicited	iunsolicited
 unspecified	iunspecified
 unstable	iunstable
+unstressed	iunstressed
 unsubscribe	iunsubscribe
 unsuccessful	iunsuccessful
 unsupported	iunsupported
@@ -20411,6 +20476,7 @@ victor	ivictor
 Victoria	ivictoria
 Victorian	ivictorian
 victories	ivictories
+victorious	ivictorious
 victory	ivictory
 Vida	ivida
 video	ivideo
@@ -21194,7 +21260,6 @@ Wyatt	iwyatt
 Wyndham	iwyndham
 Wyoming	iwyoming
 X-ray	ixray
-Xanax	ixanax
 Xavier	ixavier
 Xbox	ixbox
 XEmacs	ixemacs
@@ -21554,15 +21619,18 @@ China Central Television	ichinacentraltelevision
 GTA	igta
 Grand Theft Auto	igta
 Grand Theft Auto	igrandtheftauto
-GTAV	igtav
-Grand Theft Auto V	igtav
-Grand Theft Auto V	igrandtheftautov
-GTAVI	igtavi
-Grand Theft Auto VI	igtavi
-Grand Theft Auto VI	igrandtheftautovi
+GTA5	igta
+GTA Ⅴ	igta
+Grand Theft Auto Ⅴ	igta
+GTA6	igta
+GTA ⅤⅠ	igta
+Grand Theft Auto ⅤⅠ	igta
 LGBT	ilgbt
+LGBTQ	ilgbtq
 automated teller machine	iatm
 automated teller machine	iautomatedtellermachine
+ASN	iasn
+Autonomous System Number	iasn
 CentOS	icentos
 DataGrip	idatagrip
 AlphaGo	ialphago
@@ -21862,6 +21930,7 @@ ECharts	iecharts
 Apache ECharts	iecharts
 Apache ECharts	iapacheecharts
 CPython	icpython
+PyPI	ipypi
 OpenJDK	iopenjdk
 OCaml	iocaml
 Clojure	iclojure
@@ -22094,7 +22163,6 @@ Keyboard Maestro	ikeyboardmaestro
 Keycard	ikeycard
 KeyCue	ikeycue
 LaTeXian	ilatexian
-Launcher	ilauncher
 Little Snitch	ilittlesnitch
 Live Photos	ilivephotos
 LiveReload	ilivereload
@@ -22434,6 +22502,7 @@ Mac Studio	imacstudio
 Studio Display	istudiodisplay
 Studio Display XDR	istudiodisplayxdr
 Pro Display XDR	iprodisplayxdr
+PROLED XDR Display	iproledxdrdisplay
 OC	ioc
 Objective-C	ioc
 Objective-C	iobjectivec
@@ -22703,6 +22772,10 @@ Peace & Love	ipeacelove
 Liquid Crystal Display	ilcd
 Liquid Crystal Display	iliquidcrystaldisplay
 Liquid Glass	iliquidglass
+LED	iled
+Light-Emitting Diode	iled
+OLED	ioled
+Organic Light-Emitting Diode	ioled
 Emotional Damage	iemotionaldamage
 GitLab	igitlab
 GitLab Runner	igitlabrunner
@@ -22834,6 +22907,8 @@ Wii	iwii
 OriginOS	ioriginos
 iPad	iipad
 iPod	iipod
+HomeView	ihomeview
+Apple HomeView	iapplehomeview
 HomePod	ihomepod
 HomePod mini	ihomepodmini
 United Kingdom	iuk
@@ -23186,6 +23261,7 @@ shitwork	ishitwork
 W3C	iwc
 World Wide Web Consortium	iwc
 3D	id
+F1	if
 Loki	iloki
 dict	idict
 Hughie	ihughie
@@ -23473,6 +23549,10 @@ PyTorch	ipytorch
 DeepSeek	ideepseek
 Mercedes-Benz	imercedesbenz
 1Password	ipassword
+SHA-1	isha
+SHA-256	isha
+SHA-512	isha
+MD5	imd
 WD-40	iwd
 OpenStreetMap	iopenstreetmap
 OsmAnd	iosmand
@@ -23663,5 +23743,7 @@ GigaDevice	igigadevice
 GPT‑5.6 Sol	igptsol
 GPT-5.6 Terra	igptterra
 GPT-5.6 Luna	igptluna
+Kaspersky	ikaspersky
 Nust	inust
 MacPorts	imacports
+WorkBuddy	iworkbuddy

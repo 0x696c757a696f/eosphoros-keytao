@@ -2,12 +2,12 @@
 # encoding: utf-8
 #
 # Generated from amorphobia/rime-jiandao; do not edit by hand.
-# Source commit: 57d4e53d9b03adf2fa94eaa83d007f59c64e22cb
+# Source commit: 001cdabba07856edc8267cbe99f4894fb94dad94
 # Source file: dicts/01.danzi.txt
 # Header/concatenation behavior follows scripts/make_dicts.sh.
 ---
 name: eosphoros.danzi
-version: "2026-10-12"
+version: "2026-12-01"
 sort: original
 ...
 
@@ -25188,6 +25188,8 @@ sort: original
 隋	sbaivu
 祟	sbaivv
 滖	sbao
+𨿽	sbaoi
+𨿽	sbaoio
 澻	sbaou
 澻	sbaouv
 滖	sbaovi

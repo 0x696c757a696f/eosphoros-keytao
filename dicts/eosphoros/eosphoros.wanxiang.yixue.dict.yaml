@@ -2,16 +2,16 @@
 # encoding: utf-8
 #
 # Generated from amzxyz/rime-wanxiang-data; do not edit by hand.
-# Source commit: 04b2efa8968ae69e84f7373e7c06057a05c5d7ec
+# Source commit: 92b32292f36285a8ddf98efcfb8b371fddc0b225
 # Selected source: dicts/yixue.dict.yaml.
 # Pinyin weights are used only for filtering/order; codes are regenerated as eosphoros.
 # Curated local vocabulary takes precedence; colliding rows are omitted.
 # Accepted codes are protected while the lower-priority Rime-Ice fallback is rebuilt.
-# Source rows in category: 21408
-# Generated rows in category: 17652
+# Source rows in category: 21426
+# Generated rows in category: 17668
 ---
 name: eosphoros.wanxiang.yixue
-version: "2026-10-12"
+version: "2026-12-01"
 sort: original
 ...
 
@@ -2708,8 +2708,6 @@ sort: original
 神经重症协会	ejfho
 肾继发恶性肿瘤	ejfli
 舌继发恶性肿瘤	ejflu
-神经传导物	ejfwo
-神经传递物	ejfwoa
 上甲状旁腺	ejfxii
 神经重症学	ejfxoa
 室间隔肌部	ejgbo
@@ -2797,9 +2795,12 @@ sort: original
 肾激肽系统	ejtti
 肾静态显像	ejtxi
 神经外科医师	ejweo
+神经传达物质	ejwfoa
 视交叉疾患	ejwho
 视交叉上核	ejwhoo
 视交叉综合征	ejwq
+神经传递素	ejwsoa
+神经传导物	ejwwoa
 神经外科组	ejwzo
 渗出性视网膜病	ejxbaa
 神经纤维瘤病	ejxboa
@@ -5476,6 +5477,7 @@ sort: original
 骨开窗引流术	gkwe
 格库二氏征	gkxq
 肛括约肌裂伤	gkye
+肛括约肌撕裂伤	gkyeu
 过路白细胞	glbbvo
 肛瘘闭合术	glbe
 股淋巴结清扫术	glbeu
@@ -5526,6 +5528,8 @@ sort: original
 肛门病损切除术	gmbeuo
 巩膜板层移植术	gmbev
 巩膜病害切除术	gmbevu
+肛门闭锁会阴瘘	gmblu
+肛门闭锁尿道瘘	gmbluo
 骨膜剥离器	gmbq
 高密度脂蛋白	gmdbo
 巩膜电解放液术	gmdev
@@ -5561,18 +5565,23 @@ sort: original
 肝门静脉右支	gmjf
 肝门静脉左支	gmjfu
 肝门静脉右后支	gmjfuo
+肛门及外生殖器	gmjqu
 肝门静脉系	gmjxu
 巩膜角膜炎	gmjy
 巩膜结膜炎	gmjyv
 巩膜筋膜囊炎	gmjyvu
 肝门空肠吻合	gmkhu
+肛门括约肌失禁	gmkju
+肛门括约肌松驰	gmkwu
 肛门裂切除术	gmleuo
 巩膜冷冻术	gmlev
 巩膜瘘修补术	gmlevu
 肝门淋巴结核	gmlhuo
+肛门淋菌球感染	gmlru
 巩膜脉络膜炎	gmmy
 肛门内痔枯痔术	gmneuo
 肛门内括约肌	gmnj
+肛门内外括约肌	gmnju
 巩膜内静脉网	gmnwv
 根面平整术	gmpe
 肛门旁皮下脓肿	gmpfu
@@ -5624,6 +5633,7 @@ sort: original
 骨膜移植术	gmyeiu
 巩膜咬切术	gmyev
 巩膜移植术	gmyevu
+肛门衣原体感染	gmyr
 骨膜移植物	gmywiu
 过敏样反应	gmyyv
 巩膜棕黑层	gmzc
@@ -8990,6 +9000,7 @@ sort: original
 口腔表皮样囊肿	kqbfou
 空气半月征	kqbq
 空气灌肠复位术	kqgeo
+口腔关节病治疗	kqglou
 口腔关节病检查	kqgw
 口腔红斑病	kqhb
 口腔颌面部囊肿	kqhf
@@ -8997,11 +9008,13 @@ sort: original
 口腔黑斑症	kqhq
 口腔厚上症	kqhqo
 口腔和牙齿	kqhw
+口腔颌面解剖学	kqhx
 口腔检查包	kqjbo
 口腔成形手术	kqjeou
 口腔检查盘	kqjp
 口腔技工学	kqjxou
 口腔开放性伤口	kqkk
+口腔麻醉注射器	kqmq
 口腔黏膜病	kqnbou
 昆琼尼斯二氏病	kqnbov
 口腔内活检术	kqne
@@ -9015,12 +9028,15 @@ sort: original
 口腔黏膜癌	kqnx
 口腔皮样囊肿	kqpf
 口腔正颌手术	kqqeou
+口腔正畸点焊机	kqqjo
 空气注入腹膜腔	kqqq
+口腔体腔摄影机	kqtj
 口前庭恶性肿瘤	kqtlo
 口腔创伤手术	kqweou
 克恰二氏病	kqxb
 扩张型心肌病	kqxbi
 昆琼二氏病	kqxbo
+口腔线一次成像	kqxxou
 口腔异物取出术	kqyeou
 口腔有异味	kqyw
 寇热伴有肺炎	krby

@@ -2,16 +2,16 @@
 # encoding: utf-8
 #
 # Generated from amzxyz/rime-wanxiang-data; do not edit by hand.
-# Source commit: 04b2efa8968ae69e84f7373e7c06057a05c5d7ec
+# Source commit: 92b32292f36285a8ddf98efcfb8b371fddc0b225
 # Selected source: dicts/wuzhong.dict.yaml.
 # Pinyin weights are used only for filtering/order; codes are regenerated as eosphoros.
 # Curated local vocabulary takes precedence; colliding rows are omitted.
 # Accepted codes are protected while the lower-priority Rime-Ice fallback is rebuilt.
-# Source rows in category: 66333
-# Generated rows in category: 3303
+# Source rows in category: 66321
+# Generated rows in category: 3273
 ---
 name: eosphoros.wanxiang.wuzhong
-version: "2026-10-12"
+version: "2026-12-01"
 sort: original
 ...
 
@@ -178,7 +178,6 @@ sort: original
 百娆灰蝶	brhdv
 扁穗草	bsco
 波斯顿梗	bsdgav
-八色鸫	bsduuv
 变色树蜥	bsexo
 变色沙蜥	bsexou
 板鳃类	bslvuo
@@ -200,7 +199,6 @@ sort: original
 白翅冠雉	bwgfuu
 毕赤酵母	bwjmvv
 扁尾陆龟	bwlgoa
-捕虫笼	bwliiu
 斑翅鹩鹛	bwlmv
 波纹龙虾	bwlxa
 白翅鸣鹃	bwmjuu
@@ -290,7 +288,6 @@ sort: original
 锉甲鲶	cjnii
 侧金盏花	cjqhi
 层孔菌	ckjaa
-刺蛾	ckxev
 刺尻鱼	ckyv
 刺鳞草	clcvu
 丛林巨蟒	cljmiv
@@ -432,7 +429,6 @@ sort: original
 短桨蟹	djxuou
 大金银花	djyhvi
 杜鹃亚组	djyzvo
-笛鲷	dkdcu
 顶孔沙钱	dkeqv
 豆蔻花	dkhvii
 豆科绿肥	dklfvu
@@ -980,7 +976,6 @@ sort: original
 高原山鹑	gyejov
 光叶石楠	gyenio
 高原鼢鼠	gyfeo
-冠鱼狗	gygouu
 光叶珙桐	gygti
 革叶华蟹甲	gyhjvo
 革叶车前	gyjqv
@@ -1007,7 +1002,6 @@ sort: original
 湖北贝母	hbbmai
 黄杯杜鹃	hbdjvv
 黄病毒科	hbdkvo
-灰背鸫	hbdviv
 河北对虾	hbdxa
 湖北石楠	hbena
 红苞凤梨	hbfla
@@ -1092,7 +1086,6 @@ sort: original
 海福特	hftaou
 黄肥尾蝎	hfwxv
 红凤仙花	hfxhau
-黑浮鸥	hfxiav
 海州香薷	hfxra
 黄枝油杉	hfyevv
 红腹咬鹃	hfyja
@@ -1198,7 +1191,6 @@ sort: original
 荒漠麻蜥	hmmx
 红马蹄莲	hmtl
 海马齿	hmwaa
-海毛虫	hmwau
 黑眉苇莺	hmwyi
 黄焖鱼	hmyvou
 褐毛紫菀	hmzw
@@ -1232,7 +1224,6 @@ sort: original
 黑丘龙	hqliu
 喉鳍鲶	hqnou
 黑鳍鳈	hqqiuu
-海蚯蚓	hqyai
 颌针鱼	hqyii
 花绒寄甲	hrjji
 红丝姜花	hsjh
@@ -1243,7 +1234,6 @@ sort: original
 黄素馨	hsxvvv
 红三叶草	hsyc
 后鳃亚纲	hsyg
-黄颡鱼	hsyva
 海松子	hszav
 胡荽子	hszui
 猴头杜鹃	htdju
@@ -1254,7 +1244,6 @@ sort: original
 虎头海雕	hthdio
 黑头角雉	htjfio
 褐头鹪莺	htjy
-环口	htkdvo
 海兔螺	htlau
 灰头绿鸠	htljvo
 灰头椋鸟	htln
@@ -1277,7 +1266,6 @@ sort: original
 红尾水鸲	hweqa
 虎纹鲨鱼	hweyi
 红尾歌鸲	hwgqa
-黄尾鲴	hwgva
 环尾狐猴	hwhhva
 胡兀鹫	hwjuv
 红翅绿鸠	hwljau
@@ -1373,7 +1361,6 @@ sort: original
 黄嘴喜鹊	hzxqv
 华子鱼	hzyia
 灰鬃野猪	hzyqv
-胡子鱼	hzyuau
 红嘴子	hzzao
 貉藻	hzzzu
 长柄垫柳	jbdluv
@@ -1431,7 +1418,6 @@ sort: original
 节骨草	jgciii
 鸡冠刺桐	jgcta
 鸡骨常山	jgjeai
-菌根菌	jgjivi
 角果碱蓬	jgjpu
 肠杆菌素	jgjsuv
 金刚口龙	jgkli
@@ -1506,13 +1492,11 @@ sort: original
 蕨类植物	jlfwi
 巨鹱	jlhjv
 假冷蕨	jljioi
-常绿林	jlliav
 甲龙类	jllivo
 棘龙类	jllvvo
 尖连蕊茶	jlrw
 假楼梯草	jltciv
 车轮虫病	jlwbv
-车轮虫	jlwvvi
 巨犀	jlxkva
 锯鳐	jlyzi
 尖毛草	jmciu
@@ -1632,7 +1616,6 @@ sort: original
 卷羽鹈鹕	jytho
 金叶垂榆	jywy
 江油鱼	jyyaau
-金叶榆	jyyiov
 矩圆叶柃	jyylui
 将鱿鱼	jyyou
 精子鞭毛	jzbmo
@@ -1647,7 +1630,6 @@ sort: original
 甲藻门	jzmiio
 长嘴泥鳅	jznqu
 潮蛛	jzqjai
-蛏子王	jzwiav
 酒糟鱼	jzyaou
 金鳟鱼	jzyiuu
 金樽鱼	jzyivu
@@ -1775,7 +1757,6 @@ sort: original
 瘰鳞蛇	lleoui
 琉璃繁缕	llflv
 琉璃灰蝶	llhdv
-裸鳃	llsho
 瘤粒条鳅	lltqo
 零陵香豆	llxdv
 蓝绿藻类	llzlia
@@ -2105,6 +2086,7 @@ sort: original
 拟棘鲆	njpivu
 酿酒葡萄	njpt
 南极燕鸥	njyxuv
+泥蒿	nkhzai
 拟鳞毛蕨	nlmji
 拟丽鱼	nlyivu
 南丽鱼	nlyuvu
@@ -2389,7 +2371,6 @@ sort: original
 萨氏巨蜥	sejxi
 赛氏篱莺	sely
 三趾翠鸟	sfcn
-丝状菌	sfjaoi
 四爪陆龟	sflgiu
 四指马鲅	sfmbi
 丝状真菌	sfqja
@@ -2591,7 +2572,6 @@ sort: original
 垂枝藓	wfxuvi
 垂枝樱花	wfyhu
 苇状羊茅	wfym
-赤腹鹰	wfyvuo
 无根草	wgcvvi
 弯果杜鹃	wgdjo
 维管束鞘	wgeq
@@ -2630,7 +2610,6 @@ sort: original
 驰龙类	wllavo
 瓦勒迈杉	wlmev
 赤练王蛇	wlwev
-吹绵蚧	wmjoai
 威玛猎犬	wmlqv
 赤目螳螂	wmtl
 纹鼠	wnejau
@@ -2642,7 +2621,6 @@ sort: original
 洼皮冬青	wpdq
 赤皮青冈	wpqgv
 芜青甘蓝	wqgli
-叉柱花	wqhavi
 网球花胺	wqhx
 无柱兰	wqlvvo
 无针乌贼	wqwz
@@ -2719,7 +2697,6 @@ sort: original
 矮丛蓝莓	xclmui
 肖峭	xcqcii
 细刺鱼	xcyavu
-昂刺鱼	xcyov
 奥登堡马	xdbmua
 鸥蛤	xdhsvi
 鲜地黄	xdhuvv
@@ -2972,7 +2949,6 @@ sort: original
 欧亚河狸	xyhlvv
 小萤火虫	xyhwi
 小眼镜蛇	xyjeii
-小鱼苗	xymiu
 小油鲶	xyniau
 鲜鱿鱼	xyyuu
 细蝇子草	xyzc
@@ -3201,21 +3177,15 @@ sort: original
 夜香牛	yxnouu
 叶仙人掌	yxrqo
 翼形亚纲	yxyg
-银杏叶黄	yxyhi
-银杏叶子	yxyzi
 鱼腥藻	yxzuui
 羽衣草	yycaoi
 药用大黄	yydhi
 延药睡莲	yyelu
-厌氧生物	yyewvu
-厌氧杆菌	yygjv
-异养菌	yyjaoi
 有益菌种	yyjfv
 有益菌群	yyjqvo
 岩原鲤	yylivu
 油用牡丹	yymdau
 一叶萩碱	yyqjvo
-厌氧真菌	yyqjvu
 衣原体病	yytbo
 叶用甜菜	yytco
 异育银鲫	yyyja
