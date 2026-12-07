@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "updated": "2026-09-23",
+  "updated": "2026-12-07",
   "repository": "https://github.com/hugh7007/xmjd6-rere.git",
   "ref": "refs/heads/xmjd6",
-  "reviewed_commit": "2c2842441fd190f855d87780edf08d335c386ba2",
-  "review_base": "39717e178bd1ad6e49f6cb8b24e2e1a39a7f4710",
+  "reviewed_commit": "f912466fc9c2c44c16e3a6789ae86c2261a54ab9",
+  "review_base": "2c2842441fd190f855d87780edf08d335c386ba2",
   "review": {
     "date_and_time": "retains local non-padded Chinese month/day and richer eo candidates; adapts the upstream ancient-time candidate for eo",
     "dictionary_policy": "selective fixed terms only; never replace local cizu or fjcy wholesale",
@@ -24,6 +24,6 @@
     "jieqi_countdown": "not integrated because the local astronomical implementation is more accurate than fixed average dates",
     "anniversary_countdown": "not integrated because the legacy translator and schema paths no longer exist locally",
     "emoji_policy": "retain the local namespaced OpenCC and Rime-Ice emoji pipeline",
-    "latest_review": "Reviewed through 2c28424: ported upstream daily and yearly jieqi calculation caches; kept local O/GBK key behavior and local dictionary pipeline. Skipped bulk cizu/fjcy reordering, personal words, help/statistics UI, unrelated emoji phrase shards, and upstream-only schema/CI changes."
+    "latest_review": "Reviewed 2c28424..f912466: nothing ported. New upstream cizu/fjcy words reach eosphoros.rere.* through the weekly dictionary sync (free codes only); upstream code reshuffles, wxw personal codes, candidate_order/same_code_short_first, emoji phrase shards, Lua refactor (dict_search/dynamic_phrase/candidate_order/topup), schema label toggles, wanne removal and CI/release changes target the upstream xmjd6 layout and have no local counterpart. The .ocd2 eol fix does not apply because no .ocd2 is tracked locally."
   }
 }

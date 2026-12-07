@@ -34,7 +34,7 @@
 - 思高圣经学会及其网上圣经：核对天主教圣经书卷、人名、地名和固定译语。
   公开阅读不代表经文可自由再分发，本项目不复制经文正文。
   http://www.sbofmhk.org/
-  http://www.sbofmhk.org/body/cpray/cpray.html
+  http://www.sbofmhk.org/pub/body/cpray/c2_obob/index.html
 - 香港教区礼仪委员会：核对弥撒、圣事礼典、日课、礼仪年、圣仪和教区礼仪
   实务中的华语通行名称。
   http://catholic-dlc.org.hk/
@@ -76,7 +76,7 @@
   https://bookofconcord.org/
   https://www.lcms.org/about/beliefs/lutheran-confessions
   https://www.opc.org/GA/republication.html
-  https://www.anglicancommunion.org/media/100850/ridley_cambridge_covenant_english.pdf
+  https://www.anglicancommunion.org/resource/the-anglican-communion-covenant-2/
   https://www.umc.org/en/content/distinctive-wesleyan-emphases
 - Global Anabaptist Mennonite Encyclopedia Online（GAMEO）：有编审制度的开放
   在线百科，用于再洗礼派、门诺会、阿米什和相关人物、会议、信条与机构名称。
@@ -107,7 +107,7 @@
   https://www.unitasfratrum.org/
 - University of Manchester Christian Brethren Collections：弟兄会史专业馆藏，
   用于核对普利茅斯弟兄会、开放弟兄会、闭关弟兄会和达秘等历史名称。
-  https://www.library.manchester.ac.uk/rylands/special-collections/subject-areas/religion-and-theology/christian-brethren-collections/
+  https://www.library.manchester.ac.uk/rylands/special-collections/subject-areas/christian-brethren-collections/
 - 香港及澳门救世军官方网站：核对救世军作为国际基督教教会所使用的大将、
   军官、军兵、部队及创办人等正式华语名称；网页正文不得转载。
   https://salvationarmy.org.hk/
