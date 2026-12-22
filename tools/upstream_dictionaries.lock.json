@@ -69,7 +69,7 @@
       "rows": 36294
     },
     "dicts/eosphoros/eosphoros.ice.dict.yaml": {
-      "sha256": "09e8ad57ae7ad486e4c72d95c5f60f771fa7ff7167037fb84a37635448260424",
+      "sha256": "4924ebf0e804f0b0ca9848abb966f001375062938a105ca23b6e661dae14affc",
       "rows": 355183
     },
     "dicts/eosphoros/eosphoros.en.dict.yaml": {
@@ -154,8 +154,8 @@
     "bible_skipped_rare_sigao": 1417,
     "bible_source_cuv": 2676,
     "bible_source_sigao": 2609,
-    "combined_collision_rows": 48970,
-    "combined_rows": 1135292,
+    "combined_collision_rows": 48969,
+    "combined_rows": 1135291,
     "deduplicated_local": 282432,
     "deduplicated_upstream": 2612,
     "emoji_deduplicated_local": 2340,
@@ -172,8 +172,8 @@
     "generated_medicine_names": 1053,
     "generated_rows": 355183,
     "ice_collision_rows": 2062,
-    "local_collision_rows": 33650,
-    "local_rows": 780109,
+    "local_collision_rows": 33649,
+    "local_rows": 780108,
     "recognized_medicine_names": 1626,
     "skipped_candidate_cap": 3,
     "skipped_collision_budget": 128056,
