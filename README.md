@@ -518,6 +518,7 @@
 | Android Fcitx5 | 三个主题格式 2.1 的 ZIP | 解开外层包，逐个导入里面的 ZIP |
 | Android 小小输入法 | 晨星·黎明／夜色，以官方 Android 键盘为底 | 在皮肤设置里直接选 |
 | Linux Fcitx5 | 晨星日间／夜间／极简主题和其他桌面配色 | 把 `themes/` 解压到 `~/.local/share/fcitx5/themes/`，再选主题 |
+| Windows Fcitx5 Next | “晨星”（浅色用黎明、深色用夜色）和“晨星·极简”两份 `theme.toml` | 把仓库里 `fcitx5/windows-next/themes/` 下的 `eosphoros`、`eosphoros-mono` 两个文件夹复制到 Fcitx5 for Windows Next 数据目录的 `themes/` 里，再到设置里选主题 |
 
 > [!NOTE]
 > `Hamster.yaml` 只管元书和仓输入法里自造词文件的同步规则，不是皮肤。元书的 `.cskin`、仓的 `.hskin` 和同文的主题 YAML 互不兼容，改扩展名也没用。
