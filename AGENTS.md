@@ -53,7 +53,8 @@
 
 ### 3.3 安全和健壮性
 
-- 不使用 `os.execute`、`io.popen`、`os.exit`、`dofile`、`loadfile`、`package.loadlib`。
+- 不使用 `os.execute`、`io.popen`、`os.exit`、`loadfile`、`package.loadlib`。
+- `dofile` 只允许 `eosphoros_opencc_data.lua` 用来加载 `opencc/eosphoros/` 里随方案发布的数据表，路径不能来自输入。
 - `load` 只允许出现在计算器里，并且必须同时满足：文本模式、独立的沙盒环境、
   指令数预算（`run_with_budget`）、不允许构造字符串、结果长度有上限。
 - 用户输入当数据处理，不拼进模式串、路径和代码。要当模式用时先转义。

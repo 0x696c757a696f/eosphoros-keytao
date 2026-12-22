@@ -2290,8 +2290,8 @@ columns:
             "os.execute": r"\bos\.execute\b",
             "io.popen": r"\bio\.popen\b",
             "os.exit": r"\bos\.exit\b",
-            "dofile": r"\bdofile\s*\(",
-            "loadfile": r"\bloadfile\s*\(",
+            "dofile": r"\bdofile\b",
+            "loadfile": r"\bloadfile\b",
             "package.loadlib": r"\bpackage\.loadlib\b",
             "load": r"(?<![\w.:])load(?:string)?\s*\(",
             "debug.sethook": r"\bdebug\.sethook\b|\bsethook\s*\(",
@@ -2302,6 +2302,8 @@ columns:
             "eosphoros_calculator_core.lua": {"load", "debug.sethook"},
             # A local function named load that reads the statistics file.
             "typing_stats.lua": {"load"},
+            # Loads the bundled OpenCC and emoji tables from opencc/eosphoros.
+            "eosphoros_opencc_data.lua": {"dofile"},
         }
         for path in sorted((root / "lua").rglob("*.lua")):
             code = "\n".join(
@@ -2329,7 +2331,8 @@ columns:
 
         known = set(
             """
-            _G _VERSION assert collectgarbage error getmetatable ipairs load
+            _G _VERSION assert collectgarbage dofile error getmetatable ipairs
+            load
             loadstring next pairs pcall print rawequal rawget rawlen rawset
             require select setfenv setmetatable tonumber tostring type unpack
             xpcall coroutine debug io math os package string table utf8 jit
