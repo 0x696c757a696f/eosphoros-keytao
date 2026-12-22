@@ -2234,6 +2234,9 @@ columns:
         )
         self.assertIn("run-install: true", setup_action)
         self.assertIn("cache-write: ${{ inputs.cache-write }}", setup_action)
+        self.assertIn("continue-on-error: true", setup_action)
+        self.assertIn("if: steps.pixi.outcome == 'failure'", setup_action)
+        self.assertIn("pixi install --locked", setup_action)
         publisher = (root / "tools/publish_automation_pr.ps1").read_text(encoding="utf-8")
         self.assertIn('$AutoMerge -eq "false"', publisher)
         for name, branch in (

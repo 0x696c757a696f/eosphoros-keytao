@@ -9,10 +9,16 @@ import json
 import os
 import shutil
 import stat
+import sys
 import tempfile
 import urllib.request
 import zipfile
 from pathlib import Path, PurePosixPath
+
+if __package__ in (None, ""):
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+
+from tools.upstream_sources import github_api_headers, read_url
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -69,15 +75,9 @@ def extract_opencc_archive(archive: Path, destination: Path) -> int:
 def download(url: str, destination: Path) -> None:
     headers = {"User-Agent": "eosphoros-release-builder"}
     if url.startswith("https://api.github.com/"):
-        headers.update(
-            {
-                "Accept": "application/octet-stream",
-                "X-GitHub-Api-Version": "2022-11-28",
-            }
-        )
+        headers = github_api_headers(accept="application/octet-stream")
     request = urllib.request.Request(url, headers=headers)
-    with urllib.request.urlopen(request, timeout=60) as response, destination.open("wb") as output:
-        shutil.copyfileobj(response, output)
+    destination.write_bytes(read_url(request, timeout=60))
 
 
 def load_lock(path: Path = DEFAULT_LOCK) -> tuple[str, str]:
