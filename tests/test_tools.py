@@ -574,7 +574,7 @@ class RepositoryValidationTests(unittest.TestCase):
                                 )
                                 expected_foregrounds = (
                                     {
-                                        "light": {"172033", "66738A", "C68A2C"},
+                                        "light": {"172033", "596579", "C68A2C"},
                                         "dark": {"F5F0E3", "AAB7CF", "E4B34B", "101522"},
                                     }
                                     if skin_root == "eosphoros"
@@ -2209,6 +2209,43 @@ columns:
         self.assertIn("tools/update_opencc_lock.py --write", opencc_sync)
         self.assertIn("tools/fetch_opencc.py", opencc_sync)
         self.assertIn("./tools/publish_automation_pr.ps1", opencc_sync)
+
+    def test_eosphoros_desktop_themes_keep_secondary_text_readable(self) -> None:
+        root = Path(__file__).resolve().parents[1]
+
+        def luminance(value: int) -> float:
+            channels = (value & 0xFF, (value >> 8) & 0xFF, (value >> 16) & 0xFF)
+            linear = [
+                c / 255 / 12.92
+                if c / 255 <= 0.03928
+                else ((c / 255 + 0.055) / 1.055) ** 2.4
+                for c in channels
+            ]
+            return 0.2126 * linear[0] + 0.7152 * linear[1] + 0.0722 * linear[2]
+
+        def contrast(foreground: int, background: int) -> float:
+            high, low = sorted(
+                (luminance(foreground), luminance(background)), reverse=True
+            )
+            return (high + 0.05) / (low + 0.05)
+
+        pairs = (
+            ("comment_text_color", "candidate_back_color"),
+            ("label_color", "candidate_back_color"),
+            ("hilited_comment_text_color", "hilited_candidate_back_color"),
+            ("hilited_label_color", "hilited_candidate_back_color"),
+        )
+        for name in ("weasel.yaml", "squirrel.yaml", "rabbit_themes.yaml"):
+            schemes = yaml.safe_load((root / name).read_text(encoding="utf-8"))[
+                "preset_color_schemes"
+            ]
+            for scheme_id in ("EosphorosLight", "EosphorosDark", "EosphorosMono"):
+                scheme = schemes[scheme_id]
+                for foreground, background in pairs:
+                    with self.subTest(file=name, scheme=scheme_id, color=foreground):
+                        self.assertGreaterEqual(
+                            contrast(scheme[foreground], scheme[background]), 4.5
+                        )
 
     def test_heavy_automation_reuses_pixi_without_pip_bootstrap(self) -> None:
         root = Path(__file__).resolve().parents[1]

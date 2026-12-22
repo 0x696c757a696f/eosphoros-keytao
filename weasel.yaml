@@ -113,9 +113,9 @@ preset_color_schemes:
     hilited_candidate_text_color: 0xedf9ff
     hilited_candidate_back_color: 0x1a1d1e
     hilited_candidate_shadow_color: 0x22000000
-    comment_text_color: 0x6a747b
+    comment_text_color: 0x5d666c
     hilited_comment_text_color: 0x9fc8d9
-    label_color: 0x86929a
+    label_color: 0x677076
     hilited_label_color: 0x6ac9f0
 
   EosphorosDark:
@@ -137,7 +137,7 @@ preset_color_schemes:
     comment_text_color: 0x97a0a7
     hilited_comment_text_color: 0x50656f
     label_color: 0x7c858b
-    hilited_label_color: 0x1d769c
+    hilited_label_color: 0x196586
 
   EosphorosMono:
     name: "晨星·极简／Eosphoros Mono"
