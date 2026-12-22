@@ -241,6 +241,78 @@ HorizontalDividerWidth=1
 """
 
 
+WINDOWS_NEXT_COLOR_KEYS = (
+    ("background", "background"),
+    ("border", "border"),
+    ("candidate_text", "text"),
+    ("label_text", "label"),
+    ("comment_text", "comment"),
+    ("selected_background", "highlight_background"),
+    ("selected_candidate_text", "highlight_text"),
+    ("selected_label_text", "highlight_label"),
+    ("selected_comment_text", "highlight_comment"),
+    ("preedit_text", "preedit"),
+)
+
+
+def inverted(c: dict[str, str]) -> dict[str, str]:
+    """Swap the normal and highlighted pairs to get a dark twin of a flat palette."""
+    return {
+        **c,
+        "background": c["highlight_background"],
+        "border": c["highlight_text"],
+        "text": c["highlight_text"],
+        "preedit": c["highlight_text"],
+        "label": c["highlight_label"],
+        "comment": c["highlight_comment"],
+        "highlight_background": c["background"],
+        "highlight_text": c["text"],
+        "highlight_label": c["label"],
+        "highlight_comment": c["comment"],
+    }
+
+
+def windows_next_colors(mode: str, c: dict[str, str]) -> str:
+    lines = [f"[{mode}.candidate.colors]"]
+    lines.extend(f'{key} = "{c[source]}"' for key, source in WINDOWS_NEXT_COLOR_KEYS)
+    return "\n".join(lines)
+
+
+def windows_next_theme(
+    theme_id: str,
+    name: str,
+    description: str,
+    light: dict[str, str],
+    dark: dict[str, str],
+) -> str:
+    return f"""format_version = 1
+
+[theme]
+id = "{theme_id}"
+name = "{name}"
+version = "1.0.0"
+license = "GPL-3.0-or-later"
+description = "{description}"
+homepage = "https://github.com/0x696c757a696f/eosphoros-keytao"
+
+[common.candidate]
+opacity = 1.0
+
+[common.candidate.geometry]
+corner_radius_dip = 8.0
+border_width_dip = 1.0
+
+[common.candidate.label]
+visible = true
+style = "plain"
+font_scale = 0.85
+
+{windows_next_colors("light", light)}
+
+{windows_next_colors("dark", dark)}
+"""
+
+
 def write_tree(destination: Path) -> None:
     schemes = desktop_schemes()
     linux_root = destination / "linux" / "themes"
@@ -268,6 +340,31 @@ def write_tree(destination: Path) -> None:
         encoding="utf-8",
         newline="\n",
     )
+    windows_next_root = destination / "windows-next" / "themes"
+    mono = by_id["EosphorosMono"]["colors"]
+    for theme_id, name, description, light, dark in (
+        (
+            "eosphoros",
+            "晨星",
+            "Dawn in light mode and Night in dark mode",
+            by_id["EosphorosLight"]["colors"],
+            by_id["EosphorosDark"]["colors"],
+        ),
+        (
+            "eosphoros-mono",
+            "晨星·极简",
+            "Black and white with no accent color",
+            mono,
+            inverted(mono),
+        ),
+    ):
+        theme_dir = windows_next_root / theme_id
+        theme_dir.mkdir(parents=True)
+        (theme_dir / "theme.toml").write_text(
+            windows_next_theme(theme_id, name, description, light, dark),
+            encoding="utf-8",
+            newline="\n",
+        )
     manifest = {
         "generated": (ROOT / "VERSION").read_text(encoding="utf-8").strip(),
         "desktop_precedence": ["squirrel", "weasel"],

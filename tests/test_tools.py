@@ -2378,6 +2378,68 @@ columns:
                         contrast(theme[foreground], theme[background]), 4.5
                     )
 
+    def test_fcitx5_windows_next_themes_follow_the_shared_palette(self) -> None:
+        import tomllib
+
+        root = Path(__file__).resolve().parents[1]
+        themes = yaml.safe_load(
+            (root / "mobile_themes" / "palettes.yaml").read_text(encoding="utf-8")
+        )["themes"]
+        theme_root = root / "fcitx5" / "windows-next" / "themes"
+        self.assertEqual(
+            {path.name for path in theme_root.iterdir()},
+            {"eosphoros", "eosphoros-mono"},
+        )
+        color_keys = {
+            "background",
+            "border",
+            "candidate_text",
+            "label_text",
+            "comment_text",
+            "selected_background",
+            "selected_candidate_text",
+            "selected_label_text",
+            "selected_comment_text",
+            "preedit_text",
+        }
+        for theme_id in ("eosphoros", "eosphoros-mono"):
+            document = tomllib.loads(
+                (theme_root / theme_id / "theme.toml").read_text(encoding="utf-8")
+            )
+            self.assertEqual(document["format_version"], 1)
+            self.assertEqual(document["theme"]["id"], theme_id)
+            self.assertEqual(
+                set(document["common"]["candidate"]),
+                {"opacity", "geometry", "label"},
+            )
+            self.assertNotIn("fonts", document["common"])
+            for mode in ("light", "dark"):
+                colors = document[mode]["candidate"]["colors"]
+                self.assertEqual(set(colors), color_keys, (theme_id, mode))
+                for value in colors.values():
+                    self.assertRegex(value, r"^#[0-9A-F]{6}FF$")
+
+        document = tomllib.loads(
+            (theme_root / "eosphoros" / "theme.toml").read_text(encoding="utf-8")
+        )
+        roles = {
+            "background": "background",
+            "border": "divider",
+            "candidate_text": "text",
+            "label_text": "secondary",
+            "comment_text": "secondary",
+            "selected_background": "accent",
+            "selected_candidate_text": "accent_text",
+            "selected_label_text": "accent_text",
+            "selected_comment_text": "accent_text",
+            "preedit_text": "text",
+        }
+        for mode, palette_id in (("light", "dawn"), ("dark", "night")):
+            colors = document[mode]["candidate"]["colors"]
+            for key, role in roles.items():
+                with self.subTest(mode=mode, key=key):
+                    self.assertEqual(colors[key], themes[palette_id][role] + "FF")
+
     def test_custom_patch_index_comments_match_the_schema(self) -> None:
         root = Path(__file__).resolve().parents[1]
         schema = yaml.safe_load(
