@@ -149,7 +149,7 @@ python tools/build_plum_recipes.py --write
 - 皮肤里的按键可以打开链接，其中一些会带上剪贴板内容。允许的去向全部列在 `IOS_SKIN_URL_DESTINATIONS`，
   新增去向必须改这张表并说明用途。皮肤包内的路径不能是绝对路径或包含 `..`。
 - 元书模板有新版本时 `check-reference-upstreams.yml` 会开 Issue。皮肤带有按键动作，所以由人审过再更新，不自动合并。
-- 全平台共用一套色板，写在 `mobile_themes/palettes.yaml`（黎明、夜色、极简）。小狼毫、鼠须管、玉兔毫、fcitx5（含 Fcitx5 for Windows Next 的 `theme.toml`）、同文、
+- 全平台共用一套色板，写在 `mobile_themes/palettes.yaml`（黎明、夜色、极简）。小狼毫、鼠须管、玉兔毫、fcitx5、同文、
   fcitx5-android、小小输入法桌面和安卓、元书、仓的晨星皮肤都从这里取色。要调颜色先改色板，再同步各平台文件并重新生成，
   不在单个平台里另起颜色。浅色背景上当文字用的强调色取 `accent_strong`。小小桌面的“石墨”是额外的高对比皮肤，不在色板内。
 - 各套皮肤的文字、副文字、强调色和所在背景的对比度不低于 4.5:1，按下、选中等状态也算。
