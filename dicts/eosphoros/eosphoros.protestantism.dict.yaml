@@ -115,6 +115,7 @@ columns:
 成圣恩典	jexdva
 完全成圣	wqje
 基督徒完全	jdtq
+圣洁运动	ejydaa
 圣洁派	ejpaaa
 信徒受洗	xtexi
 全身浸礼	qejliu
@@ -128,6 +129,7 @@ columns:
 阿苏撒街复兴	xssx
 四重福音	swfyi
 全备福音	qbfyiu
+古典五旬节派	gdwpui
 灵恩运动	lxydai
 第三波运动	dsbdu
 四方福音教会	sffhi
@@ -162,6 +164,7 @@ columns:
 低教会派	djhpi
 理查德·胡克	lfdkv
 浸信宗	jxzai
+浸礼宗	jlzaoo
 浸信会世界联盟	jxhma
 浸信会信仰与信息	jxhxai
 信而受浸	xxejiv
@@ -219,6 +222,7 @@ columns:
 美北浸礼会	mbjho
 巴色会	bshau
 礼贤会	lxhoii
+崇真会	wqhiui
 中国内地会	fgnhii
 合一纲领	hygli
 贵格会年会	gghhi
@@ -427,10 +431,14 @@ columns:
 六十六卷圣经	leljo
 
 # -------------------- 新教：《和合本》人名、地名与固定译语 --------------------
+便雅悯	bymivo
+米利暗	mlxou
 底波拉	dbloai
 但以理	dylia
+尼希米	nxmau
 施洗约翰	exyho
 巴多罗买	bdlma
+多马	dlmsua
 亚勒腓的儿子雅各	ylfg
 加略人犹大	jlrda
 抹大拉的马利亚	mdlyi
@@ -439,7 +447,10 @@ columns:
 巴拿巴	bnbaia
 腓利门	flmuuo
 司提反	stfai
+亚波罗	yblvai
+亚居拉	yjlvai
 吕底亚	ldyoov
+哥尼流	gnlvaa
 西奈山	xnevv
 撒马利亚	smlyi
 犹太地	ytduvv
@@ -465,6 +476,8 @@ columns:
 撒都该人	sdgr
 主的晚餐	qdwc
 擘饼	blbga
+挽回祭	whjiiu
+末后的亚当	mhddvu
 神的羔羊	edgyou
 
 # -------------------- 新教：《和合本》人名、地名与固定译语（输入法词库来源复核补充） --------------------
@@ -473,23 +486,30 @@ columns:
 乌薛	wjxhui
 书念	ejnma
 书珊	ejefav
+亚干	ysgfvv
 亚拿	ysnsvi
 他玛	tsmsiv
+以伦	yklwai
+以兰	yklfa
 以弗	ykfjaa
 以笏	ykhjau
 哀嫩	xhnno
+夏甲	xsjsvi
+多坍	dltfu
 大坍	dstfvv
 宁录	ngljoa
 巴勒	bslea
 巴珊	bsefa
 希律	xklluu
 拔摩	bsmlio
+推罗	tblli
 玛各	msgev
 西珥	xkxjvv
 迦勒	jsleav
 鲁孚	ljfjuu
 亚基帕	yjpvv
 亚希暖	yxnvuo
+亚希雅	yxyvuv
 亚拿突	yntvio
 亚玛力	ymlvva
 亚玛谢	ymxvvo
@@ -507,10 +527,14 @@ columns:
 巴耶稣	bysavu
 拔示巴	bebiv
 撒非喇	sflii
+歌罗西	glxviv
+毗拉提	pltiii
 沙得拉	edlaui
 特罗亚	tlyuiv
+玛拉基	mljviv
 米吉多	mjdovu
 约拿单	yndaio
+罗波安	lbxiao
 耶洗别	yxbvao
 腓力斯	flsua
 西番雅	xpyvu
@@ -535,6 +559,7 @@ columns:
 大卫城	dwjvav
 尼散月	nsyavu
 希律党	xlduui
+希耳米	xxmuvo
 提别月	tbyiou
 理番神	lpevu
 西弯月	xwyvou

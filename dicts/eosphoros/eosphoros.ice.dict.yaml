@@ -10,9 +10,9 @@
 # Slim fallback profile: never directly filter 2-3 character words.
 # Unaligned, unencodable, rejected, and low-value entries are skipped.
 # Source rows: 883287
-# Generated rows: 355175
-# Rows before collision pruning: 483238
-# Deduplicated against local dictionaries: 282445
+# Generated rows: 355176
+# Rows before collision pruning: 483231
+# Deduplicated against local dictionaries: 282440
 # Deduplicated inside upstream: 2612
 # Skipped unaligned: 696
 # Skipped unencodable: 678
@@ -23,12 +23,12 @@
 # Skipped low-weight base entries: 76385
 # Skipped long ext entries: 5803
 # Skipped overlong entries: 2141
-# Full-code collisions before pruning: 136467
-# Skipped by collision-rate budget: 128060
+# Full-code collisions before pruning: 136459
+# Skipped by collision-rate budget: 128052
 # Skipped by per-code candidate cap: 3
 # Collision target: no higher than the existing local dictionaries.
-# Local collision rows: 33649 / 780117
-# Combined collision rows: 48968 / 1135292
+# Local collision rows: 33647 / 780115
+# Combined collision rows: 48966 / 1135291
 ---
 name: eosphoros.ice
 version: "2026-12-22"
@@ -278216,6 +278216,7 @@ sort: original
 传承红色文化	wjhhia
 晚节寒花	wjhhoi
 伍家辉	wjhioi
+伍长华	wjhiui
 插句话	wjhiuo
 伍春晖	wjhiv
 持久化存储	wjhjiu
