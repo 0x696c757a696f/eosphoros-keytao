@@ -10,8 +10,25 @@ inputs:
 runs:
   using: composite
   steps:
-    - uses: prefix-dev/setup-pixi@a09b6247153796b190642a2b53fac4241043cf6f # v0.10.0
+    - id: pixi
+      continue-on-error: true
+      uses: prefix-dev/setup-pixi@a09b6247153796b190642a2b53fac4241043cf6f # v0.10.0
       with:
         cache: true
         cache-write: ${{ inputs.cache-write }}
         run-install: true
+
+    # A package download that breaks mid-stream fails the whole install.
+    # Pixi itself is already on PATH by then, so install the same locked
+    # environment again before giving up on the job.
+    - name: Retry the locked install after a failed download
+      if: steps.pixi.outcome == 'failure'
+      shell: bash
+      run: |
+        for attempt in 1 2 3; do
+          if pixi install --locked; then
+            exit 0
+          fi
+          sleep $((attempt * 20))
+        done
+        exit 1

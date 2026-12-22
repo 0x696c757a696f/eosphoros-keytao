@@ -4,6 +4,7 @@ import os
 import re
 import tempfile
 import unittest
+import urllib.error
 from copy import deepcopy
 from collections import defaultdict
 from pathlib import Path
@@ -34,6 +35,7 @@ from tools.sync_upstream_dictionaries import (
     verify_generated_state,
 )
 from tools.eosphoros_codes import code_candidates_from_full_codes, iter_dictionary_rows
+from tools import upstream_sources
 from tools.upstream_sources import raw_url, read_source
 
 
@@ -66,6 +68,77 @@ class UpstreamDictionaryTests(unittest.TestCase):
             root = Path(tmp)
             (root / "fixture.txt").write_text("词条\n", encoding="utf-8")
             self.assertEqual(read_source(source, "fixture.txt", root), "词条\n")
+
+    def test_branch_lookup_authenticates_and_survives_an_exhausted_api_quota(self) -> None:
+        seen: list[dict[str, str]] = []
+
+        def refuse(request: object, timeout: float = 90) -> bytes:
+            seen.append(dict(request.header_items()))
+            raise urllib.error.HTTPError(
+                request.full_url, 403, "rate limit exceeded", None, None
+            )
+
+        completed = mock.Mock(stdout="0123abcd\trefs/heads/main\n")
+        with (
+            mock.patch.dict(os.environ, {"GH_TOKEN": "token-for-test"}),
+            mock.patch.object(upstream_sources, "read_url", side_effect=refuse),
+            mock.patch.object(
+                upstream_sources.subprocess, "run", return_value=completed
+            ) as run,
+        ):
+            commit = upstream_sources.resolve_ref("owner/name", "main")
+
+        self.assertEqual(commit, "0123abcd")
+        self.assertEqual(seen[0]["Authorization"], "Bearer token-for-test")
+        self.assertEqual(
+            run.call_args.args[0][-2:],
+            ["https://github.com/owner/name.git", "refs/heads/main"],
+        )
+
+    def test_upstream_requests_retry_transient_failures_only(self) -> None:
+        request = upstream_sources.urllib.request.Request("https://example.invalid/x")
+        busy = urllib.error.HTTPError(request.full_url, 503, "busy", None, None)
+        missing = urllib.error.HTTPError(request.full_url, 404, "gone", None, None)
+        response = mock.MagicMock()
+        response.__enter__.return_value.read.return_value = b"ok"
+
+        with (
+            mock.patch.object(upstream_sources.time, "sleep") as sleep,
+            mock.patch.object(
+                upstream_sources.OPENER,
+                "open",
+                side_effect=[busy, TimeoutError(), response],
+            ),
+        ):
+            self.assertEqual(upstream_sources.read_url(request), b"ok")
+        self.assertEqual(sleep.call_count, 2)
+
+        with (
+            mock.patch.object(upstream_sources.time, "sleep") as sleep,
+            mock.patch.object(
+                upstream_sources.OPENER, "open", side_effect=missing
+            ) as opened,
+            self.assertRaises(urllib.error.HTTPError),
+        ):
+            upstream_sources.read_url(request)
+        self.assertEqual(opened.call_count, 1)
+        sleep.assert_not_called()
+
+    def test_api_token_is_not_forwarded_to_another_host(self) -> None:
+        handler = upstream_sources._KeepTokenOnGitHub()
+        request = upstream_sources.urllib.request.Request(
+            "https://api.github.com/repos/owner/name/releases/assets/1",
+            headers={"Authorization": "Bearer token-for-test", "User-Agent": "x"},
+        )
+        elsewhere = handler.redirect_request(
+            request, None, 302, "Found", {}, "https://objects.example.invalid/blob"
+        )
+        same_host = handler.redirect_request(
+            request, None, 302, "Found", {}, "https://api.github.com/other"
+        )
+        self.assertNotIn("Authorization", elsewhere.headers)
+        self.assertIn("User-agent", elsewhere.headers)
+        self.assertIn("Authorization", same_host.headers)
 
     def test_scheduled_sync_reuses_the_incremental_git_cache(self) -> None:
         workflow = (ROOT / ".github/workflows/sync-upstream-dictionaries.yml").read_text(

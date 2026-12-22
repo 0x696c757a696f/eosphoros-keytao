@@ -499,7 +499,8 @@ class RepositoryValidationTests(unittest.TestCase):
                                                 f"{skin_root}/{appearance}/{keyboard_name}.yaml",
                                                 skin_names,
                                             )
-                            pinyin_name = config["pinyin"]["iPhone"]["portrait"]
+                            phone_key = "phone" if suffix == ".cskin" else "iPhone"
+                            pinyin_name = config["pinyin"][phone_key]["portrait"]
                             pinyin = yaml.safe_load(
                                 skin.read(f"{skin_root}/light/{pinyin_name}.yaml")
                             )
@@ -574,7 +575,7 @@ class RepositoryValidationTests(unittest.TestCase):
                                 )
                                 expected_foregrounds = (
                                     {
-                                        "light": {"172033", "66738A", "C68A2C"},
+                                        "light": {"172033", "596579", "C68A2C"},
                                         "dark": {"F5F0E3", "AAB7CF", "E4B34B", "101522"},
                                     }
                                     if skin_root == "eosphoros"
@@ -657,6 +658,7 @@ class RepositoryValidationTests(unittest.TestCase):
                 config = yaml.safe_load(skin.read(f"{skin_root}/config.yaml"))
                 self.assertEqual(config["name"], expected_names[archive_name])
                 actual_names.add(config["name"])
+                self.assertEqual(config["schemaVersion"], 2)
                 for name in names:
                     try:
                         text = skin.read(name).decode("utf-8")
@@ -664,7 +666,7 @@ class RepositoryValidationTests(unittest.TestCase):
                         continue
                     self.assertNotIn("晨星键道", text, name)
 
-                pinyin_name = config["pinyin"]["iPhone"]["portrait"]
+                pinyin_name = config["pinyin"]["phone"]["portrait"]
                 for appearance in ("light", "dark"):
                     keyboard = yaml.safe_load(
                         skin.read(f"{skin_root}/{appearance}/{pinyin_name}.yaml")
@@ -1752,6 +1754,11 @@ class RepositoryValidationTests(unittest.TestCase):
         self.assertLess(schema.index("melt_eng:"), schema.index("  - name: ascii_punct"))
         self.assertIn("options: [ jffh, transcription ]", schema)
         self.assertEqual(schema.count("options: [ emoji_cn, emoji ]"), 2)
+        switches = {
+            switch["name"]: switch for switch in yaml.safe_load(schema)["switches"]
+        }
+        for alias in ("transcription", "emoji"):
+            self.assertEqual(switches[alias]["reset"], 0, alias)
         self.assertIn('ctx:get_option("emoji_cn") or ctx:get_option("emoji")', opencc_filter)
         self.assertIn('config:get_string("melt_eng/prefix")', processor)
 
@@ -2210,6 +2217,200 @@ columns:
         self.assertIn("tools/fetch_opencc.py", opencc_sync)
         self.assertIn("./tools/publish_automation_pr.ps1", opencc_sync)
 
+    def test_eosphoros_desktop_themes_keep_secondary_text_readable(self) -> None:
+        root = Path(__file__).resolve().parents[1]
+
+        def luminance(value: int) -> float:
+            channels = (value & 0xFF, (value >> 8) & 0xFF, (value >> 16) & 0xFF)
+            linear = [
+                c / 255 / 12.92
+                if c / 255 <= 0.03928
+                else ((c / 255 + 0.055) / 1.055) ** 2.4
+                for c in channels
+            ]
+            return 0.2126 * linear[0] + 0.7152 * linear[1] + 0.0722 * linear[2]
+
+        def contrast(foreground: int, background: int) -> float:
+            high, low = sorted(
+                (luminance(foreground), luminance(background)), reverse=True
+            )
+            return (high + 0.05) / (low + 0.05)
+
+        pairs = (
+            ("comment_text_color", "candidate_back_color"),
+            ("label_color", "candidate_back_color"),
+            ("hilited_comment_text_color", "hilited_candidate_back_color"),
+            ("hilited_label_color", "hilited_candidate_back_color"),
+        )
+        for name in ("weasel.yaml", "squirrel.yaml", "rabbit_themes.yaml"):
+            schemes = yaml.safe_load((root / name).read_text(encoding="utf-8"))[
+                "preset_color_schemes"
+            ]
+            for scheme_id in ("EosphorosLight", "EosphorosDark", "EosphorosMono"):
+                scheme = schemes[scheme_id]
+                for foreground, background in pairs:
+                    with self.subTest(file=name, scheme=scheme_id, color=foreground):
+                        self.assertGreaterEqual(
+                            contrast(scheme[foreground], scheme[background]), 4.5
+                        )
+
+    def test_custom_patch_index_comments_match_the_schema(self) -> None:
+        root = Path(__file__).resolve().parents[1]
+        schema = yaml.safe_load(
+            (root / "eosphoros.schema.yaml").read_text(encoding="utf-8")
+        )
+        custom = (root / "eosphoros.custom.yaml").read_text(encoding="utf-8")
+
+        resets = re.findall(
+            r"^  switches/@(\d+)/reset: \d+\s+# \[ (.+?), (.+?) \]$", custom, re.M
+        )
+        self.assertGreaterEqual(len(resets), 11)
+        for index, first, second in resets:
+            with self.subTest(switch=index):
+                self.assertEqual(
+                    [str(state) for state in schema["switches"][int(index)]["states"]],
+                    [first, second],
+                )
+
+        section = custom[custom.index("# processors 索引") : custom.index("流式输入配置")]
+        processors, filters = section.split("# filters 索引")
+        for text, components in (
+            (processors, schema["engine"]["processors"]),
+            (filters, schema["engine"]["filters"]),
+        ):
+            documented = re.findall(r"@(\d+) (\w+)", text)
+            self.assertEqual(len(documented), len(components))
+            for index, name in documented:
+                with self.subTest(component=name):
+                    self.assertIn(name, components[int(index)])
+
+        self.assertNotRegex(custom, r"key_binder/bindings/@\d+")
+
+    def test_lua_modules_stay_inside_the_runtime_safety_rules(self) -> None:
+        root = Path(__file__).resolve().parents[1]
+        forbidden = {
+            "os.execute": r"\bos\.execute\b",
+            "io.popen": r"\bio\.popen\b",
+            "os.exit": r"\bos\.exit\b",
+            "dofile": r"\bdofile\b",
+            "loadfile": r"\bloadfile\b",
+            "package.loadlib": r"\bpackage\.loadlib\b",
+            "load": r"(?<![\w.:])load(?:string)?\s*\(",
+            "debug.sethook": r"\bdebug\.sethook\b|\bsethook\s*\(",
+        }
+        allowed = {
+            # The calculator evaluates what the user typed, inside a sandbox
+            # environment and under an instruction budget.
+            "eosphoros_calculator_core.lua": {"load", "debug.sethook"},
+            # A local function named load that reads the statistics file.
+            "typing_stats.lua": {"load"},
+            # Loads the bundled OpenCC and emoji tables from opencc/eosphoros.
+            "eosphoros_opencc_data.lua": {"dofile"},
+        }
+        for path in sorted((root / "lua").rglob("*.lua")):
+            code = "\n".join(
+                line.split("--", 1)[0]
+                for line in path.read_text(encoding="utf-8").splitlines()
+            )
+            for name, pattern in forbidden.items():
+                if name in allowed.get(path.name, ()):
+                    continue
+                with self.subTest(file=path.name, api=name):
+                    self.assertIsNone(re.search(pattern, code))
+
+        calculator = (root / "lua/eosphoros/eosphoros_calculator_core.lua").read_text(
+            encoding="utf-8"
+        )
+        self.assertIn('"calc", "t", Env)', calculator)
+        self.assertIn("run_with_budget(func)", calculator)
+        self.assertNotIn("pcall(func)\n  if not success", calculator)
+
+    def test_lua_modules_do_not_touch_undeclared_globals(self) -> None:
+        root = Path(__file__).resolve().parents[1]
+        luac = shutil.which("luac5.4") or shutil.which("luac")
+        if not luac:
+            self.skipTest("luac is unavailable")
+
+        known = set(
+            """
+            _G _VERSION assert collectgarbage dofile error getmetatable ipairs
+            load
+            loadstring next pairs pcall print rawequal rawget rawlen rawset
+            require select setfenv setmetatable tonumber tostring type unpack
+            xpcall coroutine debug io math os package string table utf8 jit
+            yield log rime_api Candidate ShadowCandidate UniquifiedCandidate
+            ReverseLookup ReverseDb Opencc Memory Projection Component
+            KeyEvent KeySequence Phrase Segment Translation
+            """.split()
+        )
+        pattern = re.compile(r"\b[GS]ETTABUP\b.*;\s*_ENV \"([A-Za-z_]\w*)\"")
+        for path in sorted((root / "lua").rglob("*.lua")):
+            result = subprocess.run(
+                [luac, "-l", "-p", str(path)],
+                capture_output=True,
+                text=True,
+                encoding="utf-8",
+                errors="replace",
+                check=False,
+            )
+            self.assertEqual(result.returncode, 0, result.stderr)
+            undeclared = sorted(set(pattern.findall(result.stdout)) - known)
+            with self.subTest(file=path.name):
+                self.assertEqual(undeclared, [])
+
+    def test_yuanshu_template_drift_is_detected_and_reported(self) -> None:
+        from tools import build_mobile_themes, check_ios_skin_template
+
+        repository, pinned = check_ios_skin_template.pinned_release()
+        self.assertEqual(repository, "BlackCCCat/ResourceforHamster")
+        report = check_ios_skin_template.build_report(
+            [pinned, "wanxiangskin-2099.01.02.10", "wanxiangskin-2099.01.02.9", "v1"]
+        )
+        self.assertTrue(report["update_available"])
+        self.assertEqual(report["latest_tag"], "wanxiangskin-2099.01.02.10")
+        self.assertFalse(
+            check_ios_skin_template.build_report([pinned])["update_available"]
+        )
+
+        with self.assertRaisesRegex(ValueError, "upstream skin template changed"):
+            build_mobile_themes.restyle_wanxiang_source(
+                "{ ios26_style: maybe }", {}, "jsonnet/Custom.libsonnet"
+            )
+
+        root = Path(__file__).resolve().parents[1]
+        workflow = (
+            root / ".github/workflows/check-reference-upstreams.yml"
+        ).read_text(encoding="utf-8")
+        self.assertIn("tools/check_ios_skin_template.py --json", workflow)
+        self.assertIn("元书皮肤模板有新版本待审校", workflow)
+
+    def test_ios_skins_only_open_reviewed_destinations(self) -> None:
+        from tools import build_mobile_themes
+
+        def archive(body: str, name: str = "skin/light/pinyin.yaml") -> bytes:
+            return build_mobile_themes.zip_bytes(
+                {
+                    "skin/config.yaml": b"name: test\n",
+                    "skin/demo.png": b"",
+                    "skin/dark/pinyin.yaml": b"a: 1\n",
+                    name: body.encode("utf-8"),
+                }
+            )
+
+        build_mobile_themes.validate_ios_skin_archive(
+            archive('openURL: "https://www.bing.com/search?q=#pasteboardContent"\n'),
+            "skin",
+        )
+        with self.assertRaisesRegex(ValueError, "not reviewed: https://example.invalid"):
+            build_mobile_themes.validate_ios_skin_archive(
+                archive('openURL: "https://example.invalid/?q=#pasteboardContent"\n'),
+                "skin",
+            )
+        with self.assertRaisesRegex(ValueError, "unsafe path"):
+            build_mobile_themes.validate_ios_skin_archive(
+                archive("a: 1\n", "skin/light/../../escape.yaml"), "skin"
+            )
+
     def test_heavy_automation_reuses_pixi_without_pip_bootstrap(self) -> None:
         root = Path(__file__).resolve().parents[1]
         workflows = root / ".github" / "workflows"
@@ -2234,6 +2435,9 @@ columns:
         )
         self.assertIn("run-install: true", setup_action)
         self.assertIn("cache-write: ${{ inputs.cache-write }}", setup_action)
+        self.assertIn("continue-on-error: true", setup_action)
+        self.assertIn("if: steps.pixi.outcome == 'failure'", setup_action)
+        self.assertIn("pixi install --locked", setup_action)
         publisher = (root / "tools/publish_automation_pr.ps1").read_text(encoding="utf-8")
         self.assertIn('$AutoMerge -eq "false"', publisher)
         for name, branch in (

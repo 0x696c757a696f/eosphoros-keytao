@@ -27,8 +27,8 @@
 # Skipped by collision-rate budget: 128056
 # Skipped by per-code candidate cap: 3
 # Collision target: no higher than the existing local dictionaries.
-# Local collision rows: 33650 / 780109
-# Combined collision rows: 48970 / 1135292
+# Local collision rows: 33649 / 780108
+# Combined collision rows: 48969 / 1135291
 ---
 name: eosphoros.ice
 version: "2026-12-01"

@@ -48,5 +48,17 @@ local content = current:read("*a")
 current:close()
 assert(content:find(today .. "\t4\t5\t2", 1, true), "legacy counters were not migrated")
 assert(io.open(legacy_path, "r"), "legacy stats file should remain as a safe backup")
+assert(not io.open(current_path .. ".tmp", "r"), "temporary stats file must be renamed away")
+
+-- 第二次写入要覆盖已有文件，并保留之前的计数。
+stats.init_processor(env)
+assert(stats.processor(key, env) == 2)
+notify({ get_commit_text = function() return "人" end })
+stats.fini_processor(env)
+current = assert(io.open(current_path, "r"))
+content = current:read("*a")
+current:close()
+assert(content:find(today .. "\t5\t6\t3", 1, true), "second flush did not replace the stats file")
+assert(not io.open(current_path .. ".tmp", "r"), "temporary stats file must not linger")
 
 print("typing_stats_state_test: PASS")

@@ -166,9 +166,9 @@
 <!-- dictionary-profile-stats:start -->
 | 档位 | 当前记录数 | 同码记录数 | 同码记录率 | 实际组成 |
 | --- | ---: | ---: | ---: | --- |
-| Full | 1,218,188 | 56,315 | 4.623% | Standard + `fjcy` + 万象药品／医学／化学／台风／动植物／艺人 + xmjd6-rere 新增扩展词 |
-| Standard | 629,455 | 21,168 | 3.363% | Lite + 宗派专题 + 圣经人名地名 + ICE + 万象地名／名人／基础词 + xmjd6-rere 新增基础词 |
-| Lite | 251,514 | 11,949 | 4.751% | 用户词库 + 单字 + 基础词组 + 核心码 + `i` 英文 |
+| Full | 1,218,187 | 56,314 | 4.623% | Standard + `fjcy` + 万象药品／医学／化学／台风／动植物／艺人 + xmjd6-rere 新增扩展词 |
+| Standard | 629,454 | 21,167 | 3.363% | Lite + 宗派专题 + 圣经人名地名 + ICE + 万象地名／名人／基础词 + xmjd6-rere 新增基础词 |
+| Lite | 251,513 | 11,948 | 4.750% | 用户词库 + 单字 + 基础词组 + 核心码 + `i` 英文 |
 
 同码记录率指最终编码和别的词条相同的记录占该档位全部记录的比例。这是当前词库的静态快照，不包括你后来造的词，也不考虑客户端的词频调整。它适合拿来比较本项目的三个档位，和统计方法不同的其他方案直接比没有意义。
 <!-- dictionary-profile-stats:end -->
@@ -536,7 +536,7 @@ Fcitx5 的主题颜色是从 `weasel.yaml` 和 `squirrel.yaml` 自动转换来�
 <details>
 <summary><b>🧩 其他皮肤资源</b></summary>
 
-元书和仓的皮肤用的是 [ResourceforHamster](https://github.com/BlackCCCat/ResourceforHamster) 的完整布局（MIT 许可），晨星只改了名字、配色、圆角和少量细节。元书包里保留了可编辑的 Jsonnet 源码，构建时重新编译，并固定来源版本和校验值。[hamster-skin-skill](https://github.com/imfuxiao/hamster-skin-skill) 只用来参考格式和校验规则。
+元书和仓的皮肤用的是 [ResourceforHamster](https://github.com/BlackCCCat/ResourceforHamster) 的完整布局（MIT 许可），晨星只改了名字、配色、圆角和少量细节。元书包里保留了可编辑的 Jsonnet 源码，构建时重新编译，并固定来源版本和校验值。现在用的是适配元书皮肤新写法（`schemaVersion: 2`）的模板；上游再出新版本时会自动开 Issue 提醒。皮肤按键能打开的链接有白名单，模板里多出没审过的去向时构建会失败。[hamster-skin-skill](https://github.com/imfuxiao/hamster-skin-skill) 只用来参考格式和校验规则。
 
 如果想换别的皮肤，可以看看这些地方。它们都不随本仓库分发，兼容性和授权请以作者说明为准：
 
@@ -581,7 +581,7 @@ Windows 也可以在小狼毫菜单的“输入法设定／获取更多输入方
 
 方案已经补齐了[中州韵助手](https://gitee.com/wubi98/rimetool)识别方案需要的结构：`default.yaml` 和 `default.custom.yaml` 都列出了 `eosphoros`，schema 里有方案名、开关状态和显式 `reset`、快捷键和 `menu/page_size`。它会按 `translator/dictionary` 找到当前档位的词库索引，索引的第一项是 `dicts/eosphoros/eosphoros.user`，薄荷模板可以据此找到个人词库。
 
-在 rimetool 里可以选“薄荷解析模板”。模板要的 `transcription`、`emoji`、`ascii_punct` 和 `melt_eng` 都有：`transcription` 和原来的 `jffh` 都能触发简繁转换，`emoji` 和 `emoji_cn` 都能触发表情，`melt_eng/prefix` 实际参与 `i` 英文入口的识别，`ascii_punct` 和 `full_shape` 是 Rime 原生开关。
+在 rimetool 里可以选“薄荷解析模板”。模板要的 `transcription`、`emoji`、`ascii_punct` 和 `melt_eng` 都有：`transcription` 和原来的 `jffh` 都能触发简繁转换，`emoji` 和 `emoji_cn` 都能触发表情（两组里任意一个打开就生效，所以别名默认都是关的，平时只用原来的开关），`melt_eng/prefix` 实际参与 `i` 英文入口的识别，`ascii_punct` 和 `full_shape` 是 Rime 原生开关。
 
 > [!WARNING]
 > 宗派词库和几个大词库的正文里保留了分类注释，方便人工审阅。rimetool 不建议正文带注释，所以请不要在 rimetool 里对这些大码表做“全库重写”。正常浏览、编译和打字不受影响。
@@ -778,7 +778,7 @@ patch:
   translator/enable_user_dict: true
 ```
 
-打开后中文顶功会自动停用，分号和单引号改作分隔符。相关的按键调整在 `eosphoros.custom.yaml` 的注释里有说明。
+打开后中文顶功会自动停用，分号和单引号改作分隔符。这两行在 `eosphoros.custom.yaml` 里已经写好，去掉行首的 `#` 再重新部署就行。
 
 </details>
 
@@ -798,7 +798,7 @@ patch:
 | `dicts/eosphoros/eosphoros.orthodoxy.dict.yaml` | 88 | 东正教礼仪、圣像、灵修与教会制度专有词汇 |
 | `dicts/eosphoros/eosphoros.oriental.dict.yaml` | 68 | 东方正统教会、合性论传统与成员教会专有词汇 |
 | `dicts/eosphoros/eosphoros.assyrian.dict.yaml` | 71 | 东方亚述教会、东叙利亚礼与景教史专有词汇 |
-| `dicts/eosphoros/eosphoros.core.dict.yaml` | 901 | 630 规则、快符和核心候选 |
+| `dicts/eosphoros/eosphoros.core.dict.yaml` | 900 | 630 规则、快符和核心候选 |
 | `dicts/eosphoros/eosphoros.fjcy.dict.yaml` | 514,010 | 长尾扩展词组，源自 xmjd6-rere，仅 Full |
 | `dicts/eosphoros/eosphoros.ice.dict.yaml` | 355,183 | 雾凇拼音中文词，重新编码后的补充库 |
 | `dicts/eosphoros/eosphoros.wanxiang.*.dict.yaml` | 68,152 | 万象九类专业与常识词，重新编码 |
@@ -808,7 +808,7 @@ patch:
 | `dicts/eosphoros/eosphoros.bible.cuv.dict.yaml` | 19 | 和合本圣经人名地名，只占空闲码位 |
 | `dicts/eosphoros/eosphoros.bible.sigao.dict.yaml` | 33 | 思高本圣经人名地名，只占空闲码位 |
 | `dicts/eosphoros/eosphoros.en.dict.yaml` | 23,730 | 雾凇拼音英文词，`i` 开头输入 |
-| **合计** | **1,218,188** | 不含动态自造词和个人词库 |
+| **合计** | **1,218,187** | 不含动态自造词和个人词库 |
 <!-- dictionary-file-stats:end -->
 
 <details>

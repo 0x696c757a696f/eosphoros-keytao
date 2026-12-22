@@ -788,7 +788,6 @@ sort: original
 国民生产总值	gdp
 # 部首偏旁
 乛	a
-	a
 氵	a
 氺	a
 乚	a
@@ -902,7 +901,7 @@ sort: original
 ←	;c
 ↑	;ce
 ↓	;cx
-、	;d 
+、	;d
 “	;e
 ”	;r
 #@	;f

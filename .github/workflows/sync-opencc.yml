@@ -29,6 +29,8 @@ jobs:
       - uses: ./.github/actions/setup-pixi
 
       - name: Refresh immutable OpenCC asset metadata
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: pixi run python tools/update_opencc_lock.py --write
 
       - name: Detect changes
@@ -40,6 +42,8 @@ jobs:
 
       - name: Verify refreshed OpenCC asset
         if: steps.changes.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           pixi run python tools/fetch_opencc.py \
             --lock tools/opencc.lock.json \

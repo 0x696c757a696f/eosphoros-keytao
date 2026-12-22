@@ -5,6 +5,8 @@ runs:
   using: composite
   steps:
     - shell: bash
+      env:
+        GH_TOKEN: ${{ github.token }}
       run: |
         pixi run python tools/fetch_opencc.py \
           --lock tools/opencc.lock.json \

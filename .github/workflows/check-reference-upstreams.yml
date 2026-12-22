@@ -111,6 +111,72 @@ jobs:
               });
             }
 
+  ios-skin-template:
+    if: github.event_name == 'workflow_dispatch' || github.event.schedule == '23 5 * * 1'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+
+      - uses: actions/setup-python@5fda3b95a4ea91299a34e894583c3862153e4b97 # v7
+        with:
+          python-version: "3.14"
+          check-latest: true
+
+      - name: Compare the pinned Yuanshu skin template with upstream releases
+        id: template
+        shell: pwsh
+        run: |
+          python tools/check_ios_skin_template.py --json > ios-skin-template-report.json
+          if ($LASTEXITCODE -ne 0) {
+            "update=false" >> $env:GITHUB_OUTPUT
+            "## Yuanshu skin template`n`nThe upstream check is temporarily unavailable; it will retry on the next schedule." | Out-File $env:GITHUB_STEP_SUMMARY -Append -Encoding utf8
+            exit 0
+          }
+          $Report = Get-Content ios-skin-template-report.json -Raw -Encoding utf8 | ConvertFrom-Json
+          "update=$($Report.update_available.ToString().ToLowerInvariant())" >> $env:GITHUB_OUTPUT
+          "pinned=$($Report.pinned_tag)" >> $env:GITHUB_OUTPUT
+          "latest=$($Report.latest_tag)" >> $env:GITHUB_OUTPUT
+          "release=$($Report.release_url)" >> $env:GITHUB_OUTPUT
+          "compare=$($Report.compare_url)" >> $env:GITHUB_OUTPUT
+          "## Yuanshu skin template`n`n- Pinned: ``$($Report.pinned_tag)```n- Latest: ``$($Report.latest_tag)``" | Out-File $env:GITHUB_STEP_SUMMARY -Append -Encoding utf8
+
+      # A skin can carry key actions and shortcuts, so a new template is
+      # reviewed by a person instead of being merged automatically.
+      - name: Open or update review issue
+        if: steps.template.outputs.update == 'true'
+        uses: actions/github-script@373c709c69115d41ff229c7e5df9f8788daa9553 # v9
+        env:
+          PINNED: ${{ steps.template.outputs.pinned }}
+          LATEST: ${{ steps.template.outputs.latest }}
+          RELEASE_URL: ${{ steps.template.outputs.release }}
+          COMPARE_URL: ${{ steps.template.outputs.compare }}
+        with:
+          script: |
+            const title = '元书皮肤模板有新版本待审校';
+            const body = [
+              `- 当前固定：\`${process.env.PINNED}\``,
+              `- 上游最新：\`${process.env.LATEST}\``,
+              `- [新版本说明](${process.env.RELEASE_URL})`,
+              `- [查看增量](${process.env.COMPARE_URL})`,
+              '',
+              '更新方法：把 `mobile_themes/palettes.yaml` 里的 `yuanshu_release` 和 `yuanshu_sha256` 换成新版本，然后运行 iOS 皮肤相关测试。',
+              '上游改了被晨星调整过的片段时，`tools/build_mobile_themes.py` 会直接报出是哪个文件的哪一段，按提示改对应的替换规则即可。',
+            ].join('\n');
+            const { owner, repo } = context.repo;
+            const open = await github.paginate(github.rest.issues.listForRepo, {
+              owner,
+              repo,
+              state: 'open',
+              per_page: 100,
+            });
+            const existing = open.find(issue => !issue.pull_request && issue.title === title);
+            if (existing) {
+              await github.rest.issues.update({ owner, repo, issue_number: existing.number, body });
+            } else {
+              await github.rest.issues.create({ owner, repo, title, body });
+            }
+
   christian-sources:
     if: github.event_name == 'workflow_dispatch' || github.event.schedule == '27 5 2 * *'
     runs-on: ubuntu-24.04

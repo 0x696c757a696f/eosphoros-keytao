@@ -6,9 +6,15 @@ from __future__ import annotations
 import argparse
 import json
 import re
+import sys
 import urllib.request
 from pathlib import Path
 from typing import Any
+
+if __package__ in (None, ""):
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+
+from tools.upstream_sources import github_api_headers, read_url
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -17,16 +23,8 @@ DIGEST_PATTERN = re.compile(r"^sha256:([0-9a-f]{64})$", re.IGNORECASE)
 
 
 def fetch_json(url: str) -> dict[str, Any]:
-    request = urllib.request.Request(
-        url,
-        headers={
-            "Accept": "application/vnd.github+json",
-            "User-Agent": "eosphoros-opencc-updater",
-            "X-GitHub-Api-Version": "2022-11-28",
-        },
-    )
-    with urllib.request.urlopen(request, timeout=60) as response:
-        return json.load(response)
+    request = urllib.request.Request(url, headers=github_api_headers())
+    return json.loads(read_url(request, timeout=60))
 
 
 def refreshed_lock(current: dict[str, Any]) -> dict[str, Any]:
