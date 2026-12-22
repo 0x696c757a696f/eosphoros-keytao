@@ -2535,6 +2535,45 @@ columns:
                 archive("a: 1\n", "skin/light/../../escape.yaml"), "skin"
             )
 
+    def test_hamster_float_search_keeps_only_general_lookups(self) -> None:
+        from tools import build_mobile_themes
+
+        _, hamster = self.ios_skins()
+        for name, data in hamster.items():
+            with zipfile.ZipFile(io.BytesIO(data)) as skin:
+                names = skin.namelist()
+                panels = [
+                    item
+                    for item in names
+                    if Path(item).name.startswith("floatsearch_")
+                ]
+                self.assertEqual(len(panels), 4, name)
+                for panel in panels:
+                    text = skin.read(panel).decode("utf-8")
+                    with self.subTest(skin=name, panel=panel):
+                        self.assertEqual(
+                            re.findall(r"^\s+- Cell: (\S+)$", text, re.M),
+                            ["2_Button", "9_Button", "10_Button"],
+                        )
+                        self.assertEqual(
+                            set(re.findall(r"^(\d+_Button):", text, re.M)),
+                            {"2_Button", "9_Button", "10_Button"},
+                        )
+                        for dropped in ("taobao", "jdmobile", "snssdk", "xhsdiscover"):
+                            self.assertNotIn(dropped, text)
+                resources = {
+                    Path(item).stem
+                    for item in names
+                    if Path(item).parent.name == "resources"
+                }
+                self.assertEqual(resources, {"gg", "gd", "bddt"}, name)
+
+        with self.assertRaisesRegex(ValueError, "template changed"):
+            build_mobile_themes.trim_hamster_float_search(
+                "keyboardLayout:\n  - HStack:\n\n2_Button:\n  size: 1\n",
+                "light/floatsearch_portrait.yaml",
+            )
+
     def test_heavy_automation_reuses_pixi_without_pip_bootstrap(self) -> None:
         root = Path(__file__).resolve().parents[1]
         workflows = root / ".github" / "workflows"
