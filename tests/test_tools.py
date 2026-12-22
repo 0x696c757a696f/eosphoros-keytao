@@ -2421,6 +2421,10 @@ columns:
             "package.loadlib": r"\bpackage\.loadlib\b",
             "load": r"(?<![\w.:])load(?:string)?\s*\(",
             "debug.sethook": r"\bdebug\.sethook\b|\bsethook\s*\(",
+            "network or native module": (
+                r"require\s*\(?\s*[\"'](?:socket|ssl|ltn12|http|https|curl|ffi)\b"
+            ),
+            "busy wait": r"\bwhile\s+os\.(?:clock|time)\s*\(",
         }
         allowed = {
             # The calculator evaluates what the user typed, inside a sandbox
@@ -2448,6 +2452,20 @@ columns:
         self.assertIn('"calc", "t", Env)', calculator)
         self.assertIn("run_with_budget(func)", calculator)
         self.assertNotIn("pcall(func)\n  if not success", calculator)
+
+    def test_yong_android_skin_stays_offline_and_idle(self) -> None:
+        root = Path(__file__).resolve().parents[1]
+        skin = root / "packaging" / "yong" / "android"
+        sources = [skin / "skin" / "keyboard.css", skin / "skin" / "keyboard.html"]
+        sources.extend(sorted((skin / "themes").glob("*.css")))
+        pattern = re.compile(
+            r"https?://|\bfetch\s*\(|XMLHttpRequest|WebSocket"
+            r"|requestAnimationFrame|animation-iteration-count:\s*infinite"
+            r"|backdrop-filter|@import"
+        )
+        for path in sources:
+            with self.subTest(file=path.name):
+                self.assertIsNone(pattern.search(path.read_text(encoding="utf-8")))
 
     def test_lua_modules_do_not_touch_undeclared_globals(self) -> None:
         root = Path(__file__).resolve().parents[1]
