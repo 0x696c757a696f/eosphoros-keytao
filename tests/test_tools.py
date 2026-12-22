@@ -170,9 +170,9 @@ class RepositoryValidationTests(unittest.TestCase):
         self.assertEqual(auto_theme["LightMode"]["OverrideDefault"], "True")
         self.assertEqual(auto_theme["DarkMode"]["OverrideDefault"], "True")
         self.assertEqual(auto_theme["DarkMode"]["SameWithLightMode"], "False")
-        self.assertEqual(auto_theme["LightMode"]["HighlightColor"], "#1E1D1AFF")
-        self.assertEqual(auto_theme["DarkMode"]["HighlightColor"], "#F1EEE8FF")
-        self.assertEqual(auto_theme["DarkMode"]["TextColor"], "#E6E1D8FF")
+        self.assertEqual(auto_theme["LightMode"]["HighlightColor"], "#C68A2CFF")
+        self.assertEqual(auto_theme["DarkMode"]["HighlightColor"], "#E4B34BFF")
+        self.assertEqual(auto_theme["DarkMode"]["TextColor"], "#F5F0E3FF")
         self.assertEqual(auto_theme["Typography"]["WritingMode"], "Horizontal top-bottom")
 
         mac_color_fields = {
@@ -575,7 +575,7 @@ class RepositoryValidationTests(unittest.TestCase):
                                 )
                                 expected_foregrounds = (
                                     {
-                                        "light": {"172033", "596579", "C68A2C"},
+                                        "light": {"172033", "4D586B", "C68A2C"},
                                         "dark": {"F5F0E3", "AAB7CF", "E4B34B", "101522"},
                                     }
                                     if skin_root == "eosphoros"
@@ -1165,7 +1165,7 @@ class RepositoryValidationTests(unittest.TestCase):
                 )
                 css = archive.read("keyboard.css").decode("utf-8")
                 self.assertIn("eosphoros-theme:start", css)
-                self.assertIn("--surface: #11151b", css)
+                self.assertIn("--surface: #16223a", css)
                 self.assertEqual(archive.read("layout.js"), b"const layout = {};\n")
 
     def test_yong_android_original_source_builds_ready_skins(self) -> None:
@@ -2254,6 +2254,192 @@ columns:
                             contrast(scheme[foreground], scheme[background]), 4.5
                         )
 
+    def test_every_platform_skin_uses_the_shared_palette(self) -> None:
+        root = Path(__file__).resolve().parents[1]
+        themes = yaml.safe_load(
+            (root / "mobile_themes" / "palettes.yaml").read_text(encoding="utf-8")
+        )["themes"]
+
+        def abgr(value: str) -> int:
+            return int(value[5:7] + value[3:5] + value[1:3], 16)
+
+        desktop_roles = {
+            "text_color": "text",
+            "back_color": "background",
+            "border_color": "divider",
+            "hilited_text_color": "text",
+            "hilited_back_color": "background",
+            "candidate_text_color": "text",
+            "candidate_back_color": "background",
+            "hilited_candidate_text_color": "accent_text",
+            "hilited_candidate_back_color": "accent",
+            "comment_text_color": "secondary",
+            "hilited_comment_text_color": "accent_text",
+            "label_color": "secondary",
+            "hilited_label_color": "accent_text",
+        }
+        desktop_schemes = {
+            "EosphorosLight": "dawn",
+            "EosphorosDark": "night",
+            "EosphorosMono": "mono",
+        }
+        for name in ("weasel.yaml", "squirrel.yaml", "rabbit_themes.yaml"):
+            schemes = yaml.safe_load((root / name).read_text(encoding="utf-8"))[
+                "preset_color_schemes"
+            ]
+            for scheme_id, theme_id in desktop_schemes.items():
+                for field, role in desktop_roles.items():
+                    with self.subTest(file=name, scheme=scheme_id, field=field):
+                        self.assertEqual(
+                            schemes[scheme_id][field], abgr(themes[theme_id][role])
+                        )
+
+        css_roles = {
+            "surface": "keyboard",
+            "surface-raised": "key",
+            "surface-control": "alternative",
+            "surface-pressed": "pressed",
+            "text": "text",
+            "text-muted": "secondary",
+            "accent": "accent_strong",
+            "candidate-active": "alternative",
+            "divider": "divider",
+        }
+        for theme_id in ("dawn", "night"):
+            css = (
+                root / "packaging" / "yong" / "android" / "themes" / f"{theme_id}.css"
+            ).read_text(encoding="utf-8")
+            for variable, role in css_roles.items():
+                with self.subTest(theme=theme_id, variable=variable):
+                    self.assertIn(
+                        f"--{variable}: {themes[theme_id][role].lower()};", css
+                    )
+
+        def luminance(value: str) -> float:
+            channels = [int(value[index : index + 2], 16) / 255 for index in (1, 3, 5)]
+            linear = [
+                c / 12.92 if c <= 0.03928 else ((c + 0.055) / 1.055) ** 2.4
+                for c in channels
+            ]
+            return 0.2126 * linear[0] + 0.7152 * linear[1] + 0.0722 * linear[2]
+
+        def contrast(foreground: str, background: str) -> float:
+            high, low = sorted(
+                (luminance(foreground), luminance(background)), reverse=True
+            )
+            return (high + 0.05) / (low + 0.05)
+
+        skin_themes = {
+            "Eosphoros-Dawn": ("dawn", "night"),
+            "Eosphoros-Mono": ("mono", None),
+            "Eosphoros-Graphite": (None, None),
+        }
+        for skin_name, theme_ids in skin_themes.items():
+            skin = configparser.ConfigParser(interpolation=None)
+            skin.read(
+                root / "packaging" / "yong" / "skins" / skin_name / "skin.ini",
+                encoding="utf-8",
+            )
+            for section, theme_id in zip(("input", "input-dark"), theme_ids):
+                backgrounds = skin.get(section, "bg").split(",")
+                colors = skin.get(section, "color").split(",")
+                colors.append(skin.get(section, "page").split()[-1])
+                for color in colors:
+                    for background in backgrounds:
+                        with self.subTest(
+                            skin=skin_name, section=section, color=color
+                        ):
+                            self.assertGreaterEqual(contrast(color, background), 4.5)
+                if theme_id is None:
+                    continue
+                theme = themes[theme_id]
+                with self.subTest(skin=skin_name, section=section):
+                    self.assertEqual(backgrounds[0], theme["background"])
+                    self.assertEqual(
+                        set(colors), {theme["text"], theme["secondary"]}
+                    )
+
+        for theme_id, theme in themes.items():
+            for foreground, background in (
+                ("text", "background"),
+                ("text", "key"),
+                ("text", "pressed"),
+                ("secondary", "background"),
+                ("secondary", "key"),
+                ("secondary", "alternative"),
+                ("secondary", "keyboard"),
+                ("accent_text", "accent"),
+                ("accent_strong", "keyboard"),
+                ("accent_strong", "pressed"),
+                ("accent_strong", "alternative"),
+            ):
+                with self.subTest(theme=theme_id, pair=(foreground, background)):
+                    self.assertGreaterEqual(
+                        contrast(theme[foreground], theme[background]), 4.5
+                    )
+
+    def test_fcitx5_windows_next_themes_follow_the_shared_palette(self) -> None:
+        import tomllib
+
+        root = Path(__file__).resolve().parents[1]
+        themes = yaml.safe_load(
+            (root / "mobile_themes" / "palettes.yaml").read_text(encoding="utf-8")
+        )["themes"]
+        theme_root = root / "fcitx5" / "windows-next" / "themes"
+        self.assertEqual(
+            {path.name for path in theme_root.iterdir()},
+            {"eosphoros", "eosphoros-mono"},
+        )
+        color_keys = {
+            "background",
+            "border",
+            "candidate_text",
+            "label_text",
+            "comment_text",
+            "selected_background",
+            "selected_candidate_text",
+            "selected_label_text",
+            "selected_comment_text",
+            "preedit_text",
+        }
+        for theme_id in ("eosphoros", "eosphoros-mono"):
+            document = tomllib.loads(
+                (theme_root / theme_id / "theme.toml").read_text(encoding="utf-8")
+            )
+            self.assertEqual(document["format_version"], 1)
+            self.assertEqual(document["theme"]["id"], theme_id)
+            self.assertEqual(
+                set(document["common"]["candidate"]),
+                {"opacity", "geometry", "label"},
+            )
+            self.assertNotIn("fonts", document["common"])
+            for mode in ("light", "dark"):
+                colors = document[mode]["candidate"]["colors"]
+                self.assertEqual(set(colors), color_keys, (theme_id, mode))
+                for value in colors.values():
+                    self.assertRegex(value, r"^#[0-9A-F]{6}FF$")
+
+        document = tomllib.loads(
+            (theme_root / "eosphoros" / "theme.toml").read_text(encoding="utf-8")
+        )
+        roles = {
+            "background": "background",
+            "border": "divider",
+            "candidate_text": "text",
+            "label_text": "secondary",
+            "comment_text": "secondary",
+            "selected_background": "accent",
+            "selected_candidate_text": "accent_text",
+            "selected_label_text": "accent_text",
+            "selected_comment_text": "accent_text",
+            "preedit_text": "text",
+        }
+        for mode, palette_id in (("light", "dawn"), ("dark", "night")):
+            colors = document[mode]["candidate"]["colors"]
+            for key, role in roles.items():
+                with self.subTest(mode=mode, key=key):
+                    self.assertEqual(colors[key], themes[palette_id][role] + "FF")
+
     def test_custom_patch_index_comments_match_the_schema(self) -> None:
         root = Path(__file__).resolve().parents[1]
         schema = yaml.safe_load(
@@ -2297,6 +2483,10 @@ columns:
             "package.loadlib": r"\bpackage\.loadlib\b",
             "load": r"(?<![\w.:])load(?:string)?\s*\(",
             "debug.sethook": r"\bdebug\.sethook\b|\bsethook\s*\(",
+            "network or native module": (
+                r"require\s*\(?\s*[\"'](?:socket|ssl|ltn12|http|https|curl|ffi)\b"
+            ),
+            "busy wait": r"\bwhile\s+os\.(?:clock|time)\s*\(",
         }
         allowed = {
             # The calculator evaluates what the user typed, inside a sandbox
@@ -2324,6 +2514,20 @@ columns:
         self.assertIn('"calc", "t", Env)', calculator)
         self.assertIn("run_with_budget(func)", calculator)
         self.assertNotIn("pcall(func)\n  if not success", calculator)
+
+    def test_yong_android_skin_stays_offline_and_idle(self) -> None:
+        root = Path(__file__).resolve().parents[1]
+        skin = root / "packaging" / "yong" / "android"
+        sources = [skin / "skin" / "keyboard.css", skin / "skin" / "keyboard.html"]
+        sources.extend(sorted((skin / "themes").glob("*.css")))
+        pattern = re.compile(
+            r"https?://|\bfetch\s*\(|XMLHttpRequest|WebSocket"
+            r"|requestAnimationFrame|animation-iteration-count:\s*infinite"
+            r"|backdrop-filter|@import"
+        )
+        for path in sources:
+            with self.subTest(file=path.name):
+                self.assertIsNone(pattern.search(path.read_text(encoding="utf-8")))
 
     def test_lua_modules_do_not_touch_undeclared_globals(self) -> None:
         root = Path(__file__).resolve().parents[1]

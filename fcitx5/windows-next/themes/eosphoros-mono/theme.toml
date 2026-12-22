@@ -1,0 +1,45 @@
+format_version = 1
+
+[theme]
+id = "eosphoros-mono"
+name = "晨星·极简"
+version = "1.0.0"
+license = "GPL-3.0-or-later"
+description = "Black and white with no accent color"
+homepage = "https://github.com/0x696c757a696f/eosphoros-keytao"
+
+[common.candidate]
+opacity = 1.0
+
+[common.candidate.geometry]
+corner_radius_dip = 8.0
+border_width_dip = 1.0
+
+[common.candidate.label]
+visible = true
+style = "plain"
+font_scale = 0.85
+
+[light.candidate.colors]
+background = "#FFFFFFFF"
+border = "#000000FF"
+candidate_text = "#000000FF"
+label_text = "#666666FF"
+comment_text = "#666666FF"
+selected_background = "#000000FF"
+selected_candidate_text = "#FFFFFFFF"
+selected_label_text = "#FFFFFFFF"
+selected_comment_text = "#FFFFFFFF"
+preedit_text = "#000000FF"
+
+[dark.candidate.colors]
+background = "#000000FF"
+border = "#FFFFFFFF"
+candidate_text = "#FFFFFFFF"
+label_text = "#FFFFFFFF"
+comment_text = "#FFFFFFFF"
+selected_background = "#FFFFFFFF"
+selected_candidate_text = "#000000FF"
+selected_label_text = "#666666FF"
+selected_comment_text = "#666666FF"
+preedit_text = "#FFFFFFFF"
