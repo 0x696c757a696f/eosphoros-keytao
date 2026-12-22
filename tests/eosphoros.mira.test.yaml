@@ -38,3 +38,9 @@ deploy:
         assert: has_official_date()
       - send: xcu
         assert: has("笑") and has("🤣")
+  emoji_switch_off:
+    options:
+      emoji_cn: false
+    tests:
+      - send: xcu
+        assert: has("笑") and not has("🤣")

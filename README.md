@@ -581,7 +581,7 @@ Windows 也可以在小狼毫菜单的“输入法设定／获取更多输入方
 
 方案已经补齐了[中州韵助手](https://gitee.com/wubi98/rimetool)识别方案需要的结构：`default.yaml` 和 `default.custom.yaml` 都列出了 `eosphoros`，schema 里有方案名、开关状态和显式 `reset`、快捷键和 `menu/page_size`。它会按 `translator/dictionary` 找到当前档位的词库索引，索引的第一项是 `dicts/eosphoros/eosphoros.user`，薄荷模板可以据此找到个人词库。
 
-在 rimetool 里可以选“薄荷解析模板”。模板要的 `transcription`、`emoji`、`ascii_punct` 和 `melt_eng` 都有：`transcription` 和原来的 `jffh` 都能触发简繁转换，`emoji` 和 `emoji_cn` 都能触发表情，`melt_eng/prefix` 实际参与 `i` 英文入口的识别，`ascii_punct` 和 `full_shape` 是 Rime 原生开关。
+在 rimetool 里可以选“薄荷解析模板”。模板要的 `transcription`、`emoji`、`ascii_punct` 和 `melt_eng` 都有：`transcription` 和原来的 `jffh` 都能触发简繁转换，`emoji` 和 `emoji_cn` 都能触发表情（两组里任意一个打开就生效，所以别名默认都是关的，平时只用原来的开关），`melt_eng/prefix` 实际参与 `i` 英文入口的识别，`ascii_punct` 和 `full_shape` 是 Rime 原生开关。
 
 > [!WARNING]
 > 宗派词库和几个大词库的正文里保留了分类注释，方便人工审阅。rimetool 不建议正文带注释，所以请不要在 rimetool 里对这些大码表做“全库重写”。正常浏览、编译和打字不受影响。
@@ -778,7 +778,7 @@ patch:
   translator/enable_user_dict: true
 ```
 
-打开后中文顶功会自动停用，分号和单引号改作分隔符。相关的按键调整在 `eosphoros.custom.yaml` 的注释里有说明。
+打开后中文顶功会自动停用，分号和单引号改作分隔符。这两行在 `eosphoros.custom.yaml` 里已经写好，去掉行首的 `#` 再重新部署就行。
 
 </details>
 

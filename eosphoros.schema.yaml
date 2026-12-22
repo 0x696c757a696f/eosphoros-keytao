@@ -91,47 +91,48 @@ melt_eng:
   enable_completion: true
 
 switches:
-  - name: ascii_mode  # custom.yaml的开关0
+  - name: ascii_mode  # custom.yaml 里是 switches/@0
     states: [ 中文, 英文 ]
     reset: 0
-  - name: jffh  # custom.yaml的开关1
+  - name: jffh  # custom.yaml 里是 switches/@1
     states: [ 简体, 繁體 ]
     reset: 0
   # 薄荷解析模板使用的简繁别名；OpenCC 过滤器同时识别 jffh 与 transcription。
   - name: transcription
     states: [ 简体, 繁體 ]
     reset: 0
-  - name: completion  # custom.yaml的开关2
+  - name: completion  # custom.yaml 里是 switches/@3
     states: [ 简约, 逐码展示 ]
     reset: 1
-  - name: emoji_cn  # custom.yaml的开关3
+  - name: emoji_cn  # custom.yaml 里是 switches/@4
     states: [ 简约, 表情展示 ]
     reset: 1
-  - name: direct_symbols  # custom.yaml的开关4
+  - name: direct_symbols  # custom.yaml 里是 switches/@5
     states: [ 快符关, 快符开 ]
     reset: 1
-  - name: smarttwo  # custom.yaml的开关5
+  - name: smarttwo  # custom.yaml 里是 switches/@6
     states: [ ";次选关", ";次选开" ]
     reset: 0
-  - name: jisuanqi  # custom.yaml的开关6
+  - name: jisuanqi  # custom.yaml 里是 switches/@7
     states: [ 计算关, 计算开 ]
     reset: 1
-  - name: auto_fallback  # custom.yaml的开关7
+  - name: auto_fallback  # custom.yaml 里是 switches/@8
     states: [ 空顶关, 空顶开 ]
     reset: 0
-  - name: sbb_hint  # custom.yaml的开关8
+  - name: sbb_hint  # custom.yaml 里是 switches/@9
     states: [ 简约, 630提示 ]
     reset: 1
-  - name: mars  # custom.yaml的开关9
+  - name: mars  # custom.yaml 里是 switches/@10
     states: [ 地球文, 火星文 ] #火星文
     reset: 0
-  - name: full_shape  # custom.yaml的开关10
+  - name: full_shape  # custom.yaml 里是 switches/@11
     states: [ 半角, 全角 ]
     reset: 0
   # 薄荷解析模板别名；保留既有 jffh/emoji_cn 以兼容原有快捷键。
+  # 别名与 emoji_cn 任一开启即显示表情，所以别名默认关，否则 emoji_cn 关不掉表情。
   - name: emoji
     states: [ 简约, 表情展示 ]
-    reset: 1
+    reset: 0
   - name: ascii_punct
     states: [ "。，", ".," ]
     reset: 0

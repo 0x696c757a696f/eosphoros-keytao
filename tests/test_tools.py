@@ -1752,6 +1752,11 @@ class RepositoryValidationTests(unittest.TestCase):
         self.assertLess(schema.index("melt_eng:"), schema.index("  - name: ascii_punct"))
         self.assertIn("options: [ jffh, transcription ]", schema)
         self.assertEqual(schema.count("options: [ emoji_cn, emoji ]"), 2)
+        switches = {
+            switch["name"]: switch for switch in yaml.safe_load(schema)["switches"]
+        }
+        for alias in ("transcription", "emoji"):
+            self.assertEqual(switches[alias]["reset"], 0, alias)
         self.assertIn('ctx:get_option("emoji_cn") or ctx:get_option("emoji")', opencc_filter)
         self.assertIn('config:get_string("melt_eng/prefix")', processor)
 
@@ -2246,6 +2251,38 @@ columns:
                         self.assertGreaterEqual(
                             contrast(scheme[foreground], scheme[background]), 4.5
                         )
+
+    def test_custom_patch_index_comments_match_the_schema(self) -> None:
+        root = Path(__file__).resolve().parents[1]
+        schema = yaml.safe_load(
+            (root / "eosphoros.schema.yaml").read_text(encoding="utf-8")
+        )
+        custom = (root / "eosphoros.custom.yaml").read_text(encoding="utf-8")
+
+        resets = re.findall(
+            r"^  switches/@(\d+)/reset: \d+\s+# \[ (.+?), (.+?) \]$", custom, re.M
+        )
+        self.assertGreaterEqual(len(resets), 11)
+        for index, first, second in resets:
+            with self.subTest(switch=index):
+                self.assertEqual(
+                    [str(state) for state in schema["switches"][int(index)]["states"]],
+                    [first, second],
+                )
+
+        section = custom[custom.index("# processors 索引") : custom.index("流式输入配置")]
+        processors, filters = section.split("# filters 索引")
+        for text, components in (
+            (processors, schema["engine"]["processors"]),
+            (filters, schema["engine"]["filters"]),
+        ):
+            documented = re.findall(r"@(\d+) (\w+)", text)
+            self.assertEqual(len(documented), len(components))
+            for index, name in documented:
+                with self.subTest(component=name):
+                    self.assertIn(name, components[int(index)])
+
+        self.assertNotRegex(custom, r"key_binder/bindings/@\d+")
 
     def test_heavy_automation_reuses_pixi_without_pip_bootstrap(self) -> None:
         root = Path(__file__).resolve().parents[1]
