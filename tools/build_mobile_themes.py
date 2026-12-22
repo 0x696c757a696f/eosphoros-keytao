@@ -259,10 +259,17 @@ IOS_SKIN_URL_DESTINATIONS = frozenset(
         ("https", "github.com"),
         ("https", "www.google.com"),
         ("https", "www.bing.com"),
+        ("https", "cn.bing.com"),
         ("https", "www.baidu.com"),
         ("itms-apps", "search.itunes.apple.com"),
         ("baidumap", "map"),
         ("iosamap", "poi"),
+        ("bilibili", "search"),
+        ("openapp.jdmobile", "virtual"),
+        ("snssdk1128", "search"),
+        ("taobao", "s.taobao.com"),
+        ("xhsdiscover", "search"),
+        ("zhihu", "search"),
     }
 )
 IOS_SKIN_URL_PATTERN = re.compile(
@@ -491,65 +498,6 @@ def recolor_template_text(
     return result
 
 
-HAMSTER_FLOAT_SEARCH_BUTTONS = ("2_Button", "9_Button", "10_Button")
-HAMSTER_FLOAT_SEARCH_DROPPED_IMAGES = frozenset({"tb", "jd", "xhs", "bili"})
-HAMSTER_FLOAT_SEARCH_BLOCK_RE = re.compile(
-    r"^(\d+_Button)(?:BackgroundStyle|ForegroundStyle)?:\n(?:(?:[ \t].*)?\n)*",
-    re.M,
-)
-
-
-def is_hamster_float_search(relative: str) -> bool:
-    return Path(relative).name.startswith("floatsearch_") and relative.endswith(
-        ".yaml"
-    )
-
-
-def is_dropped_hamster_resource(relative: str) -> bool:
-    path = Path(relative)
-    return (
-        path.parent.name == "resources"
-        and path.stem in HAMSTER_FLOAT_SEARCH_DROPPED_IMAGES
-    )
-
-
-def trim_hamster_float_search(text: str, relative: str) -> str:
-    """Keep the general web search and the two map lookups, in one row."""
-    layout = re.search(r"^keyboardLayout:\n(?:(?:[ \t].*)?\n)*", text, re.M)
-    if layout is None:
-        raise ValueError(f"upstream skin template changed: {relative}: keyboardLayout")
-    cells = "".join(
-        f"      - Cell: {button}\n" for button in HAMSTER_FLOAT_SEARCH_BUTTONS
-    )
-    text = (
-        text[: layout.start()]
-        + "keyboardLayout:\n  - HStack:\n      subviews:\n"
-        + cells
-        + "\n"
-        + text[layout.end():]
-    )
-    seen: set[str] = set()
-
-    def keep(match: re.Match[str]) -> str:
-        seen.add(match.group(1))
-        return match.group(0) if match.group(1) in HAMSTER_FLOAT_SEARCH_BUTTONS else ""
-
-    text = HAMSTER_FLOAT_SEARCH_BLOCK_RE.sub(keep, text)
-    missing = set(HAMSTER_FLOAT_SEARCH_BUTTONS) - seen
-    if missing:
-        raise ValueError(
-            f"upstream skin template changed: {relative}: {', '.join(sorted(missing))}"
-        )
-    return re.sub(
-        r"(^2_Button:\n  size:\n    )(height|width): 1/4\n",
-        lambda match: f"{match.group(1)}{match.group(2)}: 1/2\n"
-        if match.group(2) == "height"
-        else match.group(0),
-        text,
-        flags=re.M,
-    )
-
-
 WANXIANG_COLOR_KEYS = {
     "字母键背景颜色-普通": "key",
     "字母键背景颜色-高亮": "pressed",
@@ -770,8 +718,6 @@ def adapt_mature_skin(
                     if dark_theme is not None and "/dark/" in f"/{relative}"
                     else theme
                 )
-                if semantic_hamster_colors and is_dropped_hamster_resource(relative):
-                    continue
                 if relative == "demo.png":
                     data = recolor_template_preview(data, theme)
                 elif suffix in {".yaml", ".yml", ".jsonnet", ".libsonnet", ".md", ".txt"}:
@@ -787,8 +733,6 @@ def adapt_mature_skin(
                         relative,
                         dark_theme,
                     )
-                    if semantic_hamster_colors and is_hamster_float_search(relative):
-                        content = trim_hamster_float_search(content, relative)
                     data = content.encode("utf-8")
                 target = skin_root / Path(relative)
                 target.parent.mkdir(parents=True, exist_ok=True)
