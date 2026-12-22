@@ -866,6 +866,7 @@ local LUNAR_SICHEN = {"子时(夜半｜三更)", "丑时(鸡鸣｜四更)", "寅
 
 local GetLunarSichen= function(time,t)
 	local time=tonumber(time)
+	local sj
 	if tonumber(t)==1 then sj=math_floor((time+1)/2)+1 elseif tonumber(t)==0 then sj=math_floor((time+13)/2)+1 end
 	if sj>12 then return LUNAR_SICHEN[sj-12] else return LUNAR_SICHEN[sj] end
 end
@@ -1040,7 +1041,7 @@ end
 local function Date2LunarDate(Gregorian)
 	Gregorian=tostring(Gregorian)
 	ensure_lunar_data()
-	local Year,Month,Day,Pos,Data0,Data1,MonthInfo,LeapInfo,Leap,Newyear,Data2,Data3,Date1,Date2,LYear,thisMonthInfo,LMonth
+	local Year,Month,Day,Pos,Data0,Data1,MonthInfo,LeapInfo,Leap,Newyear,Data2,Data3,Date1,Date2,Date3,LYear,thisMonthInfo,LMonth
 	Year =tonumber(string_sub(Gregorian,1,4))  Month =tonumber(string_sub(Gregorian,5,6))
 	Day =tonumber(string_sub(Gregorian,7,8))
 	if (Year>2100 or Year<1899 or Month>12 or Month<1 or Day<1 or Day>31 or string.len(Gregorian)<8) then

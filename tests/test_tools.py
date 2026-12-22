@@ -2321,6 +2321,38 @@ columns:
         self.assertIn("run_with_budget(func)", calculator)
         self.assertNotIn("pcall(func)\n  if not success", calculator)
 
+    def test_lua_modules_do_not_touch_undeclared_globals(self) -> None:
+        root = Path(__file__).resolve().parents[1]
+        luac = shutil.which("luac5.4") or shutil.which("luac")
+        if not luac:
+            self.skipTest("luac is unavailable")
+
+        known = set(
+            """
+            _G _VERSION assert collectgarbage error getmetatable ipairs load
+            loadstring next pairs pcall print rawequal rawget rawlen rawset
+            require select setfenv setmetatable tonumber tostring type unpack
+            xpcall coroutine debug io math os package string table utf8 jit
+            yield log rime_api Candidate ShadowCandidate UniquifiedCandidate
+            ReverseLookup ReverseDb Opencc Memory Projection Component
+            KeyEvent KeySequence Phrase Segment Translation
+            """.split()
+        )
+        pattern = re.compile(r"\b[GS]ETTABUP\b.*;\s*_ENV \"([A-Za-z_]\w*)\"")
+        for path in sorted((root / "lua").rglob("*.lua")):
+            result = subprocess.run(
+                [luac, "-l", "-p", str(path)],
+                capture_output=True,
+                text=True,
+                encoding="utf-8",
+                errors="replace",
+                check=False,
+            )
+            self.assertEqual(result.returncode, 0, result.stderr)
+            undeclared = sorted(set(pattern.findall(result.stdout)) - known)
+            with self.subTest(file=path.name):
+                self.assertEqual(undeclared, [])
+
     def test_heavy_automation_reuses_pixi_without_pip_bootstrap(self) -> None:
         root = Path(__file__).resolve().parents[1]
         workflows = root / ".github" / "workflows"

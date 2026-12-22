@@ -482,6 +482,12 @@ local function restore_code_without_backslash(ctx)
     return restore_plain_input(ctx, code)
 end
 
+local function set_default_shorten_display()
+    if state.command_candidates and state.command_candidates[1] then
+        state.display_word = state.command_candidates[1]
+    end
+end
+
 local function handle_shorten_wait_backspace(ctx)
     local idx = tonumber(state.shorten_idx or 1) or 1
     if idx > 1 then
@@ -562,12 +568,6 @@ local function handle_collect_backspace(ctx)
     if ctx.input and ctx.input ~= "" then return kNoop end
     reset(ctx)
     return kAccepted
-end
-
-local function set_default_shorten_display()
-    if state.command_candidates and state.command_candidates[1] then
-        state.display_word = state.command_candidates[1]
-    end
 end
 
 local function begin_shorten_wait(ctx, target_code)
