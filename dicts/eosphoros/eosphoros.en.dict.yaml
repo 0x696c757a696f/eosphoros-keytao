@@ -2,18 +2,18 @@
 # encoding: utf-8
 #
 # Generated from iDvel/rime-ice; do not edit by hand.
-# Source commit: 927e1cf1d3eeb9bf4be85e3f684dba4dd485b6f6
+# Source commit: a324536f15d62f0f46315c4ee93f58d01d294342
 # Sources: en_dicts/en.dict.yaml, en_dicts/en_ext.dict.yaml
 # Codes are normalized to lowercase letters and prefixed with i.
 # Imported by the main eosphoros table; no auxiliary schema is needed.
-# Source rows: 23986
+# Source rows: 23987
 # Generated rows: 23730
-# Deduplicated inside upstream: 247
+# Deduplicated inside upstream: 248
 # Skipped unreachable rows: 0
 # Skipped local code collisions: 9
 ---
 name: eosphoros.en
-version: "2026-12-01"
+version: "2026-12-22"
 sort: original
 ...
 

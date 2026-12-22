@@ -1,10 +1,10 @@
 {
-  "generated_on": "2026-12-01",
+  "generated_on": "2026-12-22",
   "sources": {
     "rime_jiandao": {
       "repository": "amorphobia/rime-jiandao",
       "branch": "master",
-      "commit": "001cdabba07856edc8267cbe99f4894fb94dad94",
+      "commit": "be183a4bc8608a697ad073ce479e429ebe84d027",
       "license": "AGPL-3.0-or-later",
       "files": [
         "dicts/01.danzi.txt",
@@ -14,7 +14,7 @@
     "rime_ice": {
       "repository": "iDvel/rime-ice",
       "branch": "main",
-      "commit": "927e1cf1d3eeb9bf4be85e3f684dba4dd485b6f6",
+      "commit": "a324536f15d62f0f46315c4ee93f58d01d294342",
       "license": "GPL-3.0",
       "files": [
         "cn_dicts/base.dict.yaml",
@@ -28,7 +28,7 @@
     "rime_wanxiang": {
       "repository": "amzxyz/rime-wanxiang-data",
       "branch": "wanxiang",
-      "commit": "92b32292f36285a8ddf98efcfb8b371fddc0b225",
+      "commit": "eeff2a4d101981c99def6cb5a569e89f020120b7",
       "license": "CC-BY-4.0",
       "files": [
         "dicts/yaopin.dict.yaml",
@@ -45,7 +45,7 @@
     "xmjd6_rere": {
       "repository": "hugh7007/xmjd6-rere",
       "branch": "xmjd6",
-      "commit": "4caa5d715c9d424b38721d9854ebafaa16b04c4d",
+      "commit": "f912466fc9c2c44c16e3a6789ae86c2261a54ab9",
       "baseline_commit": "2c2842441fd190f855d87780edf08d335c386ba2",
       "license": "Authorized upstream (see THIRD_PARTY.md)",
       "files": [
@@ -65,79 +65,79 @@
   },
   "generated": {
     "dicts/eosphoros/eosphoros.danzi.dict.yaml": {
-      "sha256": "6f7788d0f4ca58d40a9b807fd47f7fe2e6a601f773cf3cdacc1f4ae7db6f8928",
-      "rows": 36294
+      "sha256": "8323fe587992e702f5fe1fe19462fa2d6c8704eabb6c2f4e8c135612624f7f07",
+      "rows": 36299
     },
     "dicts/eosphoros/eosphoros.ice.dict.yaml": {
-      "sha256": "4924ebf0e804f0b0ca9848abb966f001375062938a105ca23b6e661dae14affc",
-      "rows": 355183
+      "sha256": "4779312ddabed29a1830bd7154bc7c475da4c04a6eabb413fcfc71d8982962dd",
+      "rows": 355175
     },
     "dicts/eosphoros/eosphoros.en.dict.yaml": {
-      "sha256": "def96d98da103104e43d52becf6f5af823f2e20b5ad97c7b3ef0f98b5ab4967b",
+      "sha256": "582648bcb13755b6d90f9df740bd240aa96bb40dd2eb715d5367eb0d9d5c2573",
       "rows": 23730
     },
     "opencc/eosphoros/eosphoros_emoji_extra_chars.lua": {
-      "sha256": "9b9b2564dd9e162b1728db5a6b5c18d2279652ab8c4703b33bb91c69092b1f76",
+      "sha256": "eb9cbab9e155196a47efc12d551c1a87c1fb12eb9934e3eb036d18e5e31508d0",
       "rows": 34
     },
     "opencc/eosphoros/eosphoros_emoji_extra_phrases_index.lua": {
-      "sha256": "e2174eb5c917acf854a47e9fb4b4c194b7d33d9c0727464f8d1230f6d7b3859a",
+      "sha256": "659e595b58251a567971d1b16cb27562b78c3028916cd71f760220c6864d70c7",
       "rows": 886
     },
     "opencc/eosphoros/eosphoros_emoji_extra_phrases_0.lua": {
-      "sha256": "a5f76a240e830361034d6dde36345419a2ccfe41c89e851354ac8f30ea30921d",
+      "sha256": "af838647485eb4f1f1a43e9d4c44da12206ba711d3cb00354e84bdc9271ec276",
       "rows": 2483
     },
     "dicts/eosphoros/eosphoros.wanxiang.yaopin.dict.yaml": {
-      "sha256": "d9fd7eec8de1596e35d1e222356319a0300e6102738e121aa98c760cf31c2562",
-      "rows": 16239
+      "sha256": "dca40e8b63eef9466cec7bd23ee4538db9912a7c0e17b3593c586e73e7b1c4af",
+      "rows": 16243
     },
     "dicts/eosphoros/eosphoros.wanxiang.yixue.dict.yaml": {
-      "sha256": "36bf005442fbb7a929728b9d9304da124c488b55066b730280ff75be21576e5d",
-      "rows": 17668
+      "sha256": "ad50f73d8eaec9517138fa704321c0c42f95a17006912a4652052098ddde1824",
+      "rows": 17669
     },
     "dicts/eosphoros/eosphoros.wanxiang.huaxue.dict.yaml": {
-      "sha256": "b37d253fc766ac5125372a4e0016329e57cf9bff05c86a9e5696d12c76423c8e",
-      "rows": 14593
+      "sha256": "32a3668f05792d54eb1f0be080f27b503efaf256b49d0b7118e54c700bf9c765",
+      "rows": 14595
     },
     "dicts/eosphoros/eosphoros.wanxiang.diming.dict.yaml": {
-      "sha256": "cbce15b9f79880e46dc35438885a8e39d49d91ab6c74791d6a5e70f401ec3a63",
-      "rows": 5901
+      "sha256": "ec058a5963bbfd850ad01349cbbd7b1c7482b711804fcfd57f0d097b56a98a92",
+      "rows": 5921
     },
     "dicts/eosphoros/eosphoros.wanxiang.mingren.dict.yaml": {
-      "sha256": "5896ff2b9059affec313046813b83fe8b0465b344cd7eade5d0adfa82b3dfe47",
-      "rows": 9292
+      "sha256": "56e376b99379832f1eabb0f871d8c060e2375f8b0827dcbfd9aec83ec6bf88fb",
+      "rows": 9289
     },
     "dicts/eosphoros/eosphoros.wanxiang.taifeng.dict.yaml": {
-      "sha256": "f1ab8806a12c070a969f2d92629436d47a267fd22d88457319bd4e75d9bae6bd",
+      "sha256": "088522fa779e9217bac8cb9e2fd2eefe6552ac0a5cf5c98caa6dbb1245a57e57",
       "rows": 190
     },
     "dicts/eosphoros/eosphoros.wanxiang.jichu.dict.yaml": {
-      "sha256": "6cc328162d2ef725116aa0b7031c4a1a49f1c57a985f17ac145fe949e01d0da8",
-      "rows": 150
+      "sha256": "3c58cc4e4c760e36d62144cf89ba092ece6bc57a02e5eee4b7b2fd8604fa7d77",
+      "rows": 151
     },
     "dicts/eosphoros/eosphoros.wanxiang.wuzhong.dict.yaml": {
-      "sha256": "a15a9db21b449a40ceffe2272a6170091314a5a58c858155423ea51b248c9f74",
-      "rows": 3273
+      "sha256": "97f8eab14be62d8091e29aa0904ae88e18819ac4a5a1edd599d5dfa47a7d823a",
+      "rows": 3258
     },
     "dicts/eosphoros/eosphoros.wanxiang.yiren.dict.yaml": {
-      "sha256": "e9226ae6ed5bf43bfa4d3c3aa3d30f15d82670f0933ae416a6e01b8600ff4756",
-      "rows": 846
+      "sha256": "880f048ed8aabed2d3b1e4aa88d5b76a668aa02e98eee8f180e22fe7cbefec7d",
+      "rows": 845
     },
     "dicts/eosphoros/eosphoros.rere.cizu.dict.yaml": {
-      "sha256": "226ff9155f1211bede5099260c25c0f477a8712953e3ab3f474025d3f26ac21f",
-      "rows": 906
+      "sha256": "ac79cf7491f808afbd15cd9765a4993be2350cb3da21ec182268e72acc95518d",
+      "rows": 1063
     },
     "dicts/eosphoros/eosphoros.rere.fjcy.dict.yaml": {
-      "sha256": "b8712b56fc27328e9ac58046da166106fa914633007513c3caa68d0530711059",
-      "rows": 21914
+      "sha256": "2c3a3d5adf0363fe9795deeffa4b3c17eec0c1ae7886116fa73f0036a2a6b3a1",
+      "rows": 21904
     },
     "dicts/eosphoros/eosphoros.bible.cuv.dict.yaml": {
-      "sha256": "14afd0ebd6dabae60ee73b76b2c6725a42ddee5ea93d8dedbf572df63ba06b23",
+      "sha256": "148d4450ef8ceb483c0b6b45b5f4ffa853f57b766ffe324ee660106daf0af900",
       "rows": 19
     },
     "dicts/eosphoros/eosphoros.bible.sigao.dict.yaml": {
-      "sha256": "a3da34577e953a438d02a7b8072bd860384845afe865515dd4e7a70413c06b37",
+      "sha256": "af9711536e63241ec3482fbb87a6f5035ef2d02c45b53c88c2e677ac402f40bf",
       "rows": 33
     }
   },
@@ -154,9 +154,9 @@
     "bible_skipped_rare_sigao": 1417,
     "bible_source_cuv": 2676,
     "bible_source_sigao": 2609,
-    "combined_collision_rows": 48969,
-    "combined_rows": 1135291,
-    "deduplicated_local": 282432,
+    "combined_collision_rows": 48968,
+    "combined_rows": 1135292,
+    "deduplicated_local": 282445,
     "deduplicated_upstream": 2612,
     "emoji_deduplicated_local": 2340,
     "emoji_extra_char_rows": 34,
@@ -164,71 +164,71 @@
     "emoji_extra_phrase_rows": 2483,
     "emoji_extra_rows": 2517,
     "emoji_source_rows": 4857,
-    "english_deduplicated_upstream": 247,
+    "english_deduplicated_upstream": 248,
     "english_generated_rows": 23730,
     "english_skipped_local_code_collision": 9,
-    "english_source_rows": 23986,
-    "generated_before_collision_pruning": 483242,
+    "english_source_rows": 23987,
+    "generated_before_collision_pruning": 483238,
     "generated_medicine_names": 1053,
-    "generated_rows": 355183,
-    "ice_collision_rows": 2062,
+    "generated_rows": 355175,
+    "ice_collision_rows": 2060,
     "local_collision_rows": 33649,
-    "local_rows": 780108,
+    "local_rows": 780117,
     "recognized_medicine_names": 1626,
     "skipped_candidate_cap": 3,
-    "skipped_collision_budget": 128056,
+    "skipped_collision_budget": 128060,
     "skipped_low_value_long_ext": 5803,
     "skipped_low_value_numeric_template": 18153,
     "skipped_low_value_overlong": 2141,
-    "skipped_low_value_rare_base": 76384,
-    "skipped_protected_local_collision": 10783,
+    "skipped_low_value_rare_base": 76385,
+    "skipped_protected_local_collision": 10790,
     "skipped_rejected": 346,
     "skipped_unaligned": 696,
     "skipped_unencodable": 678,
-    "source_rows": 883270,
-    "unavoidable_code_collisions": 136463,
-    "wanxiang_deduplicated_local": 328711,
-    "wanxiang_deduplicated_upstream": 17724,
-    "wanxiang_generated_diming": 5901,
-    "wanxiang_generated_huaxue": 14593,
-    "wanxiang_generated_jichu": 150,
-    "wanxiang_generated_mingren": 9292,
-    "wanxiang_generated_rows": 68152,
+    "source_rows": 883287,
+    "unavoidable_code_collisions": 136467,
+    "wanxiang_deduplicated_local": 328987,
+    "wanxiang_deduplicated_upstream": 15258,
+    "wanxiang_generated_diming": 5921,
+    "wanxiang_generated_huaxue": 14595,
+    "wanxiang_generated_jichu": 151,
+    "wanxiang_generated_mingren": 9289,
+    "wanxiang_generated_rows": 68161,
     "wanxiang_generated_taifeng": 190,
-    "wanxiang_generated_wuzhong": 3273,
-    "wanxiang_generated_yaopin": 16239,
-    "wanxiang_generated_yiren": 846,
-    "wanxiang_generated_yixue": 17668,
-    "wanxiang_skipped_collision": 19653,
-    "wanxiang_skipped_low_value_general_long_tail": 1145579,
-    "wanxiang_skipped_low_value_incomplete": 91855,
-    "wanxiang_skipped_low_value_minor_entertainer": 9998,
-    "wanxiang_skipped_low_value_non_han_or_length": 737,
+    "wanxiang_generated_wuzhong": 3258,
+    "wanxiang_generated_yaopin": 16243,
+    "wanxiang_generated_yiren": 845,
+    "wanxiang_generated_yixue": 17669,
+    "wanxiang_skipped_collision": 19655,
+    "wanxiang_skipped_low_value_general_long_tail": 1161221,
+    "wanxiang_skipped_low_value_incomplete": 91564,
+    "wanxiang_skipped_low_value_minor_entertainer": 10000,
+    "wanxiang_skipped_low_value_non_han_or_length": 746,
     "wanxiang_skipped_low_value_not_chemical": 10165,
-    "wanxiang_skipped_low_value_rare_famous_name": 3885,
-    "wanxiang_skipped_low_value_rare_species": 53857,
-    "wanxiang_skipped_low_value_weak_place": 75716,
+    "wanxiang_skipped_low_value_rare_famous_name": 3898,
+    "wanxiang_skipped_low_value_rare_species": 56341,
+    "wanxiang_skipped_low_value_weak_place": 75745,
     "wanxiang_skipped_rejected": 2,
     "wanxiang_skipped_unencodable": 70,
-    "wanxiang_source_diming": 89415,
+    "wanxiang_source_diming": 89476,
     "wanxiang_source_huaxue": 33091,
-    "wanxiang_source_jichu": 1558983,
-    "wanxiang_source_mingren": 22281,
-    "wanxiang_source_rows": 1826104,
+    "wanxiang_source_jichu": 1574677,
+    "wanxiang_source_mingren": 22293,
+    "wanxiang_source_rows": 1841813,
     "wanxiang_source_taifeng": 217,
-    "wanxiang_source_wuzhong": 66321,
-    "wanxiang_source_yaopin": 19929,
-    "wanxiang_source_yiren": 14441,
-    "wanxiang_source_yixue": 21426,
-    "xmjd6_added_upstream_cizu": 1540,
-    "xmjd6_added_upstream_fjcy": 33799,
-    "xmjd6_deduplicated": 1419,
-    "xmjd6_generated_cizu": 906,
-    "xmjd6_generated_fjcy": 21914,
-    "xmjd6_skipped_collision": 10493,
+    "wanxiang_source_wuzhong": 66260,
+    "wanxiang_source_yaopin": 19924,
+    "wanxiang_source_yiren": 14447,
+    "wanxiang_source_yixue": 21428,
+    "xmjd6_added_upstream_cizu": 1800,
+    "xmjd6_added_upstream_fjcy": 33781,
+    "xmjd6_deduplicated": 1456,
+    "xmjd6_generated_cizu": 1063,
+    "xmjd6_generated_fjcy": 21904,
+    "xmjd6_skipped_collision": 10546,
     "xmjd6_skipped_rejected": 22,
-    "xmjd6_skipped_unencodable": 585,
-    "xmjd6_source_cizu": 372620,
-    "xmjd6_source_fjcy": 520201
+    "xmjd6_skipped_unencodable": 590,
+    "xmjd6_source_cizu": 373107,
+    "xmjd6_source_fjcy": 519685
   }
 }

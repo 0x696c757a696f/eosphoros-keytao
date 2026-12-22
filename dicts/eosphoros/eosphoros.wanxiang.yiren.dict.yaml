@@ -2,16 +2,16 @@
 # encoding: utf-8
 #
 # Generated from amzxyz/rime-wanxiang-data; do not edit by hand.
-# Source commit: 92b32292f36285a8ddf98efcfb8b371fddc0b225
+# Source commit: eeff2a4d101981c99def6cb5a569e89f020120b7
 # Selected source: dicts/yiren.dict.yaml.
 # Pinyin weights are used only for filtering/order; codes are regenerated as eosphoros.
 # Curated local vocabulary takes precedence; colliding rows are omitted.
 # Accepted codes are protected while the lower-priority Rime-Ice fallback is rebuilt.
-# Source rows in category: 14441
-# Generated rows in category: 846
+# Source rows in category: 14447
+# Generated rows in category: 845
 ---
 name: eosphoros.wanxiang.yiren
-version: "2026-12-01"
+version: "2026-12-22"
 sort: original
 ...
 
@@ -471,7 +471,6 @@ sort: original
 李宗盛	lzevo
 刘子豪	lzhoao
 李左车	lzjvvv
-李子柒	lzqvaa
 马保国	mbgaii
 马德华	mdhaui
 马达洛尼	mdlna

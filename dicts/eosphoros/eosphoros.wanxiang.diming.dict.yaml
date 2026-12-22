@@ -2,16 +2,16 @@
 # encoding: utf-8
 #
 # Generated from amzxyz/rime-wanxiang-data; do not edit by hand.
-# Source commit: 92b32292f36285a8ddf98efcfb8b371fddc0b225
+# Source commit: eeff2a4d101981c99def6cb5a569e89f020120b7
 # Selected source: dicts/diming.dict.yaml.
 # Pinyin weights are used only for filtering/order; codes are regenerated as eosphoros.
 # Curated local vocabulary takes precedence; colliding rows are omitted.
 # Accepted codes are protected while the lower-priority Rime-Ice fallback is rebuilt.
-# Source rows in category: 89415
-# Generated rows in category: 5901
+# Source rows in category: 89476
+# Generated rows in category: 5921
 ---
 name: eosphoros.wanxiang.diming
-version: "2026-12-01"
+version: "2026-12-22"
 sort: original
 ...
 
@@ -368,7 +368,6 @@ sort: original
 崔湾村	cwcia
 曹湾村	cwcv
 村卫生站	cweq
-藏传佛寺	cwfsi
 曹川镇	cwqvu
 村尾总站	cwzqv
 采血站	cxquuo
@@ -553,6 +552,7 @@ sort: original
 大城镇	djqvvi
 道场寺	djsovv
 大金寺	djsviv
+董家湾	djwioa
 邓家湾站	djwqa
 戴家湾	djwuoa
 丁家湾	djwvoa
@@ -896,7 +896,9 @@ sort: original
 石角站	ejqvu
 石碣镇	ejqvvi
 沈家湾	ejwaoa
+史家湾	ejwioa
 筲箕湾站	ejwqu
+石家湾	ejwvo
 双江县	ejxaai
 水晶乡	ejxaoa
 水城县	ejxavi
@@ -1493,6 +1495,7 @@ sort: original
 根津站	gjqvao
 广觉寺	gjsoov
 郭家湾	gjwooa
+龚家湾	gjwvoa
 藁城县	gjxivi
 高淳县	gjxoai
 宫城县	gjxovi
@@ -1806,9 +1809,11 @@ sort: original
 惠城镇	hjqvvi
 化成寺	hjsivv
 宏觉寺	hjsoo
+贺家湾	hjwaoa
 何家湾	hjwi
 何家湾站	hjwq
-韩家湾	hjwuoa
+胡家湾	hjwuoa
+黄家湾	hjwvoa
 河津县	hjxaai
 河集乡	hjxaia
 河间县	hjxaoi
@@ -1955,7 +1960,7 @@ sort: original
 黄丝村	hscv
 河松街站	hsjq
 后三乡	hsxuva
-红色驿站	hsyq
+红色驿站	hsyqa
 华堂村	htcii
 韩台村	htcua
 黄潭村	htcva
@@ -2362,7 +2367,9 @@ sort: original
 超戒寺	jjsvv
 江家屯	jjtaov
 江家湾	jjwaoa
+焦家湾	jjwioa
 姜家湾	jjwooa
+九家湾	jjwuoa
 江津县	jjxaai
 陈家乡	jjxaoa
 级及县	jjxaui
@@ -3017,6 +3024,9 @@ sort: original
 罗家屯	ljtiov
 李家屯	ljtvov
 罗家湾	ljwioa
+廖家湾	ljwooa
+乐家湾	ljwuo
+龙家湾	ljwvoa
 梁家乡	ljxaoa
 隆昌县	ljxaoi
 陆家巷	ljxaov
@@ -3411,6 +3421,7 @@ sort: original
 木津站	mjqvao
 梅城镇	mjqvvi
 梅津寺	mjsvav
+毛家湾	mjwuoa
 马集乡	mjxaia
 马家乡	mjxaoa
 马家巷	mjxaov
@@ -3765,6 +3776,7 @@ sort: original
 浦江镇站	pjqqa
 平井站	pjqvvo
 普觉寺	pjsoov
+彭家湾	pjwvo
 彭家乡	pjxvoa
 彭城县	pjxvvi
 帕克县	pkxiui
@@ -4008,9 +4020,11 @@ sort: original
 郑家屯	qjtoov
 郑家屯站	qjtq
 秦家屯	qjtvov
+瞿家湾	qjwioa
+祁家湾	qjwooa
 张家湾站	qjwq
 朱家湾	qjwuoa
-秦家湾	qjwvoa
+七家湾	qjwvoa
 张集乡	qjxaia
 张家巷	qjxao
 张家乡	qjxaoa
@@ -4252,6 +4266,7 @@ sort: original
 人和乡	rhxiu
 入间市	rjeuo
 瑞金站	rjqvio
+荣家湾	rjwio
 荣昌县	rjxioi
 瑞金县	rjxvii
 仁里社区	rleqii
@@ -4389,7 +4404,8 @@ sort: original
 三交镇	sjqvoi
 三街站	sjqvuo
 色结寺	sjsu
-苏家湾	sjwio
+萨家湾	sjwio
+苏家湾	sjwioa
 宋集乡	sjxoi
 宋家乡	sjxoo
 三江县	sjxvai
@@ -4889,6 +4905,7 @@ sort: original
 吴家湾	wjwooa
 王家湾站	wjwq
 魏家湾	wjwuoa
+万家湾	wjwvoa
 温江县	wjxaa
 围场县	wjxiv
 吴县	wjxmoi
@@ -5284,6 +5301,7 @@ sort: original
 徐家镇	xjquoi
 二江寺	xjsvav
 喜久田站	xjtqv
+熊家湾	xjwaoa
 薛家湾	xjwio
 肖家湾	xjwioa
 小金瓦寺	xjwsi
@@ -5671,6 +5689,7 @@ sort: original
 永昌寺	yjsoo
 杨家屯	yjtvov
 余家湾	yjwioa
+易家湾	yjwooa
 岳家湾	yjwuo
 杨家湾	yjwvoa
 姚家巷	yjxaov
@@ -5903,6 +5922,7 @@ sort: original
 紫竹寺	zqsiu
 在桐乡	ztxvva
 紫薇社区	zweqi
+藏传佛寺	zwfsi
 佐川站	zwqiuo
 淄川县	zwxau
 泽西市	zxeav

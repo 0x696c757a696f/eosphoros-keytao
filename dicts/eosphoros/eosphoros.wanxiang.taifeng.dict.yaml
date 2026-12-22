@@ -2,7 +2,7 @@
 # encoding: utf-8
 #
 # Generated from amzxyz/rime-wanxiang-data; do not edit by hand.
-# Source commit: 92b32292f36285a8ddf98efcfb8b371fddc0b225
+# Source commit: eeff2a4d101981c99def6cb5a569e89f020120b7
 # Selected source: dicts/taifeng.dict.yaml.
 # Pinyin weights are used only for filtering/order; codes are regenerated as eosphoros.
 # Curated local vocabulary takes precedence; colliding rows are omitted.
@@ -11,7 +11,7 @@
 # Generated rows in category: 190
 ---
 name: eosphoros.wanxiang.taifeng
-version: "2026-12-01"
+version: "2026-12-22"
 sort: original
 ...
 

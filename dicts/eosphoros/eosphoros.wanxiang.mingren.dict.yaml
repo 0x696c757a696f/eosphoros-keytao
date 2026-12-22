@@ -2,16 +2,16 @@
 # encoding: utf-8
 #
 # Generated from amzxyz/rime-wanxiang-data; do not edit by hand.
-# Source commit: 92b32292f36285a8ddf98efcfb8b371fddc0b225
+# Source commit: eeff2a4d101981c99def6cb5a569e89f020120b7
 # Selected source: dicts/mingren.dict.yaml.
 # Pinyin weights are used only for filtering/order; codes are regenerated as eosphoros.
 # Curated local vocabulary takes precedence; colliding rows are omitted.
 # Accepted codes are protected while the lower-priority Rime-Ice fallback is rebuilt.
-# Source rows in category: 22281
-# Generated rows in category: 9292
+# Source rows in category: 22293
+# Generated rows in category: 9289
 ---
 name: eosphoros.wanxiang.mingren
-version: "2026-12-01"
+version: "2026-12-22"
 sort: original
 ...
 
@@ -728,7 +728,7 @@ sort: original
 蔡天新	ctxivo
 蔡文胜	cweiou
 策妄扎布	cwfb
-草川昭三	cwfsiu
+草川昭三	cwfsi
 慈川理世	cwleou
 茨温利	cwliau
 蔡万霖	cwlivv
@@ -1654,7 +1654,6 @@ sort: original
 法夫纳	ffnav
 付凡平	ffpiuv
 钟志文	ffwivo
-庄重文	ffwouo
 周昭王	ffwuov
 钟夫翔	ffxivo
 查阜西	ffxvu
@@ -1903,6 +1902,7 @@ sort: original
 仲维萍	fwpia
 匪我思存	fwsc
 忠武王	fwwivv
+庄重文	fwwouo
 周文王	fwwuo
 扎瓦希里	fwxliv
 钟无盐	fwyivv
@@ -2020,7 +2020,7 @@ sort: original
 龟仓雄策	gcxc
 戈德伯格	gdbgv
 戈达德	gddvvu
-锅岛胜茂	gdemiu
+锅岛胜茂	gdemi
 纲岛志朗	gdfla
 戈德弗里	gdflv
 戈德弗雷	gdflvu
@@ -2031,7 +2031,6 @@ sort: original
 广东吕钦	gdlqo
 古德里安	gdlxuu
 盖德穆勒	gdmlo
-伽达默尔	gdmx
 古迪纳夫	gdnfui
 戈东诺夫	gdnfv
 戈都诺夫	gdnfvu
@@ -2075,7 +2074,6 @@ sort: original
 辜仲谅	gfluio
 高仲密	gfmoi
 戈夫曼	gfmvvo
-伽伐尼	gfnii
 寡妇清	gfqoaa
 桂质廷	gftvuu
 高仲武	gfwoi
@@ -2134,7 +2132,6 @@ sort: original
 高建国	gjgoai
 瓜江久生	gjjeua
 高建军	gjjoao
-伽吉鲁	gjlivu
 宫城良田	gjltov
 广江礼威	gjlwo
 干将莫邪	gjmyv
@@ -2171,8 +2168,6 @@ sort: original
 格洛克纳	glknva
 格鲁克	glkvuu
 戈利科娃	glkwvu
-伽里略	gllii
-伽俐略	glliii
 格洛丽亚	gllyva
 葛罗美斯	glmsii
 骨力裴罗	glplia
@@ -2201,7 +2196,6 @@ sort: original
 谷亮子	glzuo
 噶玛拔希	gmbx
 高墨达	gmdoi
-伽莫夫	gmfiiv
 高模翰	gmhov
 桂民海	gmhva
 桂敏海	gmhvua
@@ -2264,7 +2258,6 @@ sort: original
 耿弇	gryfvi
 高思博	gsboi
 公孙表	gsbuav
-伽桑狄	gsdia
 公孙段	gsduau
 公孙丁	gsduav
 贡斯当	gsdvv
@@ -2363,7 +2356,6 @@ sort: original
 光月御田	gyyti
 高甑生	gzeoou
 公子扶苏	gzfsua
-公子重耳	gzfxua
 高则诚	gzjoao
 公子纠	gzjuaa
 高宗李治	gzlfoo
@@ -2371,6 +2363,7 @@ sort: original
 公子章	gzquao
 高祖王建	gzwjoo
 高宗武	gzwoo
+公子重耳	gzwxu
 公子小白	gzxbua
 宫泽贤治	gzxfoa
 宫泽喜一	gzxyoa
@@ -2702,7 +2695,7 @@ sort: original
 洪麟阁	hlgaoo
 华罗庚	hlgiio
 洪礼和	hlhaou
-斛律恒伽	hlhgu
+斛律恒伽	hlhju
 哈剌哈孙	hlhs
 黄濑和哉	hlhzv
 黄龙禅师	hljev
@@ -3172,6 +3165,7 @@ sort: original
 剑帝莱维	jdlwio
 吉狄马加	jdmjvu
 加达默尔	jdmxa
+伽达默尔	jdmxi
 长岛茂雄	jdmxu
 笈多二世	jdxeuu
 笈多一世	jdyeuu
@@ -3183,7 +3177,6 @@ sort: original
 九世班禅	jebju
 长生大帝	jeddu
 酒圣杜康	jedkaa
-陈省身	jeeaiu
 夹山善会	jeehv
 井上尚弥	jeemvi
 接收指令	jefli
@@ -3376,6 +3369,7 @@ sort: original
 江日升	jmeaou
 贾梅士	jmevvv
 金毛狮王	jmewi
+伽莫夫	jmfiiv
 春日虎纲	jmhgvo
 寂寞侯	jmhooi
 吉米怀特	jmhtv
@@ -3473,6 +3467,7 @@ sort: original
 金赛博士	jsbei
 金斯伯格	jsbgiv
 金斯伯里	jsbliv
+伽桑狄	jsdia
 春三十娘	jsenv
 贾生	jservu
 吉斯公爵	jsgjvv
@@ -3571,6 +3566,7 @@ sort: original
 菊池武重	jwwfia
 菊池武光	jwwgi
 戢武王	jwwov
+姬重耳	jwxauv
 及川雪江	jwxju
 菊池雄星	jwxxi
 陈薇院士	jwyeai
@@ -3586,6 +3582,7 @@ sort: original
 奸雄曹操	jxcc
 贾晓东	jxdvov
 加尔蒂埃	jxdxa
+陈省身	jxeaiu
 贾玄硕	jxevov
 朝鲜世宗	jxezu
 朝鲜世祖	jxezuu
@@ -5436,7 +5433,6 @@ sort: original
 盘古大帝	pgddu
 潘国山	pgeaii
 潘国华	pghai
-毗伽可汗	pgkhi
 苹果库克	pgkk
 潘国灵	pglaia
 帕格尼尼	pgnn
@@ -5477,6 +5473,7 @@ sort: original
 普寂禅师	pjjeoo
 裴金佳	pjjiii
 平井久司	pjjsv
+毗伽可汗	pjkhi
 彭加莱	pjlvai
 潘金莲二	pjlxa
 潘金莲一	pjlya
@@ -6558,7 +6555,6 @@ sort: original
 桑原道节	sydja
 粟裕大将	sydjv
 散宜生	syevou
-所以商鞅	syey
 宋喆	syfeov
 宋雨桂	sygov
 眭元进	syjivv
@@ -7326,7 +7322,6 @@ sort: original
 邬满海	wmhuaa
 武满彻	wmjvau
 万明坚	wmjvoi
-雾满拦江	wmljv
 万墨林	wmlvi
 嵬名浪遇	wmlyi
 赤木律子	wmlzv
@@ -7826,7 +7821,6 @@ sort: original
 萧国梁	xglii
 阿格里帕	xglpav
 阿格里奇	xglqav
-阿伽门农	xgmna
 徐公明	xgmuuo
 荀灌娘	xgniaa
 西谷启治	xgqfvu
@@ -7907,7 +7901,8 @@ sort: original
 安家杰	xjjoov
 谢家麟	xjlooo
 阿基里斯	xjlsav
-阿加门农	xjmna
+阿伽门农	xjmna
+阿加门农	xjmnaa
 奥加涅相	xjnxua
 熊建平	xjpaav
 谢建平	xjpoav
@@ -8614,7 +8609,6 @@ sort: original
 叶戈罗夫	yglfo
 扬古利	ygliuu
 因格莱塞	yglsiv
-御伽龙儿	yglxu
 姚淦铭	ygmaai
 袁国平	ygpviv
 月冈贞夫	ygqfu
@@ -8640,7 +8634,6 @@ sort: original
 叶鸿辉	yhhoa
 嬴胡亥	yhhouo
 樱河琥珀	yhhpva
-一行禅师	yhjevu
 喻会蛟	yhjoii
 阎惠昌	yhjov
 于汉超	yhjvav
@@ -8665,6 +8658,7 @@ sort: original
 岳海岩	yhyua
 叶楚伧	yjcovi
 姚居德	yjdaau
+英伽登	yjdiia
 原辰德	yjdvvu
 阴长生	yjeauu
 游城十代	yjeda
@@ -8693,6 +8687,7 @@ sort: original
 颜家龙	yjloov
 殷健灵	yjluia
 袁锦麟	yjlvio
+御伽龙儿	yjlxu
 鸭长明	yjmiuo
 央掘摩罗	yjmli
 阎敬铭	yjmoii
@@ -8764,6 +8759,7 @@ sort: original
 耶律洪基	ylhjvu
 耶律曷鲁	ylhlvu
 伊力哈木	ylhmi
+余华	ylhqi
 耶律合住	ylhqvu
 耶律吼	ylhvuo
 因拉霍伊	ylhyii
@@ -9110,7 +9106,8 @@ sort: original
 杨显惠	yxhvov
 杨萧慧仪	yxhyvi
 义玄禅师	yxjeo
-一休禅师	yxjev
+一行禅师	yxjev
+一休禅师	yxjevi
 以习近平	yxjpaa
 益西坚赞	yxjzo
 杨小凯	yxkvii

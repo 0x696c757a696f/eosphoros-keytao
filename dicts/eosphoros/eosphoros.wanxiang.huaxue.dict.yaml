@@ -2,16 +2,16 @@
 # encoding: utf-8
 #
 # Generated from amzxyz/rime-wanxiang-data; do not edit by hand.
-# Source commit: 92b32292f36285a8ddf98efcfb8b371fddc0b225
+# Source commit: eeff2a4d101981c99def6cb5a569e89f020120b7
 # Selected source: dicts/huaxue.dict.yaml.
 # Pinyin weights are used only for filtering/order; codes are regenerated as eosphoros.
 # Curated local vocabulary takes precedence; colliding rows are omitted.
 # Accepted codes are protected while the lower-priority Rime-Ice fallback is rebuilt.
 # Source rows in category: 33091
-# Generated rows in category: 14593
+# Generated rows in category: 14595
 ---
 name: eosphoros.wanxiang.huaxue
-version: "2026-12-01"
+version: "2026-12-22"
 sort: original
 ...
 
@@ -1612,9 +1612,9 @@ sort: original
 碘化清蛋白	dhqbv
 碘化氢	dhqviu
 大黄素甲醚蒽酚	dhsfv
-调环酸钙	dhsg
-顶花酸脚杆	dhsgv
-大磺酸葡萄糖苷	dhsgvv
+顶花酸脚杆	dhsg
+大磺酸葡萄糖苷	dhsgv
+大黄酸葡萄糖苷	dhsgvv
 大黄素甲醚	dhsm
 靛红缩氨基硫脲	dhsnv
 多磺酸粘多糖	dhst
@@ -1958,7 +1958,7 @@ sort: original
 对戊基苯甲醚	dwjmav
 丁烷醇脱氢酶	dwjmv
 对戊基苯甲酸	dwjsa
-对戊基苯乙酮	dwjta
+对戊基苯乙酮	dwjt
 多吃碱性食物	dwjwu
 对位甲氧苯丙胺	dwjxa
 地虫硫磷	dwllv
@@ -2353,7 +2353,7 @@ sort: original
 双环辛四烯合钍	ehxtav
 双环辛四烯合铀	ehxya
 双环氧乙烷	ehywa
-十九种氨基酸	ejfsu
+十九种氨基酸	ejfsuu
 实际缓冲碱	ejhjoa
 沙棘黄酮	ejhtav
 山椒醇	ejjivv
@@ -3440,7 +3440,6 @@ sort: original
 甘草酸单钾盐	gcsyv
 甘草酸二钾盐	gcsyvi
 甘草亭酸	gctsv
-钙调神经磷酸酶	gdemi
 高大沟酸浆	gdgjov
 高胆固醇血症	gdgqou
 高胆固醇食物	gdgwo
@@ -3628,9 +3627,9 @@ sort: original
 固蓝盐	glyiiv
 过氯乙烯漆	glyq
 过氯乙烯	glyxv
-伽玛丁内酯	gmdfiv
+伽马丁内酯	gmdfia
 高密度聚乙烯	gmdx
-伽玛羟基丁酸	gmqs
+伽马羟基丁酸	gmqs
 高锰酸钡	gmsbo
 高锰酸盐漂白	gmsboi
 过锰酸钡	gmsbvi
@@ -3657,6 +3656,7 @@ sort: original
 高锰酸根离子	gmszo
 过锰酸根离子	gmszv
 高锰酰氟	gmxfo
+伽马氨基丁酸	gmxsia
 甘牛胆酸钠	gndn
 庚内酯	gnfoi
 该暱称乙醇在	gnjzo
@@ -3792,14 +3792,15 @@ sort: original
 铬酸盐色度色度图	gsytiv
 过酸盐	gsyvv
 果糖双磷酸酶	gtemi
+钙调神经磷酸酶	gtemio
 高碳富勒烯	gtfxov
 睾酮还原酶	gthmu
 钩藤碱	gtjiiv
 固体甲醛	gtjqi
 钩藤碱氧化物	gtjwi
 钴锑硫镍矿	gtlki
-果糖磷酸激酶	gtlmi
-果糖磷酸醛缩酶	gtlmio
+钙调磷酸酶	gtlmi
+果糖磷酸激酶	gtlmio
 骨肽氯化钠	gtlni
 果糖磷酸	gtlsi
 果糖磷酸钡盐	gtlyi
@@ -6420,7 +6421,7 @@ sort: original
 氯十八酸	lebsuu
 邻叔丁基苯酚	ledfii
 六叔丁氧基二钼	ledmo
-六水丁二酸二钠	ledno
+六水丁二酸二钠	ledn
 六叔丁氧基二钨	ledwo
 氯闪石	leeuov
 硫胂凡纳明	lefm
@@ -8110,7 +8111,7 @@ sort: original
 木香烃内酯	mxtf
 莫尔盐	mxyiuv
 美辛唑酮栓	mxze
-毛叶冬珊瑚碱	mydju
+毛叶冬珊瑚碱	mydj
 镁氧石灰菱镁矿	myek
 镁氧水泥	myen
 毛叶含笑碱	myhju
@@ -10427,7 +10428,6 @@ sort: original
 酮转移酶类	tfylvv
 吐根酚碱	tgfjov
 惕各酸乙酯	tgsf
-惕各酸	tgsouv
 惕格酸	tgsov
 铁硅酸盐	tgsyiv
 惕各烷	tgwouo
@@ -10438,6 +10438,7 @@ sort: original
 桃花飞尽野梅酸	thfsvi
 同化类固醇	thlji
 糖和氯化物	thlwo
+调环酸钙	thsg
 套环烷	thwvvo
 酞磺胺噻唑	thxzvv
 酮基布洛芬	tjbfv
@@ -11825,6 +11826,7 @@ sort: original
 氨基醇类	xjjluv
 二甲基硫脲	xjjnvi
 二甲基丙醛	xjjqvi
+酰基聚炔	xjjqvv
 溴甲基苯甲酸	xjjsa
 溴甲基苯硼酸	xjjsai
 硝基甲苯磺酸	xjjsvv

@@ -2,16 +2,16 @@
 # encoding: utf-8
 #
 # Generated from amzxyz/rime-wanxiang-data; do not edit by hand.
-# Source commit: 92b32292f36285a8ddf98efcfb8b371fddc0b225
+# Source commit: eeff2a4d101981c99def6cb5a569e89f020120b7
 # Selected source: dicts/yaopin.dict.yaml.
 # Pinyin weights are used only for filtering/order; codes are regenerated as eosphoros.
 # Curated local vocabulary takes precedence; colliding rows are omitted.
 # Accepted codes are protected while the lower-priority Rime-Ice fallback is rebuilt.
-# Source rows in category: 19929
-# Generated rows in category: 16239
+# Source rows in category: 19924
+# Generated rows in category: 16243
 ---
 name: eosphoros.wanxiang.yaopin
-version: "2026-12-01"
+version: "2026-12-22"
 sort: original
 ...
 
@@ -1021,13 +1021,10 @@ sort: original
 参灵肝康胶囊	clgna
 苍莲感冒片	clgpi
 醋柳黄酮片	clhp
-参苓健体粉	cljf
-参苓健儿膏	cljga
 岑连胶囊	cljn
 参鹿健肺胶囊	cljna
 翠莲解毒片	cljp
-参苓健胃口服液	cljy
-参鹿健肾口服液	cljya
+参鹿健肾口服液	cljy
 参莲颗粒	clkl
 参蓝口服液	clkya
 采力口服液	clkyu
@@ -1075,9 +1072,7 @@ sort: original
 参七心疏胶囊	cqxn
 醋羟胺酸胶囊	cqxnv
 醋羟胺酸	cqxs
-参芪益母颗粒	cqyl
 参杞益脑胶囊	cqyn
-参芪益肺丸	cqyw
 苁蓉补肾丸	crbwi
 参蓉健腰酒	crjja
 催乳颗粒	crkl
@@ -1347,7 +1342,6 @@ sort: original
 多芬诺	dfnui
 地芬诺辛	dfnxv
 杜仲平压胶囊	dfpnv
-调脂片	dfpou
 杜仲平压片	dfppv
 多氟哌酸	dfpsuu
 地仲强骨胶囊	dfqnv
@@ -1430,7 +1424,6 @@ sort: original
 冻干人凝血酶	dgrm
 冻干肉毒抗毒素	dgrs
 冻干人凝血因子	dgrz
-调肝散	dgsou
 当归四逆加吴茱萸生姜汤	dgsti
 达肝素钠注射液	dgsyv
 丁公藤注射液	dgtyvu
@@ -1729,7 +1722,6 @@ sort: original
 多柔比星注射液	drby
 多瑞吉	drjuv
 氘瑞米德韦	drmwuv
-调荣通脉汤	drtto
 第三代制剂	dsdju
 第四代制剂	dsdjui
 胆酸止咳片	dsfpuv
@@ -1785,14 +1777,11 @@ sort: original
 碘脱氧尿苷	dtygvu
 灯台叶片	dtypoa
 地特胰岛素	dtysv
-调胃白术泽泻散	dwbso
 胆维丁片	dwdpu
 胆维丁乳	dwdr
-调胃丹水丸	dwdwoi
 胆维丁口服乳液	dwdy
 迪维霜	dweiav
 多维生素胶囊	dwenua
-调胃舒肝丸	dwew
 冬菀止咳颗粒	dwflui
 定喘止嗽丸	dwfwo
 第五福龙丸	dwfwu
@@ -1800,7 +1789,6 @@ sort: original
 滴虫净卫生栓	dwje
 代温灸膏	dwjgi
 胆茶碱片	dwjpu
-调胃承气汤	dwjt
 丹王颗粒	dwkl
 胆胃康胶囊	dwknui
 度维利塞	dwlso
@@ -1821,7 +1809,6 @@ sort: original
 达韦二氏肝膏	dwxgv
 大川芎颗粒	dwxlv
 大川芎片	dwxp
-调胃消滞丸	dwxwo
 低温心脏停搏液	dwxyi
 大川芎口服液	dwxyv
 多维元素胶囊	dwyn
@@ -1911,7 +1898,6 @@ sort: original
 丹萸颗粒	dyklu
 胆炎康胶囊	dyknu
 丁营蔻理中丸	dykwv
-调营敛肝饮	dylyoi
 多氧霉素	dymsu
 灯银脑通胶囊	dynn
 胆益宁片	dynp
@@ -2396,6 +2382,8 @@ sort: original
 舒灵喉片	elhp
 双料喉风含片	elhpa
 生硫黄丸	elhwu
+参苓健体粉	eljfa
+参苓健儿膏	eljga
 参苓健脾胃颗粒	eljla
 参莲胶囊	eljna
 生力胶囊	eljnu
@@ -2406,6 +2394,7 @@ sort: original
 石榴健胃丸	eljwv
 山梨醇注射液	eljy
 参苓精口服液	eljya
+参苓健胃口服液	eljyai
 神力康胶囊	elkn
 舒乐康胶囊	elkni
 参苓口服液	elkya
@@ -2629,8 +2618,10 @@ sort: original
 参芪鱼肝油凝胶	eqyjai
 生长抑制剂	eqyju
 升气养元糖浆	eqyjuu
-参芪云芝颗粒	eqyla
+参芪益母颗粒	eqyla
+参芪云芝颗粒	eqylai
 生长抑素	eqysu
+参芪益肺丸	eqywa
 参芪鱼肝油	eqyy
 参茸白风膏	erbgai
 参茸补酒	erbjai
@@ -3792,7 +3783,6 @@ sort: original
 氟嘧啶醇	fmdju
 氟嘧啶霜剂	fmdjuo
 复脉定颗粒	fmdl
-楂明调脂颗粒	fmdlv
 复脉定胶囊	fmdnu
 卓玛丹鬼臼丸	fmdw
 呋麻滴鼻液	fmdyo
@@ -3844,6 +3834,7 @@ sort: original
 法莫替丁颗粒	fmtla
 扎莫特罗	fmtli
 福莫特罗	fmtlo
+楂明调脂颗粒	fmtlv
 法莫替丁钙镁	fmtma
 法米替尼	fmtn
 法莫替丁胶囊	fmtna
@@ -5115,6 +5106,8 @@ sort: original
 滑石白鱼散	hebsav
 寒湿痹丸	hebwoa
 护肾保元口服液	hebyi
+华山参气雾剂	hecji
+华山参滴丸	hecwi
 回生第一丹	heddiu
 回生第一丹胶囊	hedn
 回生第一散	hedsiu
@@ -5124,7 +5117,6 @@ sort: original
 黑首生发颗粒	heeli
 寒水石小灰散	heesoa
 花生沙参汤	heet
-华山参滴丸	heewii
 回生甘露丸	hegwi
 何氏狐臭净	hehjiu
 侯氏黑散	hehsi
@@ -5627,7 +5619,6 @@ sort: original
 红衣补血口服液	hybya
 黑玉断续膏	hydgi
 化育丹	hydiou
-荷叶调脂茶	hydwi
 化瘀舒经胶囊	hyeni
 化瘀止痛栓	hyfei
 化瘀复元胶囊	hyfni
@@ -5650,6 +5641,7 @@ sort: original
 化瘀散结灌肠液	hysyi
 红药贴膏	hytg
 红羊填精胶囊	hytn
+荷叶调脂茶	hytw
 厚元行气丸	hyxwvv
 护眼液	hyyiia
 环氧乙烷消毒剂	hyyj
@@ -6349,7 +6341,6 @@ sort: original
 姜脑止痛搽剂	jnfjou
 金诺芬片	jnfpi
 健脑合剂	jnhji
-降粘胶囊	jnjna
 健脑胶囊	jnjniu
 鸡内金片	jnjpa
 江南卷柏片	jnjpau
@@ -6434,6 +6425,7 @@ sort: original
 酒蒸黄连丸	jqhwa
 酒煮黄连丸	jqhwau
 金芪降糖颗粒	jqjli
+降粘胶囊	jqjna
 金芪降糖胶囊	jqjnii
 金青解毒丸	jqjwi
 长崎成功丸	jqjwui
@@ -6582,6 +6574,7 @@ sort: original
 景天虫草含片	jtwpov
 筋痛消酊	jtxdu
 交通心肾胶囊	jtxn
+酒调洗肝散	jtxsa
 晶体心脏停搏液	jtxyo
 降糖胰胶囊	jtyna
 蟾乌巴布膏	jwbgiu
@@ -7723,7 +7716,6 @@ sort: original
 龙胆饮子	ldyzv
 龙虱补肾酒	lebjva
 露水草胶囊	lecn
-沥水调脂胶囊	ledn
 苓芍术附加生姜	leeji
 利湿止泻颗粒	leflu
 龙生蛭胶囊	lefnv
@@ -7743,6 +7735,7 @@ sort: original
 李氏清暑益气汤	leqtvu
 陆氏润字丸	lerwa
 罗沙替丁	letdi
+沥水调脂胶囊	letn
 芦沙坦钾片	letpi
 氯沙坦钾片	letpu
 利石通口服液	letyuv
@@ -11900,6 +11893,7 @@ sort: original
 特非那丁片	tfnpu
 特非那定片	tfnpui
 托芬那酸	tfnsi
+调脂片	tfpou
 托伐普坦	tfpt
 替非珠单抗	tfqkvi
 铁帚清浊丸	tfqwia
@@ -11921,6 +11915,7 @@ sort: original
 透骨丹	tgduiu
 通肝生乳汤	tget
 土瓜根散	tggsv
+调肝和胃丸	tghwo
 通管胶囊	tgjna
 天癸口服液	tgkyv
 替格鲁西布	tglbv
@@ -11931,6 +11926,7 @@ sort: original
 通光散	tgsai
 通肝散	tgsauv
 铁箍散	tgsiu
+调肝散	tgsouv
 透骨搜风散	tgss
 獭肝散	tgsu
 酮咯酸	tgsvov
@@ -12248,6 +12244,7 @@ sort: original
 痰热清注射液	trqyo
 托瑞司他	trst
 桃仁散	trsvi
+调荣通脉汤	trtt
 桃仁汤	trtv
 同仁乌鸡白凤	trwfi
 天然维生素丸	trwwv
@@ -12291,11 +12288,16 @@ sort: original
 通天再造散	ttzs
 天王补心丹	twbd
 天王补心片	twbp
+调胃白术泽泻散	twbso
 天王补心丸	twbw
 天王补心液	twby
+调胃丹水丸	twdw
+调胃舒肝丸	twew
 糖维胶囊	twjn
+调胃承气汤	twjt
 樋屋奇应丸	twqw
 托烷司琼	twsq
+调胃消滞丸	twxw
 替尔泊肽	txbt
 通耳丹	txdavu
 弹性打样膏	txdg
@@ -12345,6 +12347,7 @@ sort: original
 通瘀煎	tyjao
 痰易净	tyjooo
 天郁老蔻丸	tylwvv
+调营敛肝饮	tylyoi
 脱牙敏糊剂	tymju
 退翳明目丸	tymwav
 通幽润燥丸	tyrwai
@@ -13697,7 +13700,8 @@ sort: original
 新降糖片	xjtpo
 二甲替嗪	xjtq
 消积通经丸	xjtw
-溴甲托品滴眼液	xjtya
+阿伽陀药	xjtya
+溴甲托品滴眼液	xjtyai
 消积丸	xjwauu
 阿胶维他晶	xjwja
 阿胶乌鸡精	xjwjau
@@ -14215,7 +14219,6 @@ sort: original
 戌酸雌二醇贴片	xscpvv
 新斯的明	xsdmo
 阿司待因片	xsdpaa
-香苏调胃片	xsdpu
 阿司待因	xsdyaa
 血速升颗粒	xselu
 希司咯定	xsgdua
@@ -14259,6 +14262,7 @@ sort: original
 奥司他韦胶囊	xstn
 血塞通软胶囊	xstnu
 血塞通片	xstpu
+香苏调胃片	xstpui
 血塞通分散片	xstpuo
 血塞通滴丸	xstwuo
 血塞通注射液	xstyu
@@ -16061,6 +16065,7 @@ sort: original
 紫草膏	zcgii
 枣参合剂	zchj
 枣参口服液	zcky
+紫参汤方	zctf
 枣参安神胶囊	zcxn
 紫草油	zcyii
 总胆固醇试剂	zdgj
@@ -16087,7 +16092,6 @@ sort: original
 资生浓缩丸	zenwo
 增生平片	zepp
 再摄取抑制剂	zeqjv
-紫参汤方	zetf
 紫参汤	zetia
 资生汤	zetoua
 资生通脉散	zetso

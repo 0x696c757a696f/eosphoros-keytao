@@ -2,16 +2,16 @@
 # encoding: utf-8
 #
 # Generated from amzxyz/rime-wanxiang-data; do not edit by hand.
-# Source commit: 92b32292f36285a8ddf98efcfb8b371fddc0b225
+# Source commit: eeff2a4d101981c99def6cb5a569e89f020120b7
 # Selected source: dicts/wuzhong.dict.yaml.
 # Pinyin weights are used only for filtering/order; codes are regenerated as eosphoros.
 # Curated local vocabulary takes precedence; colliding rows are omitted.
 # Accepted codes are protected while the lower-priority Rime-Ice fallback is rebuilt.
-# Source rows in category: 66321
-# Generated rows in category: 3273
+# Source rows in category: 66260
+# Generated rows in category: 3258
 ---
 name: eosphoros.wanxiang.wuzhong
-version: "2026-12-01"
+version: "2026-12-22"
 sort: original
 ...
 
@@ -73,8 +73,6 @@ sort: original
 蝙蝠鱼	bfyiiu
 扁枝越桔	bfyjov
 白骨顶鸡	bgdju
-白果树湾	bgewu
-白果树下	bgexu
 柄果海桐	bghtv
 白骨壤	bgruiv
 宝冠雄鹿	bgxloo
@@ -182,7 +180,6 @@ sort: original
 变色沙蜥	bsexou
 板鳃类	bslvuo
 波斯黇鹿	bstlav
-白色体恤	bstx
 八腕	bswfuu
 白丝鱼	bsyua
 白苏叶	bsyui
@@ -979,7 +976,6 @@ sort: original
 光叶珙桐	gygti
 革叶华蟹甲	gyhjvo
 革叶车前	gyjqv
-葛叶雷道	gyldi
 高原龙蛭	gylfo
 贯叶连翘	gylqao
 革叶马兜铃	gymlvo
@@ -1151,9 +1147,7 @@ sort: original
 红景天甙	hjtdao
 红景天苷	hjtgao
 红颈苇鹀	hjwwaa
-黄金蟹斗	hjxdvi
 黄金香柳	hjxlvi
-黄金蟹钳	hjxqvi
 海角樱草	hjyc
 虎鲉	hjydiu
 花脊游蛇	hjyei
@@ -1262,7 +1256,6 @@ sort: original
 胡颓子叶	htzyuu
 红尾伯劳	hwblaa
 虎纹伯劳	hwblia
-黄尾袋鼠	hwdev
 红尾水鸲	hweqa
 虎纹鲨鱼	hweyi
 红尾歌鸲	hwgqa
@@ -1471,7 +1464,6 @@ sort: original
 棘甲鲶	jjnvi
 节菖蒲	jjpiii
 角菊头蝠	jjtfui
-金甲虫奖	jjwjii
 长脚赤蛙	jjwwuu
 角金线鲃	jjxbui
 茳茳咸草	jjxci
@@ -1624,7 +1616,6 @@ sort: original
 钗子股	jzgiau
 金藻纲	jzgii
 掘足纲	jzgioa
-橘子花开	jzhk
 橘子花	jzhvai
 巨嘴柳莺	jzlyv
 甲藻门	jzmiio
@@ -1911,7 +1902,6 @@ sort: original
 毛骨鱼	mgyuiu
 玫瑰鹦鹉	mgywv
 美国皂荚	mgzjoi
-梅花草堂	mhct
 美花石斛	mheh
 梅花鲨	mhevia
 毛胡枝子	mhfzuu
@@ -2781,7 +2771,6 @@ sort: original
 新疆歌鸲	xjgqoa
 香蕉根	xjguiv
 锡金海棠	xjhtii
-星辰花园	xjhyov
 犀角金龟	xjjga
 耳蕨	xjjhvi
 小长颈鹿	xjjli
@@ -2819,7 +2808,6 @@ sort: original
 夏洛莱牛	xllnv
 暗绿柳莺	xllyoa
 星裂盘菌	xlpjo
-小猎犬号	xlqhi
 俄罗斯猫	xlsmi
 小猎兔犬	xltqi
 小立碗藓	xlwxi
@@ -2870,7 +2858,6 @@ sort: original
 小漆树	xqeiav
 绣球防风	xqffa
 西青果	xqgvvi
-香樟花园	xqhyuv
 线柱苣苔	xqjtav
 小青脚鹬	xqjyiv
 线柱兰	xqlavo
@@ -3085,7 +3072,7 @@ sort: original
 缘漏斗蛛	yldqa
 夜鳞鲷鱼	yldyou
 伊犁鼠兔	yleti
-伊犁黄耆	ylhqi
+伊犁黄耆	ylhqiu
 异裂苣苔	yljta
 鱼鳞蕨	yljuui
 银露梅	ylmivv
@@ -3239,7 +3226,6 @@ sort: original
 棕黑疣螈	zhyyvi
 紫晶报春	zjbji
 造礁珊瑚	zjeh
-皂角树下	zjexu
 杂交高粱	zjgluo
 紫荆木	zjmiiv
 早开堇菜	zkjcov
@@ -3270,7 +3256,6 @@ sort: original
 紫苏子油	zszyii
 棕臀凤鹛	ztfm
 棕头歌鸲	ztgqv
-紫藤花季	zthj
 棕头鹃鸠	ztjjv
 棕头幽鹛	ztymv
 紫纹兜兰	zwdli
