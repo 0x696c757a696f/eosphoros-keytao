@@ -111,8 +111,10 @@ local function flush(st)
         table.remove(st.history, 1)
     end
 
+    -- 先写临时文件再改名：键盘进程在写入途中被系统结束时，已有的统计不会被清空。
     local path = stats_path()
-    local file = path and io.open(path, "w") or nil
+    local tmp_path = path and (path .. ".tmp") or nil
+    local file = tmp_path and io.open(tmp_path, "w") or nil
     if not file then return end
 
     local function write_row(row)
@@ -134,11 +136,24 @@ local function flush(st)
     write_row(st.today)
     file:close()
 
+    if not os.rename(tmp_path, path) then
+        -- Windows 上 rename 不能覆盖已有文件。
+        os.remove(path)
+        if not os.rename(tmp_path, path) then
+            os.remove(tmp_path)
+            return
+        end
+    end
+
     st.dirty = 0
     st.last_flush = os.time()
 end
 
-local function roll_day(st)
+local function roll_day(st, now)
+    -- 每次按键都会走到这里，同一秒内不重复格式化日期。
+    now = now or os.time()
+    if st.day_checked_at == now then return end
+    st.day_checked_at = now
     local today = today_str()
     if st.today.day ~= today then
         st.history[#st.history + 1] = st.today
@@ -164,9 +179,7 @@ end
 local function is_ascii_mode(env)
     local context = env and env.engine and env.engine.context
     if not context then return false end
-    local ok, value = pcall(function()
-        return context:get_option("ascii_mode")
-    end)
+    local ok, value = pcall(context.get_option, context, "ascii_mode")
     return ok and value == true
 end
 
@@ -185,9 +198,9 @@ function M.processor(key, env)
 
     local st = state()
     load(st)
-    roll_day(st)
-
     local now = os.time()
+    roll_day(st, now)
+
     local gap = st.last_key_time and (now - st.last_key_time) or -1
     if gap >= 0 and gap <= IDLE_GAP then
         st.today.active_secs = st.today.active_secs + gap
@@ -235,6 +248,7 @@ local function release_stats_cache()
     st.history = nil
     st.today = nil
     st.last_key_time = nil
+    st.day_checked_at = nil
 end
 
 cache_registry.register("typing_stats", release_stats_cache)

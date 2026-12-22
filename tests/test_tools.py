@@ -2284,6 +2284,43 @@ columns:
 
         self.assertNotRegex(custom, r"key_binder/bindings/@\d+")
 
+    def test_lua_modules_stay_inside_the_runtime_safety_rules(self) -> None:
+        root = Path(__file__).resolve().parents[1]
+        forbidden = {
+            "os.execute": r"\bos\.execute\b",
+            "io.popen": r"\bio\.popen\b",
+            "os.exit": r"\bos\.exit\b",
+            "dofile": r"\bdofile\s*\(",
+            "loadfile": r"\bloadfile\s*\(",
+            "package.loadlib": r"\bpackage\.loadlib\b",
+            "load": r"(?<![\w.:])load(?:string)?\s*\(",
+            "debug.sethook": r"\bdebug\.sethook\b|\bsethook\s*\(",
+        }
+        allowed = {
+            # The calculator evaluates what the user typed, inside a sandbox
+            # environment and under an instruction budget.
+            "eosphoros_calculator_core.lua": {"load", "debug.sethook"},
+            # A local function named load that reads the statistics file.
+            "typing_stats.lua": {"load"},
+        }
+        for path in sorted((root / "lua").rglob("*.lua")):
+            code = "\n".join(
+                line.split("--", 1)[0]
+                for line in path.read_text(encoding="utf-8").splitlines()
+            )
+            for name, pattern in forbidden.items():
+                if name in allowed.get(path.name, ()):
+                    continue
+                with self.subTest(file=path.name, api=name):
+                    self.assertIsNone(re.search(pattern, code))
+
+        calculator = (root / "lua/eosphoros/eosphoros_calculator_core.lua").read_text(
+            encoding="utf-8"
+        )
+        self.assertIn('"calc", "t", Env)', calculator)
+        self.assertIn("run_with_budget(func)", calculator)
+        self.assertNotIn("pcall(func)\n  if not success", calculator)
+
     def test_heavy_automation_reuses_pixi_without_pip_bootstrap(self) -> None:
         root = Path(__file__).resolve().parents[1]
         workflows = root / ".github" / "workflows"

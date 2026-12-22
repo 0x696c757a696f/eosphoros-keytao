@@ -453,6 +453,30 @@ end
 
 
 
+-- 表达式每敲一键就会求值，写错的式子不能把输入法卡住：
+-- 指令数超过预算就中止；字符串方法由 C 实现、不受预算约束，所以不允许构造字符串。
+local EVAL_INSTRUCTION_BUDGET = 2000000
+local MAX_RESULT_BYTES = 4096
+local budget_exceeded = {}
+
+local function stop_evaluation()
+  error(budget_exceeded, 0)
+end
+
+local function run_with_budget(func)
+  local sethook = debug and debug.sethook
+  if not sethook then return pcall(func) end
+  sethook(stop_evaluation, "", EVAL_INSTRUCTION_BUDGET)
+  local success, result = pcall(func)
+  sethook()
+  return success, result
+end
+
+local function builds_string(exp)
+  return exp:find('"', 1, true) or exp:find("'", 1, true)
+    or exp:find("..", 1, true) or exp:find("%[=*%[")
+end
+
 local function calculator_translator(input, seg, env)
   local ctx = env and env.engine and env.engine.context
   if ctx and ctx.get_option and not ctx:get_option("jisuanqi") then return end
@@ -467,6 +491,8 @@ local function calculator_translator(input, seg, env)
   
   if not expfin then return end
   
+  if builds_string(exp) then return end
+
   local expe = exp
   expe = expe:gsub("%$", " chain ")
   
@@ -497,10 +523,11 @@ local function calculator_translator(input, seg, env)
 
   if not func then return end
   
-  local success, result = pcall(func)
+  local success, result = run_with_budget(func)
   if not success or result == nil then return end
   
   local resultStr = serialize(result)
+  if type(resultStr) == "string" and #resultStr > MAX_RESULT_BYTES then return end
   yield(Candidate("number", seg.start, seg._end, exp.."="..resultStr, "等式", "123"))
   yield(Candidate("number", seg.start, seg._end, resultStr, "答案"))
 

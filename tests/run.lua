@@ -405,6 +405,33 @@ test("calculator equal key ignores auto-repeat until key release", function()
     assert_equal(context.input, "===", "new press after release may append equal")
 end)
 
+test("calculator stops runaway expressions and refuses to build strings", function()
+    unload("eosphoros")
+    _G.Candidate = candidate
+    local yielded = {}
+    _G.yield = function(cand) yielded[#yielded + 1] = cand end
+
+    local calculator = require("eosphoros.eosphoros_calculator_core")
+    local env = base_env()
+    local function answer(expression)
+        yielded = {}
+        calculator.func(expression, { start = 0, _end = #expression }, env)
+        return yielded[2] and tostring(yielded[2].text) or nil
+    end
+
+    assert_equal(answer("=map({1,2,3},\\x.x^2|)"), "{1, 4, 9}", "lambda still works")
+    assert_equal(answer("=nCr(10,3)"), "120", "statistics still work")
+
+    local started = os.clock()
+    assert_equal(answer("=(\\x.x(x)|)(\\x.x(x)|)"), nil, "endless recursion yields nothing")
+    if os.clock() - started > 2 then error("endless expression was not stopped in time") end
+    if debug.gethook() ~= nil then error("evaluation hook must be removed afterwards") end
+
+    assert_equal(answer("=(1 ..2).rep(1 ..2,30000000)"), nil, "concatenation is rejected")
+    assert_equal(answer('=("a"):rep(30000000)'), nil, "string literals are rejected")
+    assert_equal(answer("=1+1"), "2", "calculator keeps working after a rejected input")
+end)
+
 local failed = 0
 for _, item in ipairs(tests) do
     local ok, err = xpcall(item.fn, debug.traceback)
