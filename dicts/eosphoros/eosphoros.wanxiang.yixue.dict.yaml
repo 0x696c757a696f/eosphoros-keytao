@@ -2,16 +2,16 @@
 # encoding: utf-8
 #
 # Generated from amzxyz/rime-wanxiang-data; do not edit by hand.
-# Source commit: 92b32292f36285a8ddf98efcfb8b371fddc0b225
+# Source commit: eeff2a4d101981c99def6cb5a569e89f020120b7
 # Selected source: dicts/yixue.dict.yaml.
 # Pinyin weights are used only for filtering/order; codes are regenerated as eosphoros.
 # Curated local vocabulary takes precedence; colliding rows are omitted.
 # Accepted codes are protected while the lower-priority Rime-Ice fallback is rebuilt.
-# Source rows in category: 21426
-# Generated rows in category: 17668
+# Source rows in category: 21428
+# Generated rows in category: 17669
 ---
 name: eosphoros.wanxiang.yixue
-version: "2026-12-01"
+version: "2026-12-22"
 sort: original
 ...
 
@@ -1480,7 +1480,6 @@ sort: original
 等感受性曲线	dgexu
 骶骨肿瘤栓塞术	dgfeii
 胆管肿瘤切除术	dgfeu
-多个椎骨结核	dgfhu
 胆管支架去除	dgfju
 低钙腹膜透析液	dgfyii
 胆管周围炎	dgfyu
@@ -1507,6 +1506,7 @@ sort: original
 导管乳头状瘤	dgrla
 导管插入术	dgwea
 镫骨重建术	dgwei
+多个椎骨结核	dgwhu
 多个心瓣膜疾病	dgxbu
 杜格二氏病	dgxbvv
 登革型病毒	dgxda
@@ -2004,7 +2004,6 @@ sort: original
 大网膜良性肿瘤	dwmlv
 大网膜移植物	dwmwv
 骶尾前韧带	dwqdi
-多重器官衰竭	dwqjuu
 骶尾区良性肿瘤	dwqli
 动物人移植术	dwrev
 多重人格疾患	dwrh
@@ -2685,11 +2684,8 @@ sort: original
 神经病性关节炎	ejby
 神经丛封闭术	ejceo
 神经磁图描记术	ejceoa
-舌系带过短	ejddu
 双极电灼术	ejdeav
-舌系带成形术	ejdeuu
 神经典型者	ejdfo
-舌系带恶性肿瘤	ejdlu
 双极电凝器	ejdqa
 神经递质受体	ejdto
 神经递质系统	ejdtoa
@@ -2708,6 +2704,7 @@ sort: original
 神经重症协会	ejfho
 肾继发恶性肿瘤	ejfli
 舌继发恶性肿瘤	ejflu
+生长轴激素	ejfsu
 上甲状旁腺	ejfxii
 神经重症学	ejfxoa
 室间隔肌部	ejgbo
@@ -2743,7 +2740,6 @@ sort: original
 神经节母细胞瘤	ejjloa
 升结肠恶性肿瘤	ejjlua
 升结肠系膜	ejjmua
-上唇系带区	ejjqiv
 神经介入导丝	ejjsoa
 神经肌肉接头	ejjtoa
 神经精神病学	ejjxo
@@ -2817,6 +2813,7 @@ sort: original
 神经性毒剂	ejxjoa
 神经系统脂肪瘤	ejxloa
 神经性呼吸困难	ejxnoa
+上唇系带区	ejxqi
 顺进性失忆症	ejxqu
 神经性循环衰弱	ejxro
 神经细胞固缩	ejxsoa
@@ -3010,7 +3007,6 @@ sort: original
 筛前神经痛	eqet
 双腔支气管导管	eqfga
 视丘反应综合征	eqfq
-生长轴激素	eqfsu
 输气管道工程	eqgjv
 肾主骨生髓	eqgsi
 视瞻昏渺病	eqhbo
@@ -3191,8 +3187,12 @@ sort: original
 肾虚不固阴虚证	exbqii
 双辛鼻窦炎	exbyao
 舒耳茨氏病	excbi
+舌系带过短	exddu
 深二度烧伤	exdeav
 麝香跌打风湿	exdeo
+舌系带成形术	exdeu
+舌系带切除术	exdeuu
+舌系带恶性肿瘤	exdluu
 肾性视网膜病	exebi
 舌下神经麻痹	exebu
 舌下神经探查术	exeeu
@@ -5217,6 +5217,7 @@ sort: original
 股骨骨软骨病	gggbu
 肱骨关节突骨折	gggf
 肝管梗阻综合征	gggqu
+跟骨钢板纯钛	gggto
 肝管蛔虫病	gghbu
 股绀红皮病	gghbua
 肱骨横韧带	gghdu
@@ -5270,6 +5271,7 @@ sort: original
 股骨外侧髁	ggwkui
 根管充填器	ggwq
 肱骨外上髁炎	ggwyu
+跟骨型接骨板	ggxboi
 股骨下端截骨术	ggxeu
 跟骨小结节	ggxjoi
 肱骨恶性肿瘤	ggxlui
@@ -5534,7 +5536,6 @@ sort: original
 高密度脂蛋白	gmdbo
 巩膜电解放液术	gmdev
 伽马刀治疗	gmdl
-伽玛刀治疗	gmdli
 肛门湿疡病	gmebu
 鼓膜上鼓室穿孔	gmekv
 肛门生殖器疱疹	gmequ
@@ -5761,8 +5762,7 @@ sort: original
 高乳糜微粒血症	grmq
 感染诺如病毒	grndv
 感染切口扩创术	grqev
-干扰素伽玛	grsm
-干扰素伽马	grsmv
+干扰素伽马	grsm
 干扰素缺乏症	grsq
 干扰素受体	grstvi
 肛乳头肥大	grtdu
@@ -6628,7 +6628,7 @@ sort: original
 霍斯二氏征	hsxqv
 坏死性肌炎	hsxyv
 坏死性口炎	hsxyvv
-活髓牙漂白术	hsyea
+活髓牙漂白术	hsyq
 汉坦病毒病	htbba
 亨廷顿氏舞蹈症	htdqo
 杭廷顿舞蹈症	htdqvu
@@ -6964,7 +6964,6 @@ sort: original
 减毒活疫苗	jdhm
 肠道寄生虫病	jdjbuo
 基底静脉丛	jdjcv
-系带成形术	jdjeuv
 肠道集合淋巴结	jdjjuo
 肠道菌群紊乱	jdjluo
 筋断筋伤证	jdjquo
@@ -6995,7 +6994,6 @@ sort: original
 肠道念珠菌病	jdnbu
 加德纳综合征	jdnqau
 肠道球虫病	jdqbu
-系带切断术	jdqeuv
 肠道气滞证	jdqquo
 基底蛛网膜炎	jdqyv
 沉淀素试验	jdsyaa
@@ -7056,7 +7054,7 @@ sort: original
 经手截断术	jejeai
 脊神经根减压术	jejeoo
 胫神经损伤	jejeuo
-唇舌系带修整术	jejevu
+巨舌畸形矫正术	jejevu
 超声洁治术	jejevv
 颈神经前支	jejfa
 脊神经前支	jejfo
@@ -7102,6 +7100,7 @@ sort: original
 精神心理疾病	jexbo
 精神性紫癜	jexdoo
 肌疝修补术	jexe
+唇舌系带修整术	jexev
 颈上心神经	jexjai
 精神心理科	jexko
 接受型失语症	jexqi
@@ -7439,11 +7438,13 @@ sort: original
 产后甲状腺炎	jhjyo
 胫后肌腱炎	jhjyu
 肠坏疽伴梗阻	jhjzu
+经行口糜病	jhkba
 胫后淋巴结	jhljuu
 近颌面深龋	jhmq
 结合膜粪污染	jhmra
 结合膜囊异物	jhmwai
 计划评核术	jhpe
+经行情志异常病	jhqba
 产后缺乳病	jhqbo
 产后乳汁自出病	jhrb
 接合染色体	jhrt
@@ -7487,8 +7488,6 @@ sort: original
 肠储存袋成形术	jjceu
 肌间错构瘤	jjclu
 间接胆红质	jjdfo
-唇系带恶性肿瘤	jjdlv
-唇系带良性肿瘤	jjdlvu
 间接胆红素	jjdso
 肩胛带脱位	jjdwo
 除颤电极导线	jjdxa
@@ -7531,7 +7530,6 @@ sort: original
 肌腱紧缩术	jjjeuu
 巨结肠根治术	jjjeva
 超长基线干涉术	jjjevu
-唇颊系带延长术	jjjevv
 间接检查法	jjjfoi
 咀嚼肌结核	jjjhoo
 肠交界恶性肿瘤	jjjluo
@@ -7594,6 +7592,7 @@ sort: original
 肩胛下移成形术	jjxeou
 肠间隙封闭术	jjxeuo
 唇畸形矫正术	jjxev
+唇颊系带延长术	jjxevv
 结节性麻风	jjxfai
 陈旧性结核	jjxhai
 肠出血性伤寒	jjxhua
@@ -8331,8 +8330,12 @@ sort: original
 巨细胞病毒肺炎	jxbyva
 肠癌的发生	jxdeu
 矩形钉内固定术	jxdeuv
+唇系带切除术	jxdev
+唇系带切断术	jxdevu
 解旋蛋白质	jxdfu
 假性动脉瘤	jxdlio
+唇系带恶性肿瘤	jxdlv
+唇系带良性肿瘤	jxdlvu
 假性低钠血症	jxdqi
 吉祥的象征	jxdqv
 经血的颜色	jxdsau
@@ -8425,7 +8428,6 @@ sort: original
 假性肠梗阻	jxjzi
 假性结肠梗阻	jxjzio
 急性肠梗阻	jxjzu
-经行口糜病	jxkba
 急性阔韧带脓肿	jxkfuo
 假性眶距过宽	jxkk
 颈项开放性伤口	jxkka
@@ -8472,7 +8474,6 @@ sort: original
 经胸剖腹探查术	jxpea
 急性膀胱炎	jxpyu
 急性盆腔炎	jxpyuo
-经行情志异常病	jxqba
 假性球麻痹	jxqbio
 急性期蛋白	jxqbu
 急性缺血性卒中	jxqfu
@@ -8941,9 +8942,9 @@ sort: original
 考路二氏手术	klxeuo
 柯陆二氏手术	klxev
 髋良性肿瘤	klxl
-克莱二氏综合征	klxq
-科劳二氏综合征	klxqu
-克里二氏综合征	klxqui
+克罗恩症	klxq
+克莱二氏综合征	klxqu
+科劳二氏综合征	klxqui
 科勒二氏综合征	klxquv
 克鲁宗综合征	klzq
 抗糜蛋白酶	kmdm
@@ -9385,7 +9386,6 @@ sort: original
 颅骨开放性骨折	lgkfi
 肋骨开放性骨折	lgkfu
 泪管良性肿瘤	lgllau
-卢伽雷氏症	lglqi
 蓝鼓膜综合征	lgmq
 犁骨黏膜瓣	lgnbu
 肋骨劈裂移植术	lgpe
@@ -9462,6 +9462,7 @@ sort: original
 卵巢浆液性囊肿	ljjfua
 邻近基因综合征	ljjqiu
 卵巢静脉综合征	ljjqua
+卢伽雷氏症	ljlqi
 裂唇裂腭综合征	ljlqv
 冷超敏性皮肤病	ljmbov
 卵巢门细胞瘤	ljmlu
@@ -10310,7 +10311,6 @@ sort: original
 免疫电镜术	mydeu
 免疫电镜法	mydfu
 免疫电吸附	mydfuo
-免疫调变剂	mydj
 糜胰蛋白酶	mydm
 免疫隔离室	myge
 磨牙后三角	myhjo
@@ -10327,6 +10327,7 @@ sort: original
 霉样真菌病	myqbv
 毛雍症检查	myqw
 目痒若虫行症	myrq
+免疫调变剂	mytju
 免疫特惠区	mytq
 毛圆线虫病	myxb
 梦呓性精神病	myxbv
@@ -12840,7 +12841,7 @@ sort: original
 色素性扁平苔藓	ssxxu
 色素性视网膜炎	ssxy
 死髓牙拔除术	ssyev
-死髓牙漂白术	ssyevi
+死髓牙漂白术	ssyqv
 素脱失综合征	steq
 斯塔夫尼囊肿	stff
 三头肌缩短术	stje
@@ -13279,9 +13280,9 @@ sort: original
 胎儿横纹肌瘤	txhlu
 胎儿镜捡查术	txjeu
 胎儿戒断症状	txjfu
-弹性假牙龈	txjk
 痛性肌痉挛	txjlo
 胎儿酒精综合征	txjq
+弹性假牙龈	txjya
 臀下淋巴结	txlj
 塔尔玛氏病	txmb
 胎儿娩出后	txmh
@@ -14304,7 +14305,7 @@ sort: original
 洗涤红细胞	xdhba
 洗涤红血球	xdhqa
 爱德华兹综合征	xdhqu
-胸大肌缺失	xdjeuv
+系带成形术	xdjeuv
 小动静脉吻合	xdjhi
 胸大肌结核	xdjhu
 邪毒久留证	xdjqv
@@ -14320,6 +14321,7 @@ sort: original
 邪毒内扰证	xdnq
 邪毒内陷证	xdnqv
 邪毒内陷心肝证	xdnqvv
+系带切断术	xdqeu
 心胆气虚证	xdqqo
 邪毒入营证	xdrq
 阿狄森氏病	xdsba
@@ -14853,7 +14855,6 @@ sort: original
 斜角肌综合征	xjjqi
 心经积热证	xjjqo
 邪结肠腑证	xjjqva
-下唇系带区	xjjqvv
 小肠镜检查	xjjwi
 小肠克隆氏病	xjkb
 小肠溃疡切除术	xjkei
@@ -14904,8 +14905,8 @@ sort: original
 心肌恶性肿瘤	xjxlou
 寻常性痒疹	xjxqai
 心经虚火证	xjxqo
-下焦虚冷证	xjxqv
-下焦蓄血证	xjxqvi
+下唇系带区	xjxqv
+下焦虚冷证	xjxqvi
 寻常性痤疮	xjxwa
 寻常性狼疮	xjxwai
 寻常性鳞癣	xjxxa
@@ -16872,7 +16873,7 @@ sort: original
 异位阑尾炎	ywlya
 腋窝淋巴结炎	ywlyu
 义齿粘附剂	ywnjo
-牙齿漂白术	ywpe
+牙齿漂白术	ywpq
 异位皮脂腺	ywpx
 异物取出术	ywqea
 胰尾切除术	ywqeu

@@ -1,6 +1,6 @@
 # Rime's punctuation and symbols
 # encoding: utf-8
-config_version: "2026-12-01"
+config_version: "2026-12-22"
 punctuator:
   full_shape:
     ' ' : { commit: '　' }

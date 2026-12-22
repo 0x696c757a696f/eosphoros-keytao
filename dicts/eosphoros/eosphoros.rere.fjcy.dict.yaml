@@ -2,16 +2,16 @@
 # encoding: utf-8
 #
 # Generated from hugh7007/xmjd6-rere; do not edit by hand.
-# Source commit: 4caa5d715c9d424b38721d9854ebafaa16b04c4d
+# Source commit: f912466fc9c2c44c16e3a6789ae86c2261a54ab9
 # Baseline commit: 2c2842441fd190f855d87780edf08d335c386ba2
 # Selected source: xmjd6.fjcy.dict.yaml, words added after the baseline commit only.
 # Codes are regenerated from the eosphoros single-character table.
 # Only codes unused by every other dictionary are taken; colliding rows are omitted.
-# Words added upstream: 33799
-# Generated rows: 21914
+# Words added upstream: 33781
+# Generated rows: 21904
 ---
 name: eosphoros.rere.fjcy
-version: "2026-12-01"
+version: "2026-12-22"
 sort: original
 ...
 
@@ -994,7 +994,7 @@ sort: original
 崩草	brczi
 百日晒	brevoo
 白乳菇	brguu
-百日瓜	brgvo
+百日瓜	brgvou
 白蘘荷	brhui
 崩松	brsyi
 瓣蕊唐松草	brtcoi
@@ -3041,7 +3041,6 @@ sort: original
 倒行狗子	dxgziu
 大仙鹤草	dxhcv
 大绣花针	dxhqva
-独行虎	dxhuui
 大血筋草	dxjcv
 大娥嫦菜	dxjcva
 大鹅肠草	dxjcvu
@@ -3553,7 +3552,6 @@ sort: original
 上树蛇	eeeivi
 顺水石	eeeuav
 石上凤尾草	eefcv
-蛇符	eefjiu
 水上浮萍	eefpai
 上树蜘蛛	eefqiv
 杉树脂	eefvvu
@@ -3981,6 +3979,7 @@ sort: original
 树葱	ejcyv
 树刁	ejdcva
 树吊	ejdcvo
+鼠豆	ejdduv
 树豆	ejddvv
 石豇豆	ejdvv
 山常山	ejeiii
@@ -5815,7 +5814,6 @@ sort: original
 狗鞭参	gbcuv
 钩苞大丁草	gbdci
 弓背树	gbeai
-鬼扇	gbefuo
 归身	gbeniu
 贡白术	gbevu
 光板石韦	gbewiv
@@ -7449,7 +7447,6 @@ sort: original
 红鸡屎藤	hjeta
 胡椒树	hjeuvv
 黄经树	hjevav
-黄脊蛇	hjevoi
 黄寄生	hjevou
 黄金山药	hjeyv
 虎脂	hjfkiu
@@ -7577,19 +7574,14 @@ sort: original
 胡萝卜缨子	hlbzu
 红绿草	hlcaai
 红冷草	hlcao
-葫芦草	hlciii
 合离草	hlcio
 虎狼草	hlciui
-回龙草	hlcivi
 旱灵草	hlcoa
 火溜草	hlcoai
 鹤翎草	hlcoi
 喉咙草	hlcoo
 禾镰草	hlcuii
 猴獠刺	hlcuu
-还亮草	hlcvoi
-霍乱草	hlcvu
-黄连参	hlcvva
 荷莲豆菜	hldcii
 红蓝地花	hldhai
 黑驴蛋	hldiaa
@@ -9353,7 +9345,6 @@ sort: original
 春明花	jmhvoi
 茧黄	jmhxiv
 鸡毛箭	jmjauu
-江芒决明	jmjmai
 假茉莉	jmliii
 睫毛兰	jmliu
 家马蓼	jmloai
@@ -10595,7 +10586,6 @@ sort: original
 老蛇骚	lesui
 络石屯	letavv
 六什头	letoio
-老鼠藤	letuui
 鹿寿茶	lewov
 老鼠乌	lewuuu
 庐山瓦韦	lewwoi
@@ -16237,7 +16227,7 @@ sort: original
 桃丹粉	tdfvuo
 藤杜仲叶	tdfyiv
 通打根	tdgai
-铁钓竿	tdgii
+铁钓竿	tdgiiu
 土地骨皮	tdgpvv
 土丹桂	tdgvuv
 台地黄	tdhavv
