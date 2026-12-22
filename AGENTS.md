@@ -89,6 +89,9 @@
 改了 Lua 就要在 `tests/run.lua` 或对应的 `tests/*_test.lua` 里加用例，至少覆盖改动的那条路径。
 涉及真实按键行为的，在 `tests/eosphoros.mira.test.yaml` 里加断言。
 
+改动候选路径上的 filter 前后各跑一次 `tests/emoji_filter_benchmark.lua`（在仓库根目录用 Lua 5.4 以上运行），对比每键耗时。
+2026-12-22 的基线：每页 5 个候选时每键约 40 到 65 微秒（同一台机器两次运行的范围），首次加载 Emoji 数据约 16 到 18 毫秒、1.8 MB。明显变慢的改动要说明原因。
+
 ## 4. 词库规范
 
 ### 4.1 格式
