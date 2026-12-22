@@ -1,5 +1,7 @@
 from __future__ import annotations
 
+import re
+import unicodedata
 import unittest
 from pathlib import Path
 
@@ -75,6 +77,42 @@ class DictionaryQualityTests(unittest.TestCase):
     def test_repository_is_already_clean(self) -> None:
         remaining = [result.path.name for result in quality.process(ROOT) if result.changed]
         self.assertEqual(remaining, [])
+
+    def test_maintained_dictionaries_keep_a_strict_row_format(self) -> None:
+        maintained = (
+            "cizu",
+            "fjcy",
+            "core",
+            "catholicism",
+            "protestantism",
+            "orthodoxy",
+            "oriental",
+            "assyrian",
+            "bible",
+        )
+        code_pattern = re.compile(r"[a-z;]+")
+        invalid_categories = {"Cc", "Cf", "Cn", "Co", "Cs"}
+        problems: list[str] = []
+        for name in maintained:
+            path = ROOT / "dicts" / "eosphoros" / f"eosphoros.{name}.dict.yaml"
+            lines = path.read_text(encoding="utf-8").split("\n")
+            for number, line in enumerate(lines[lines.index("...") + 1 :], lines.index("...") + 2):
+                if not line or line.startswith("#"):
+                    continue
+                columns = line.split("\t")
+                if len(columns) != 2:
+                    problems.append(f"{path.name}:{number}: expected word<TAB>code")
+                    continue
+                word, code = columns
+                if not code_pattern.fullmatch(code):
+                    problems.append(f"{path.name}:{number}: code {code!r}")
+                if word != word.strip() or not word:
+                    problems.append(f"{path.name}:{number}: padded word")
+                if unicodedata.normalize("NFC", word) != word:
+                    problems.append(f"{path.name}:{number}: word is not NFC")
+                if any(unicodedata.category(char) in invalid_categories for char in word):
+                    problems.append(f"{path.name}:{number}: invisible or private-use character")
+        self.assertEqual(problems[:20], [])
 
     def test_main_dictionary_has_no_exact_cross_file_duplicates(self) -> None:
         seen: set[tuple[str, str]] = set()
