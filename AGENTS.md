@@ -123,6 +123,18 @@ python tools/build_plum_recipes.py --write
   改了 `mobile_themes/palettes.yaml` 后运行 `python tools/build_mobile_themes.py`。
 - 快捷键、开关默认值、入口字母有变化时，同步改 README 的“日常使用”一节。
 
+### 5.1 随包分发的皮肤
+
+- 元书（`.cskin`）和仓（`.hskin`）的皮肤由 `tools/build_mobile_themes.py` 从固定版本的上游模板改出来：
+  只换名字、配色、圆角和少量细节，不改布局和功能。模板的版本和校验值写在 `mobile_themes/palettes.yaml`。
+- 对模板的每一处文本替换都走 `replace_anchor`。上游改了那段文字时构建直接失败并指出文件，不允许静默跳过。
+- 皮肤里的按键可以打开链接，其中一些会带上剪贴板内容。允许的去向全部列在 `IOS_SKIN_URL_DESTINATIONS`，
+  新增去向必须改这张表并说明用途。皮肤包内的路径不能是绝对路径或包含 `..`。
+- 元书模板有新版本时 `check-reference-upstreams.yml` 会开 Issue。皮肤带有按键动作，所以由人审过再更新，不自动合并。
+- 各套皮肤的文字、副文字、强调色和所在背景的对比度不低于 4.5:1，按下、选中等状态也算。
+  深色和浅色都要有，不能只做一种再靠系统反色。
+- 皮肤只用纯色和包内自带的资源，不引用网络图片和字体；预览图跟着配色一起生成。
+
 ## 6. 工具和自动化
 
 - Python 工具放在 `tools/`，每个生成器都提供 `--check`（只比对）和 `--write`（写入），结果必须可重复。

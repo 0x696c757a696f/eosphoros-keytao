@@ -499,7 +499,8 @@ class RepositoryValidationTests(unittest.TestCase):
                                                 f"{skin_root}/{appearance}/{keyboard_name}.yaml",
                                                 skin_names,
                                             )
-                            pinyin_name = config["pinyin"]["iPhone"]["portrait"]
+                            phone_key = "phone" if suffix == ".cskin" else "iPhone"
+                            pinyin_name = config["pinyin"][phone_key]["portrait"]
                             pinyin = yaml.safe_load(
                                 skin.read(f"{skin_root}/light/{pinyin_name}.yaml")
                             )
@@ -657,6 +658,7 @@ class RepositoryValidationTests(unittest.TestCase):
                 config = yaml.safe_load(skin.read(f"{skin_root}/config.yaml"))
                 self.assertEqual(config["name"], expected_names[archive_name])
                 actual_names.add(config["name"])
+                self.assertEqual(config["schemaVersion"], 2)
                 for name in names:
                     try:
                         text = skin.read(name).decode("utf-8")
@@ -664,7 +666,7 @@ class RepositoryValidationTests(unittest.TestCase):
                         continue
                     self.assertNotIn("晨星键道", text, name)
 
-                pinyin_name = config["pinyin"]["iPhone"]["portrait"]
+                pinyin_name = config["pinyin"]["phone"]["portrait"]
                 for appearance in ("light", "dark"):
                     keyboard = yaml.safe_load(
                         skin.read(f"{skin_root}/{appearance}/{pinyin_name}.yaml")
@@ -2355,6 +2357,59 @@ columns:
             undeclared = sorted(set(pattern.findall(result.stdout)) - known)
             with self.subTest(file=path.name):
                 self.assertEqual(undeclared, [])
+
+    def test_yuanshu_template_drift_is_detected_and_reported(self) -> None:
+        from tools import build_mobile_themes, check_ios_skin_template
+
+        repository, pinned = check_ios_skin_template.pinned_release()
+        self.assertEqual(repository, "BlackCCCat/ResourceforHamster")
+        report = check_ios_skin_template.build_report(
+            [pinned, "wanxiangskin-2099.01.02.10", "wanxiangskin-2099.01.02.9", "v1"]
+        )
+        self.assertTrue(report["update_available"])
+        self.assertEqual(report["latest_tag"], "wanxiangskin-2099.01.02.10")
+        self.assertFalse(
+            check_ios_skin_template.build_report([pinned])["update_available"]
+        )
+
+        with self.assertRaisesRegex(ValueError, "upstream skin template changed"):
+            build_mobile_themes.restyle_wanxiang_source(
+                "{ ios26_style: maybe }", {}, "jsonnet/Custom.libsonnet"
+            )
+
+        root = Path(__file__).resolve().parents[1]
+        workflow = (
+            root / ".github/workflows/check-reference-upstreams.yml"
+        ).read_text(encoding="utf-8")
+        self.assertIn("tools/check_ios_skin_template.py --json", workflow)
+        self.assertIn("元书皮肤模板有新版本待审校", workflow)
+
+    def test_ios_skins_only_open_reviewed_destinations(self) -> None:
+        from tools import build_mobile_themes
+
+        def archive(body: str, name: str = "skin/light/pinyin.yaml") -> bytes:
+            return build_mobile_themes.zip_bytes(
+                {
+                    "skin/config.yaml": b"name: test\n",
+                    "skin/demo.png": b"",
+                    "skin/dark/pinyin.yaml": b"a: 1\n",
+                    name: body.encode("utf-8"),
+                }
+            )
+
+        build_mobile_themes.validate_ios_skin_archive(
+            archive('openURL: "https://www.bing.com/search?q=#pasteboardContent"\n'),
+            "skin",
+        )
+        with self.assertRaisesRegex(ValueError, "not reviewed: https://example.invalid"):
+            build_mobile_themes.validate_ios_skin_archive(
+                archive('openURL: "https://example.invalid/?q=#pasteboardContent"\n'),
+                "skin",
+            )
+        with self.assertRaisesRegex(ValueError, "unsafe path"):
+            build_mobile_themes.validate_ios_skin_archive(
+                archive("a: 1\n", "skin/light/../../escape.yaml"), "skin"
+            )
 
     def test_heavy_automation_reuses_pixi_without_pip_bootstrap(self) -> None:
         root = Path(__file__).resolve().parents[1]

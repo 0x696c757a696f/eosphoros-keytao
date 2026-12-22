@@ -56,7 +56,7 @@ ios_template:
   hamster_archive: https://codeload.github.com/BlackCCCat/ResourceforHamster/zip/6c2b8d9a3c7116f41b77c32a662a7685770a5914
   hamster_sha256: fc2781f007b6d5c3f523400763208f1f8665e835e9b250bcaa92a344fd936559
   yuanshu_repository: https://github.com/BlackCCCat/ResourceforHamster
-  yuanshu_release: https://github.com/BlackCCCat/ResourceforHamster/releases/download/wanxiangskin-2026.05.05.2/WanxiangSkin.cskin
-  yuanshu_sha256: 2679bb44460b96af054c009fad030f286e403f70d40631a6d9b45e635b908f85
+  yuanshu_release: https://github.com/BlackCCCat/ResourceforHamster/releases/download/wanxiangskin-2026.12.21.1/WanxiangSkin.cskin
+  yuanshu_sha256: 408d78ad11e34950cd8d4ee4df6b91ac0cf1c559345b42221fb363e7c444e607
   validator_repository: https://github.com/imfuxiao/hamster-skin-skill
   validator_commit: 252229e4868a8f4679597f0247c8f10c8c9130a0

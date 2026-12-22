@@ -248,6 +248,50 @@ def build_trime(config: dict[str, Any]) -> dict[str, bytes]:
     return result
 
 
+# Skin keys can open URLs, and several of them pass the clipboard along as a
+# search term. Every destination the bundled skins may reach is listed here,
+# so a template update cannot add a new one without a reviewed change.
+IOS_SKIN_URL_DESTINATIONS = frozenset(
+    {
+        ("hamster", "dev.fuxiao.app.hamster"),
+        ("hamster3", ""),
+        ("hamster3", "com.ihsiao.apps.hamster3"),
+        ("https", "github.com"),
+        ("https", "www.google.com"),
+        ("https", "www.bing.com"),
+        ("https", "cn.bing.com"),
+        ("https", "www.baidu.com"),
+        ("itms-apps", "search.itunes.apple.com"),
+        ("baidumap", "map"),
+        ("iosamap", "poi"),
+        ("bilibili", "search"),
+        ("openapp.jdmobile", "virtual"),
+        ("snssdk1128", "search"),
+        ("taobao", "s.taobao.com"),
+        ("xhsdiscover", "search"),
+        ("zhihu", "search"),
+    }
+)
+IOS_SKIN_URL_PATTERN = re.compile(
+    r"\b([A-Za-z][A-Za-z0-9+.-]*)://([^/\s\"'\\?#}]*)"
+)
+
+
+def ios_skin_url_destinations(archive: bytes) -> set[tuple[str, str]]:
+    destinations: set[tuple[str, str]] = set()
+    with zipfile.ZipFile(io.BytesIO(archive)) as skin:
+        for info in skin.infolist():
+            if info.is_dir():
+                continue
+            try:
+                text = skin.read(info).decode("utf-8")
+            except UnicodeDecodeError:
+                continue
+            for scheme, host in IOS_SKIN_URL_PATTERN.findall(text):
+                destinations.add((scheme.lower(), host.lower()))
+    return destinations
+
+
 def validate_ios_skin_archive(archive: bytes, expected_root: str) -> None:
     """Reject packages that iOS skin importers cannot identify as one skin."""
     with zipfile.ZipFile(io.BytesIO(archive)) as skin:
@@ -266,6 +310,14 @@ def validate_ios_skin_archive(archive: bytes, expected_root: str) -> None:
             prefix = f"{expected_root}/{appearance}/"
             if not any(name.startswith(prefix) for name in names):
                 raise ValueError(f"iOS skin archive has no {appearance} resources")
+        for name in names:
+            parts = name.split("/")
+            if name.startswith(("/", "\\")) or ".." in parts:
+                raise ValueError(f"iOS skin archive has an unsafe path: {name}")
+    unexpected = ios_skin_url_destinations(archive) - IOS_SKIN_URL_DESTINATIONS
+    if unexpected:
+        listed = ", ".join(f"{scheme}://{host}" for scheme, host in sorted(unexpected))
+        raise ValueError(f"iOS skin opens destinations that were not reviewed: {listed}")
 
 
 HAMSTER_COLOR_ROLES = {
@@ -481,6 +533,15 @@ WANXIANG_COLOR_KEYS = {
 }
 
 
+def replace_anchor(text: str, old: str, new: str, relative: str) -> str:
+    """Replace a known upstream fragment and fail loudly when it has moved."""
+    if old not in text:
+        raise ValueError(
+            f"upstream skin template changed: {relative} no longer contains {old!r}"
+        )
+    return text.replace(old, new)
+
+
 def restyle_wanxiang_source(
     text: str,
     theme: dict[str, Any],
@@ -488,59 +549,76 @@ def restyle_wanxiang_source(
     dark_theme: dict[str, Any] | None = None,
 ) -> str:
     """Apply the Eosphoros palette to Wanxiang's semantic Jsonnet tokens."""
-    if relative.endswith("shared/styles/color.libsonnet"):
+    if not relative.startswith("jsonnet/"):
+        return text
+    if relative.endswith("design/appearance.libsonnet"):
         active_theme: dict[str, Any] | None = None
+        recolored = 0
         output: list[str] = []
         for line in text.splitlines(keepends=True):
-            if line.startswith("local base_light = {"):
+            stripped = line.lstrip()
+            if stripped.startswith("local base_light = {"):
                 active_theme = theme
-            elif line.startswith("local base_dark = {"):
+            elif stripped.startswith("local base_dark = {"):
                 active_theme = dark_theme or theme
-            elif line.startswith("local ios26_"):
+            elif stripped.startswith("local ios26_"):
                 active_theme = None
             if active_theme is not None:
                 for token, palette_key in WANXIANG_COLOR_KEYS.items():
                     color = active_theme[palette_key].removeprefix("#")
-                    line = re.sub(
+                    line, count = re.subn(
                         rf"(^\s*'{re.escape(token)}':\s*)'[0-9A-Fa-f]{{6,8}}'",
                         rf"\1'{color}'",
                         line,
                     )
+                    recolored += count
             output.append(line)
+        if recolored < len(WANXIANG_COLOR_KEYS):
+            raise ValueError(
+                f"upstream skin template changed: only {recolored} palette tokens "
+                f"were found in {relative}"
+            )
         text = "".join(output)
-    elif relative.endswith("Custom.libsonnet"):
-        text = text.replace("ios26_style: true", "ios26_style: false")
-        text = text.replace("cornerRadius: 8,", "cornerRadius: 11,")
-    elif relative.endswith("shared/toolbar/iPhoneRenderer.libsonnet"):
-        text = text.replace(
+        text = replace_anchor(text, "'preedit高度': 15,", "'preedit高度': 30,", relative)
+    elif relative == "jsonnet/Custom.libsonnet":
+        text = replace_anchor(text, "ios26_style: true", "ios26_style: false", relative)
+        text = replace_anchor(text, "cornerRadius: 8,", "cornerRadius: 11,", relative)
+    elif relative.endswith("components/toolbar/iPhoneRenderer.libsonnet"):
+        text = replace_anchor(
+            text,
             "backgroundStyle: 'toolbarcollectionCellBackgroundStyle',",
             "backgroundStyle: 'toolbarButtonBackgroundStyle',",
+            relative,
         )
-    elif relative.endswith("shared/toolbar/iPhone.libsonnet"):
-        text = text.replace(
+    elif relative.endswith("components/toolbar/iPhone.libsonnet"):
+        text = replace_anchor(
+            text,
             "toolbarcollectionCellBackgroundStyle: "
             "styleFactories.makeGeometryStyle(color[theme]['键盘背景颜色']),",
             "toolbarcollectionCellBackgroundStyle: { "
             "normalColor: 0, highlightColor: 0 },",
+            relative,
         )
-        text = text.replace(
+        text = replace_anchor(
+            text,
             "insets: { left: 15, top: 2 },\n"
             "      // backgroundStyle: 'toolbarBackgroundStyle',",
             "insets: { left: 15, right: 15, top: 4, bottom: 4 },\n"
             "      backgroundStyle: 'preeditBackgroundStyle',",
+            relative,
         )
-        text = text.replace(
+        text = replace_anchor(
+            text,
             "toolbarBackgroundStyle: "
             "styleFactories.makeGeometryStyle(color[theme]['键盘背景颜色']),",
             "preeditBackgroundStyle: styleFactories.makeGeometryStyle("
             "color[theme]['功能键背景颜色-普通']),\n"
             "    toolbarBackgroundStyle: "
             "styleFactories.makeGeometryStyle(color[theme]['键盘背景颜色']),",
+            relative,
         )
-    elif relative.endswith("shared/styles/others.libsonnet"):
-        text = text.replace("'preedit高度': 15,", "'preedit高度': 30,")
-    elif relative.endswith(("iPad.libsonnet", "iPadBuilder.libsonnet")):
-        text = text.replace("'preedit高度': 20,", "'preedit高度': 30,")
+    elif relative.endswith(("numeric9/iPad.libsonnet", "base/iPadBuilder.libsonnet")):
+        text = replace_anchor(text, "'preedit高度': 20,", "'preedit高度': 30,", relative)
     return text
 
 
@@ -756,7 +834,7 @@ def obtain_ios_templates(config: dict[str, Any]) -> tuple[bytes, bytes, bytes, b
     yuanshu = download_locked(
         lock["yuanshu_release"],
         lock["yuanshu_sha256"],
-        cache / "WanxiangSkin-2026.05.05.2.cskin",
+        cache / f"WanxiangSkin-{lock['yuanshu_sha256'][:16]}.cskin",
     )
     with zipfile.ZipFile(io.BytesIO(hamster_repository)) as repository:
         hskin_name = next(

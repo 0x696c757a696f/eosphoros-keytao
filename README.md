@@ -536,7 +536,7 @@ Fcitx5 的主题颜色是从 `weasel.yaml` 和 `squirrel.yaml` 自动转换来�
 <details>
 <summary><b>🧩 其他皮肤资源</b></summary>
 
-元书和仓的皮肤用的是 [ResourceforHamster](https://github.com/BlackCCCat/ResourceforHamster) 的完整布局（MIT 许可），晨星只改了名字、配色、圆角和少量细节。元书包里保留了可编辑的 Jsonnet 源码，构建时重新编译，并固定来源版本和校验值。[hamster-skin-skill](https://github.com/imfuxiao/hamster-skin-skill) 只用来参考格式和校验规则。
+元书和仓的皮肤用的是 [ResourceforHamster](https://github.com/BlackCCCat/ResourceforHamster) 的完整布局（MIT 许可），晨星只改了名字、配色、圆角和少量细节。元书包里保留了可编辑的 Jsonnet 源码，构建时重新编译，并固定来源版本和校验值。现在用的是适配元书皮肤新写法（`schemaVersion: 2`）的模板；上游再出新版本时会自动开 Issue 提醒。皮肤按键能打开的链接有白名单，模板里多出没审过的去向时构建会失败。[hamster-skin-skill](https://github.com/imfuxiao/hamster-skin-skill) 只用来参考格式和校验规则。
 
 如果想换别的皮肤，可以看看这些地方。它们都不随本仓库分发，兼容性和授权请以作者说明为准：
 
