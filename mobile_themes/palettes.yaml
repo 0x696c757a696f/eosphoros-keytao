@@ -52,6 +52,23 @@ themes:
     pressed: "#D9D9D9"
     shadow: "#00000000"
     divider: "#000000"
+  mononight:
+    name: 晨星·极简夜
+    english_name: Eosphoros Mono Night
+    dark: true
+    background: "#000000"
+    bar: "#000000"
+    keyboard: "#000000"
+    key: "#000000"
+    text: "#FFFFFF"
+    secondary: "#A6A6A6"
+    alternative: "#1F1F1F"
+    accent: "#FFFFFF"
+    accent_strong: "#FFFFFF"
+    accent_text: "#000000"
+    pressed: "#404040"
+    shadow: "#00000000"
+    divider: "#FFFFFF"
 
 ios_template:
   hamster_repository: https://github.com/BlackCCCat/ResourceforHamster

@@ -21,3 +21,5 @@ patch:
     __include: rabbit_themes:/preset_color_schemes/EosphorosDark
   preset_color_schemes/EosphorosMono:
     __include: rabbit_themes:/preset_color_schemes/EosphorosMono
+  preset_color_schemes/EosphorosMonoDark:
+    __include: rabbit_themes:/preset_color_schemes/EosphorosMonoDark

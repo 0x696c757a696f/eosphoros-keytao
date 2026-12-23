@@ -24,6 +24,13 @@ themes:
   - squirrel
   - weasel
   artifact: mono
+- id: EosphorosMonoDark
+  name: 晨星·极简夜／Eosphoros Mono Dark
+  author: eosphoros-keytao
+  sources:
+  - squirrel
+  - weasel
+  artifact: mono-dark
 - id: CatLight
   name: CatLight
   author: ProudCat

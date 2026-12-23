@@ -55,7 +55,9 @@ jobs:
         MIRA_BINARY: ${{ matrix.binary }}
       run: |
         set +e
-        output=$("./$MIRA_BINARY" -C .tmp/mira-cache tests/eosphoros.mira.test.yaml 2>&1)
+        # Mira 的 latest 构建依赖比 Runner 更新的 glibc，放进滚动更新的容器里运行。
+        output=$(docker run --rm --volume "$PWD:/work" --workdir /work archlinux:latest \
+          "./$MIRA_BINARY" -C .tmp/mira-cache tests/eosphoros.mira.test.yaml 2>&1)
         status=$?
         set -e
         printf '%s\n' "$output"

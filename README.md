@@ -280,7 +280,7 @@
 
 1. 安装[同文输入法](https://github.com/osfans/trime/releases/latest)，在“配置管理 → 用户文件夹”里先选好或初始化默认目录。
 2. 把 [`eosphoros-trime-android-full.zip`](https://github.com/0x696c757a696f/eosphoros-keytao/releases/latest/download/eosphoros-trime-android-full.zip)（或其他档位）的全部内容放进 `/storage/emulated/0/rime/`。主题文件已经在包的根目录，不用另外下载。
-3. 回到配置管理执行部署，先选晨星键道方案，再在主题设置里选“晨星键道·格调”。这个主题基于 mytrime 的“格调”布局，默认跟随系统切换黎明和夜色配色，也可以手动选黑白极简。
+3. 回到配置管理执行部署，先选晨星键道方案，再在主题设置里选“晨星键道·格调”。这个主题基于 mytrime 的“格调”布局，默认跟随系统切换黎明和夜色配色，也可以手动选黑白极简，极简在深色模式下会换成黑底白字的“极简夜”。
 
 </details>
 
@@ -306,7 +306,7 @@
 
 1. 只需要安装 [Fcitx5 for Android](https://github.com/fcitx5-android/fcitx5-android) 主程序，码表功能是内置的，不用 Rime 插件。
 2. 下载 [`eosphoros-fcitx5-android-full.zip`](https://github.com/0x696c757a696f/eosphoros-keytao/releases/latest/download/eosphoros-fcitx5-android-full.zip)（或其他档位），在“输入法 → 码表管理 → 导入码表 → 从 ZIP 导入”里直接选这个文件，然后添加“晨星键道”。
-3. 这个 ZIP 故意不带主题，免得导入码表时出错。主题请另外下载 [`eosphoros-fcitx5-android-themes.zip`](https://github.com/0x696c757a696f/eosphoros-keytao/releases/latest/download/eosphoros-fcitx5-android-themes.zip)，解开外层后在“主题 → 导入主题”里逐个导入 `eosphoros-dawn.zip`、`eosphoros-night.zip` 或 `eosphoros-mono.zip`。
+3. 这个 ZIP 故意不带主题，免得导入码表时出错。主题请另外下载 [`eosphoros-fcitx5-android-themes.zip`](https://github.com/0x696c757a696f/eosphoros-keytao/releases/latest/download/eosphoros-fcitx5-android-themes.zip)，解开外层后在“主题 → 导入主题”里逐个导入 `eosphoros-dawn.zip`、`eosphoros-night.zip`、`eosphoros-mono.zip` 或 `eosphoros-mononight.zip`（黑底白字的极简）。
 4. 更新时在码表管理里重新导入同一档位就行，不涉及 Rime 目录和重新部署。
 
 </details>
@@ -504,18 +504,18 @@
 
 ## 🎨 皮肤与主题
 
-皮肤是由各个前端自己画的，不是 Rime 方案的一部分，所以同一份配色文件没法在不同平台之间直接通用。不过晨星自己的黎明、夜色、极简三套颜色在所有平台上是同一组色值，统一记在 `mobile_themes/palettes.yaml`，各平台的文件都照它取色。下面是每个平台包里带的东西：
+皮肤是由各个前端自己画的，不是 Rime 方案的一部分，所以同一份配色文件没法在不同平台之间直接通用。不过晨星自己的黎明、夜色、极简（含深色用的极简夜）这几套颜色在所有平台上是同一组色值，统一记在 `mobile_themes/palettes.yaml`，各平台的文件都照它取色。下面是每个平台包里带的东西：
 
 | 平台与前端 | 包里有什么 | 怎么用 |
 | --- | --- | --- |
-| Windows 小狼毫 | 晨星·黎明／夜色／极简，默认用 `EosphorosLight` / `EosphorosDark` 跟随系统明暗 | 想固定黑白极简，在 `weasel.custom.yaml` 里把 `style/color_scheme` 设为 `EosphorosMono` |
-| macOS 鼠须管 | 同一套黎明／夜色／极简配色，用鼠须管 1.x 的新布局字段 | 在 `squirrel.custom.yaml` 里把 `style/color_scheme` 设为 `EosphorosMono` 可固定黑白极简 |
+| Windows 小狼毫 | 晨星·黎明／夜色／极简，默认用 `EosphorosLight` / `EosphorosDark` 跟随系统明暗 | 想用黑白极简，在 `weasel.custom.yaml` 里把 `style/color_scheme` 设为 `EosphorosMono`，`style/color_scheme_dark` 设为 `EosphorosMonoDark`，深色模式下就是黑底白字 |
+| macOS 鼠须管 | 同一套黎明／夜色／极简配色，用鼠须管 1.x 的新布局字段 | 想用黑白极简，在 `squirrel.custom.yaml` 里把 `style/color_scheme` 设为 `EosphorosMono`，`style/color_scheme_dark` 设为 `EosphorosMonoDark` |
 | Windows / Linux 小小输入法 | 晨星·极简、黎明、石墨，便携版默认极简；两边共用纯色 `skin.ini` | 放进程序目录的 `skin/` 或 `.yong/skin/`，再改 `[IM]/skin`；Windows 的 VBS 换肤脚本在 Linux 上不能用 |
-| macOS Fcitx5 | 晨星自动明暗主题、黑白极简主题，以及其他桌面配色的 `.conf` | 从包里的 `themes/` 取：自动明暗用 `eosphoros-auto.conf`，极简用 `eosphoros-mono.conf` |
-| iOS 元书 | 自动明暗和黑白极简两个 `.cskin`，以 ResourceforHamster 的完整万象布局为底，横竖屏、符号面板、候选展开、剪贴板、常用语、Emoji、方案切换和快捷手势都在 | 导入 `skins/eosphoros.cskin`，要纯黑白就用 `eosphoros-mono.cskin`。格式见[元书皮肤结构](https://ihsiao.com/apps/hamster/v3/docs/guides/skins/structure/) |
+| macOS Fcitx5 | 晨星自动明暗主题、黑白极简主题，以及其他桌面配色的 `.conf` | 从包里的 `themes/` 取：自动明暗用 `eosphoros-auto.conf`，极简用 `eosphoros-mono-auto.conf`（浅色白底、深色黑底），只要白底就用 `eosphoros-mono.conf` |
+| iOS 元书 | 自动明暗和黑白极简两个 `.cskin`，以 ResourceforHamster 的完整万象布局为底，横竖屏、符号面板、候选展开、剪贴板、常用语、Emoji、方案切换和快捷手势都在 | 导入 `skins/eosphoros.cskin`，要纯黑白就用 `eosphoros-mono.cskin`，它在深色模式下是黑底白字。格式见[元书皮肤结构](https://ihsiao.com/apps/hamster/v3/docs/guides/skins/structure/) |
 | iOS 仓输入法 | 自动明暗和黑白极简两个 `.hskin`，保留横竖屏、iPad、浮动和单手布局 | 通过共享菜单导入 `skins/eosphoros.hskin` 或 `eosphoros-mono.hskin`。格式见[仓皮肤指南](https://ihsiao.com/apps/hamster/docs/guides/keyboard_skins/) |
-| Android 同文 | 基于 mytrime 3.3.10“格调”的完整 `eosphoros.trime.yaml`，三套晨星配色 | 放进同文用户目录，部署后选“晨星键道·格调” |
-| Android Fcitx5 | 三个主题格式 2.1 的 ZIP | 解开外层包，逐个导入里面的 ZIP |
+| Android 同文 | 基于 mytrime 3.3.10“格调”的完整 `eosphoros.trime.yaml`，黎明、夜色、极简、极简夜四套配色 | 放进同文用户目录，部署后选“晨星键道·格调” |
+| Android Fcitx5 | 四个主题格式 2.1 的 ZIP | 解开外层包，逐个导入里面的 ZIP |
 | Android 小小输入法 | 晨星·黎明／夜色，以官方 Android 键盘为底 | 在皮肤设置里直接选 |
 | Linux Fcitx5 | 晨星日间／夜间／极简主题和其他桌面配色 | 把 `themes/` 解压到 `~/.local/share/fcitx5/themes/`，再选主题 |
 | Windows Fcitx5 Next | “晨星”（浅色用黎明、深色用夜色）和“晨星·极简”两份 `theme.toml`，只定颜色和形状，布局和字号仍由你在设置里决定 | 把仓库里 `fcitx5/windows-next/themes/` 下的 `eosphoros`、`eosphoros-mono` 两个文件夹复制到 Fcitx5 for Windows Next 数据目录的 `themes/` 里，再到设置里选主题 |
