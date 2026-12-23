@@ -149,7 +149,7 @@ class RepositoryValidationTests(unittest.TestCase):
             {
                 path.stem.removeprefix("eosphoros-")
                 for path in macos_root.glob("eosphoros-*.conf")
-                if path.stem != "eosphoros-auto"
+                if path.stem not in {"eosphoros-auto", "eosphoros-mono-auto"}
             },
             artifact_ids,
         )
@@ -270,7 +270,12 @@ class RepositoryValidationTests(unittest.TestCase):
         theme_dir = root / "mobile_themes" / "fcitx5-android"
         self.assertEqual(
             {path.name for path in theme_dir.glob("*.zip")},
-            {"eosphoros-dawn.zip", "eosphoros-night.zip", "eosphoros-mono.zip"},
+            {
+                "eosphoros-dawn.zip",
+                "eosphoros-night.zip",
+                "eosphoros-mono.zip",
+                "eosphoros-mononight.zip",
+            },
         )
         for archive_path in theme_dir.glob("*.zip"):
             with zipfile.ZipFile(archive_path) as archive:
@@ -308,7 +313,12 @@ class RepositoryValidationTests(unittest.TestCase):
             self.assertEqual(default_keyboard["keys"][36]["width"], 14)
             self.assertEqual(
                 set(trime["preset_color_schemes"]),
-                {"eosphoros_dawn", "eosphoros_night", "eosphoros_mono"},
+                {
+                    "eosphoros_dawn",
+                    "eosphoros_night",
+                    "eosphoros_mono",
+                    "eosphoros_mononight",
+                },
             )
             layout_color_roles = {
                 "bkg", "tkg", "benter", "tenter", "bgn", "tgn", "bbs",
@@ -316,7 +326,11 @@ class RepositoryValidationTests(unittest.TestCase):
                 "bh3", "th3", "bh4", "th4", "bh5", "bh6", "c1", "c2",
                 "c3", "c4", "c5", "c7",
             }
-            for scheme_name in ("eosphoros_dawn", "eosphoros_night", "eosphoros_mono"):
+            schemes = trime["preset_color_schemes"]
+            self.assertEqual(schemes["eosphoros_dawn"]["dark_scheme"], "eosphoros_night")
+            self.assertEqual(schemes["eosphoros_mono"]["dark_scheme"], "eosphoros_mononight")
+            self.assertEqual(schemes["eosphoros_mononight"]["light_scheme"], "eosphoros_mono")
+            for scheme_name in schemes:
                 self.assertTrue(
                     layout_color_roles.issubset(
                         trime["preset_color_schemes"][scheme_name]
@@ -581,7 +595,7 @@ class RepositoryValidationTests(unittest.TestCase):
                                     if skin_root == "eosphoros"
                                     else {
                                         "light": {"000000", "666666", "FFFFFF"},
-                                        "dark": {"000000", "666666", "FFFFFF"},
+                                        "dark": {"000000", "A6A6A6", "FFFFFF"},
                                     }
                                 )
                                 for appearance, allowed in expected_foregrounds.items():
@@ -628,6 +642,7 @@ class RepositoryValidationTests(unittest.TestCase):
                         "README-FCITX5-ANDROID-THEMES.txt",
                         "eosphoros-dawn.zip",
                         "eosphoros-mono.zip",
+                        "eosphoros-mononight.zip",
                         "eosphoros-night.zip",
                     },
                 )
@@ -667,6 +682,32 @@ class RepositoryValidationTests(unittest.TestCase):
                     self.assertNotIn("晨星键道", text, name)
 
                 pinyin_name = config["pinyin"]["phone"]["portrait"]
+                backgrounds = {}
+                for name in names:
+                    parts = name.split("/")
+                    if len(parts) != 3 or not name.endswith(".yaml"):
+                        continue
+                    layout = yaml.safe_load(skin.read(name))
+                    if not isinstance(layout, dict) or "toolbarStyle" not in layout:
+                        continue
+                    surfaces = set()
+                    for style_name in (
+                        "toolbarStyle",
+                        "keyboardStyle",
+                        "horizontalCandidatesStyle",
+                        "verticalCandidatesStyle",
+                    ):
+                        background = layout[style_name].get("backgroundStyle")
+                        self.assertIsNotNone(
+                            background, f"{name} {style_name} has no background"
+                        )
+                        surfaces.add(layout[background]["normalColor"])
+                    self.assertEqual(len(surfaces), 1, name)
+                    backgrounds.setdefault(parts[1], set()).update(surfaces)
+                self.assertEqual(set(backgrounds), {"light", "dark"})
+                for appearance, surfaces in backgrounds.items():
+                    self.assertEqual(len(surfaces), 1, appearance)
+                self.assertNotEqual(backgrounds["light"], backgrounds["dark"])
                 for appearance in ("light", "dark"):
                     keyboard = yaml.safe_load(
                         skin.read(f"{skin_root}/{appearance}/{pinyin_name}.yaml")

@@ -161,6 +161,28 @@ preset_color_schemes:
     label_color: 0x666666
     hilited_label_color: 0xffffff
 
+  EosphorosMonoDark:
+    name: "晨星·极简夜／Eosphoros Mono Dark"
+    author: eosphoros-keytao
+    translucency: false
+    text_color: 0xffffff
+    back_color: 0x000000
+    shadow_color: 0x00000000
+    border_color: 0xffffff
+    hilited_text_color: 0xffffff
+    hilited_back_color: 0x000000
+    hilited_shadow_color: 0x00000000
+    candidate_text_color: 0xffffff
+    candidate_back_color: 0x000000
+    candidate_shadow_color: 0x00000000
+    hilited_candidate_text_color: 0x000000
+    hilited_candidate_back_color: 0xffffff
+    hilited_candidate_shadow_color: 0x00000000
+    comment_text_color: 0xa6a6a6
+    hilited_comment_text_color: 0x000000
+    label_color: 0xa6a6a6
+    hilited_label_color: 0x000000
+
   mint_light_blue:
     name: "蓝水鸭／Mint Light Blue"
     author: Mintimate <"Mintimate's Blog">

@@ -201,6 +201,8 @@ def build_trime(config: dict[str, Any]) -> dict[str, bytes]:
     }
     schemes["eosphoros_dawn"]["dark_scheme"] = "eosphoros_night"
     schemes["eosphoros_night"]["light_scheme"] = "eosphoros_dawn"
+    schemes["eosphoros_mono"]["dark_scheme"] = "eosphoros_mononight"
+    schemes["eosphoros_mononight"]["light_scheme"] = "eosphoros_mono"
     scheme_yaml = yaml.safe_dump(
         schemes, allow_unicode=True, sort_keys=False, default_flow_style=False
     )
@@ -617,6 +619,35 @@ def restyle_wanxiang_source(
             "styleFactories.makeGeometryStyle(color[theme]['键盘背景颜色']),",
             relative,
         )
+        text = replace_anchor(
+            text,
+            "insets: { left: 10, right: 10 },\n"
+            "      // backgroundStyle: 'toolbarBackgroundStyle',",
+            "insets: { left: 10, right: 10 },\n"
+            "      backgroundStyle: 'toolbarBackgroundStyle',",
+            relative,
+        )
+    elif relative.endswith("numeric9/builder.libsonnet"):
+        text = replace_anchor(
+            text,
+            "          right: 4,\n"
+            "        },\n"
+            "      },\n"
+            "      keyboardBackgroundStyle: {\n"
+            "        normalImage: {\n"
+            "          file: 'bg',\n"
+            "          image: 'IMG1',\n"
+            "        },\n"
+            "      },",
+            "          right: 4,\n"
+            "        },\n"
+            "        backgroundStyle: 'keyboardBackgroundStyle',\n"
+            "      },\n"
+            "      keyboardBackgroundStyle: styleFactories.makeGeometryStyle(\n"
+            "        color[theme]['键盘背景颜色']\n"
+            "      ),",
+            relative,
+        )
     elif relative.endswith(("numeric9/iPad.libsonnet", "base/iPadBuilder.libsonnet")):
         text = replace_anchor(text, "'preedit高度': 20,", "'preedit高度': 30,", relative)
     return text
@@ -861,7 +892,7 @@ def build_ios(
     adaptive.update(name="晨星·昼夜", english_name="Eosphoros Adaptive")
     variants = (
         ("eosphoros", adaptive, config["themes"]["night"]),
-        ("eosphoros-mono", config["themes"]["mono"], None),
+        ("eosphoros-mono", config["themes"]["mono"], config["themes"]["mononight"]),
     )
     jobs: dict[tuple[str, str], Any] = {}
     with ThreadPoolExecutor(max_workers=4) as executor:

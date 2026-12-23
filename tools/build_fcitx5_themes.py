@@ -109,6 +109,7 @@ def artifact_id(scheme_id: str) -> str:
         "EosphorosLight": "light",
         "EosphorosDark": "dark",
         "EosphorosMono": "mono",
+        "EosphorosMonoDark": "mono-dark",
     }.get(scheme_id, scheme_id)
 
 
@@ -255,23 +256,6 @@ WINDOWS_NEXT_COLOR_KEYS = (
 )
 
 
-def inverted(c: dict[str, str]) -> dict[str, str]:
-    """Swap the normal and highlighted pairs to get a dark twin of a flat palette."""
-    return {
-        **c,
-        "background": c["highlight_background"],
-        "border": c["highlight_text"],
-        "text": c["highlight_text"],
-        "preedit": c["highlight_text"],
-        "label": c["highlight_label"],
-        "comment": c["highlight_comment"],
-        "highlight_background": c["background"],
-        "highlight_text": c["text"],
-        "highlight_label": c["label"],
-        "highlight_comment": c["comment"],
-    }
-
-
 def windows_next_colors(mode: str, c: dict[str, str]) -> str:
     lines = [f"[{mode}.candidate.colors]"]
     lines.extend(f'{key} = "{c[source]}"' for key, source in WINDOWS_NEXT_COLOR_KEYS)
@@ -355,7 +339,7 @@ def write_tree(destination: Path) -> None:
             "晨星·极简",
             "Black and white with no accent color",
             mono,
-            inverted(mono),
+            by_id["EosphorosMonoDark"]["colors"],
         ),
     ):
         theme_dir = windows_next_root / theme_id
@@ -365,6 +349,11 @@ def write_tree(destination: Path) -> None:
             encoding="utf-8",
             newline="\n",
         )
+    (macos_root / "eosphoros-mono-auto.conf").write_text(
+        macos_theme(mono, by_id["EosphorosMonoDark"]["colors"]),
+        encoding="utf-8",
+        newline="\n",
+    )
     manifest = {
         "generated": (ROOT / "VERSION").read_text(encoding="utf-8").strip(),
         "desktop_precedence": ["squirrel", "weasel"],
