@@ -339,6 +339,35 @@ class RepositoryValidationTests(unittest.TestCase):
                 scheme = trime["preset_color_schemes"][scheme_name]
                 self.assertEqual(scheme["bh6"], scheme["key_back_color"])
                 self.assertEqual(scheme["c5"], scheme["off_key_back_color"])
+            referenced_roles = set()
+
+            def collect_color_roles(node: object) -> None:
+                if isinstance(node, dict):
+                    for key, value in node.items():
+                        if (
+                            isinstance(value, str)
+                            and key.endswith("_color")
+                            and re.fullmatch(r"[A-Za-z_][A-Za-z0-9_]*", value)
+                        ):
+                            referenced_roles.add(value)
+                        collect_color_roles(value)
+                elif isinstance(node, list):
+                    for item in node:
+                        collect_color_roles(item)
+
+            collect_color_roles(
+                {
+                    key: value
+                    for key, value in trime.items()
+                    if key != "preset_color_schemes"
+                }
+            )
+            self.assertIn("bct0", referenced_roles)
+            for scheme_name, scheme in schemes.items():
+                self.assertEqual(
+                    referenced_roles - set(scheme), set(), scheme_name
+                )
+                self.assertEqual(scheme["taoe"], scheme["bct0"])
             self.assertEqual(default_keyboard["keys"][30]["key_text_color"], "tgn")
             self.assertEqual(default_keyboard["keys"][31]["key_text_color"], "tgn")
             self.assertEqual(default_keyboard["keys"][35]["click"], "Keyboard_letter1")
