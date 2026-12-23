@@ -492,7 +492,7 @@ def recolor_template_text(
         .replace("万象键盘", theme["name"])
         .replace("26键-万象", theme["name"])
         .replace("“万象”", f"“{theme['name']}”")
-        .replace("'万象'", f"'{theme['name']}'")
+        .replace("'万象'", "'晨星'")
         .replace("author: 'BlackCCCat'", "author: 'eosphoros-keytao'")
     )
     if semantic_hamster_colors and relative.endswith((".yaml", ".yml")):
