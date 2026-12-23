@@ -725,6 +725,11 @@ class RepositoryValidationTests(unittest.TestCase):
                         keyboard["toolbarcollectionCellBackgroundStyle"]["normalColor"],
                         0,
                     )
+                    for style_name in (
+                        "spaceButtonForegroundStyle1",
+                        "spaceSecondButtonForegroundStyle1",
+                    ):
+                        self.assertEqual(keyboard[style_name]["text"], "晨星")
         self.assertEqual(len(actual_names), 2)
 
     def test_hamster_skins_remove_glass_and_keep_spacebar_schema_name(self) -> None:
