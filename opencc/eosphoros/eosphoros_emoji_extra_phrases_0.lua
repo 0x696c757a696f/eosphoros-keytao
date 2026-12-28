@@ -1,7 +1,7 @@
 -- eosphoros Rime-Ice Emoji 增补数据
 -- Generated from iDvel/rime-ice; do not edit by hand.
--- Source commit: a324536f15d62f0f46315c4ee93f58d01d294342
--- 更新：2026-12-22
+-- Source commit: 1b6b7d8f02889df9a7fb17e6597bcb4b3835c8f9
+-- 更新：2026-12-28
 
 return {
   ["AB"] = "AB 🆎",
