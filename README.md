@@ -166,8 +166,8 @@
 <!-- dictionary-profile-stats:start -->
 | 档位 | 当前记录数 | 同码记录数 | 同码记录率 | 实际组成 |
 | --- | ---: | ---: | ---: | --- |
-| Full | 1,218,339 | 56,311 | 4.622% | Standard + `fjcy` + 万象药品／医学／化学／台风／动植物／艺人 + xmjd6-rere 新增扩展词 |
-| Standard | 629,665 | 21,169 | 3.362% | Lite + 宗派专题 + 圣经人名地名 + ICE + 万象地名／名人／基础词 + xmjd6-rere 新增基础词 |
+| Full | 1,218,405 | 56,314 | 4.622% | Standard + `fjcy` + 万象药品／医学／化学／台风／动植物／艺人 + xmjd6-rere 新增扩展词 |
+| Standard | 629,736 | 21,159 | 3.360% | Lite + 宗派专题 + 圣经人名地名 + ICE + 万象地名／名人／基础词 + xmjd6-rere 新增基础词 |
 | Lite | 251,518 | 11,948 | 4.750% | 用户词库 + 单字 + 基础词组 + 核心码 + `i` 英文 |
 
 同码记录率指最终编码和别的词条相同的记录占该档位全部记录的比例。这是当前词库的静态快照，不包括你后来造的词，也不考虑客户端的词频调整。它适合拿来比较本项目的三个档位，和统计方法不同的其他方案直接比没有意义。
@@ -801,15 +801,15 @@ patch:
 | `dicts/eosphoros/eosphoros.assyrian.dict.yaml` | 72 | 东方亚述教会、东叙利亚礼与景教史专有词汇 |
 | `dicts/eosphoros/eosphoros.core.dict.yaml` | 900 | 630 规则、快符和核心候选 |
 | `dicts/eosphoros/eosphoros.fjcy.dict.yaml` | 513,970 | 长尾扩展词组，源自 xmjd6-rere，仅 Full |
-| `dicts/eosphoros/eosphoros.ice.dict.yaml` | 355,176 | 雾凇拼音中文词，重新编码后的补充库 |
+| `dicts/eosphoros/eosphoros.ice.dict.yaml` | 355,249 | 雾凇拼音中文词，重新编码后的补充库 |
 | `dicts/eosphoros/eosphoros.wanxiang.*.dict.yaml` | 68,161 | 万象九类专业与常识词，重新编码 |
-| `dicts/eosphoros/eosphoros.rere.cizu.dict.yaml` | 1,063 | xmjd6-rere 近期新增的基础词，只占空闲码位 |
-| `dicts/eosphoros/eosphoros.rere.fjcy.dict.yaml` | 21,904 | xmjd6-rere 近期新增的扩展词，只占空闲码位，仅 Full |
+| `dicts/eosphoros/eosphoros.rere.cizu.dict.yaml` | 1,061 | xmjd6-rere 近期新增的基础词，只占空闲码位 |
+| `dicts/eosphoros/eosphoros.rere.fjcy.dict.yaml` | 21,899 | xmjd6-rere 近期新增的扩展词，只占空闲码位，仅 Full |
 | `dicts/eosphoros/eosphoros.bible.dict.yaml` | 2,558 | 圣经人名地名、经书名、教会术语、教宗与圣人补充词表 |
 | `dicts/eosphoros/eosphoros.bible.cuv.dict.yaml` | 19 | 和合本圣经人名地名，只占空闲码位 |
 | `dicts/eosphoros/eosphoros.bible.sigao.dict.yaml` | 33 | 思高本圣经人名地名，只占空闲码位 |
 | `dicts/eosphoros/eosphoros.en.dict.yaml` | 23,730 | 雾凇拼音英文词，`i` 开头输入 |
-| **合计** | **1,218,339** | 不含动态自造词和个人词库 |
+| **合计** | **1,218,405** | 不含动态自造词和个人词库 |
 <!-- dictionary-file-stats:end -->
 
 <details>

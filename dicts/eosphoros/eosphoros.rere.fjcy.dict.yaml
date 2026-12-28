@@ -8,10 +8,10 @@
 # Codes are regenerated from the eosphoros single-character table.
 # Only codes unused by every other dictionary are taken; colliding rows are omitted.
 # Words added upstream: 33781
-# Generated rows: 21904
+# Generated rows: 21899
 ---
 name: eosphoros.rere.fjcy
-version: "2026-12-22"
+version: "2026-12-28"
 sort: original
 ...
 
@@ -1476,7 +1476,6 @@ sort: original
 簇花双蝴蝶	chedu
 草禾树	cheiuv
 次黄山药	chey
-草红花	chhiai
 刺红花	chhva
 茨黄连	chliv
 藏黄连	chlivv
@@ -8299,7 +8298,6 @@ sort: original
 化香果	hxgiui
 何相公	hxgivu
 黄心果	hxgvoi
-黄香根	hxgvuv
 虎耳还魂草	hxhci
 黑锡灰	hxhiiv
 合耳花	hxhivi
@@ -14459,7 +14457,6 @@ sort: original
 竹节王	qjwuiv
 竹节香附	qjxfui
 千斤香	qjxuuu
-竹蕈	qjxwui
 猪熊	qjxyua
 逐隐	qjybva
 竹油	qjydua
@@ -17431,7 +17428,6 @@ sort: original
 五指风	wffviu
 乌饭果根	wfggu
 臭枫根	wfguvv
-五指疳	wfgvio
 五爪根	wfgvuv
 吴福花	wfhooi
 川蔗寄生	wfjeui
@@ -19422,7 +19418,6 @@ sort: original
 香丝菜	xscua
 香丝草	xscuai
 香苏草	xscui
-咸酸草	xscvvi
 血丝大黄	xsdhua
 细穗石松	xsesau
 血散薯	xseuvi

@@ -2,7 +2,7 @@
 # encoding: utf-8
 #
 # Generated from iDvel/rime-ice; do not edit by hand.
-# Source commit: a324536f15d62f0f46315c4ee93f58d01d294342
+# Source commit: 1b6b7d8f02889df9a7fb17e6597bcb4b3835c8f9
 # Sources: en_dicts/en.dict.yaml, en_dicts/en_ext.dict.yaml
 # Codes are normalized to lowercase letters and prefixed with i.
 # Imported by the main eosphoros table; no auxiliary schema is needed.
@@ -13,7 +13,7 @@
 # Skipped local code collisions: 9
 ---
 name: eosphoros.en
-version: "2026-12-22"
+version: "2026-12-28"
 sort: original
 ...
 

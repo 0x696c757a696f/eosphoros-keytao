@@ -8,10 +8,10 @@
 # Codes are regenerated from the eosphoros single-character table.
 # Only codes unused by every other dictionary are taken; colliding rows are omitted.
 # Words added upstream: 1800
-# Generated rows: 1063
+# Generated rows: 1061
 ---
 name: eosphoros.rere.cizu
-version: "2026-12-22"
+version: "2026-12-28"
 sort: original
 ...
 
@@ -489,7 +489,6 @@ sort: original
 链间	lmjmio
 路曼曼其修远兮	lmmxoo
 练文	lmwna
-拉普拉塔	lplti
 流说	lqelao
 六聘	lqpbo
 留证	lqqru
@@ -820,7 +819,6 @@ sort: original
 停崩	tgbrii
 挺横	tghri
 挺赖	tglhiv
-挺穷	tgqyio
 挺戳	tgwlia
 挺阴	tgybia
 太犇	thbnvu
